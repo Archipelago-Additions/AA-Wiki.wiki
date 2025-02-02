@@ -26,8 +26,8 @@ The Night Fury is a base IoB dragon, listed here for completeness.
 Spawn Commands:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_night_fury}
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_night_fury_alpha}
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_night_fury_tail}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_alpha_night_fury}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_tail_night_fury}
 ```
 
 ### Arsian
@@ -56,8 +56,8 @@ Spawn Commands:
 Spawn Commands:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury}
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury_alpha}
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury_tail}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_alpha_night_fury}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_tail_night_fury}
 ```
 
 ### Night Fury
