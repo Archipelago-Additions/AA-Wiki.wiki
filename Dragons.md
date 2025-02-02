@@ -2,15 +2,22 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Boulder Class
 
+
 ### Mystery Class
+
 
 ### Sharp Class
 
+
 ### Stoker Class
+
 
 ### Strike Class
 [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
 
+
 ### Tidal Class
 
+
 ### Tracker Class
+
