@@ -20,6 +20,16 @@ The Night Fury is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Arsian
+![image](https://github.com/user-attachments/assets/c194af8e-5cd4-4312-bb90-9b035deca2b4)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:arsian}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:arsian_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:arsian_tail}
+```
+
 ### Night Fury
 ![image](https://github.com/user-attachments/assets/761c6844-6e02-4b2e-b8d0-e4ad9ec89214)
 
