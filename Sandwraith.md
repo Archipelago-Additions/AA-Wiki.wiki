@@ -1,4 +1,4 @@
-# Sand Wraith
+# Sandwraith
 
 ## Spawn biomes:
 ```
@@ -25,7 +25,23 @@ Spawn Command:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:cynder}
 ```
 
-### Sand Wraith
+### Dune
+![image](https://github.com/user-attachments/assets/a402e28a-bb9a-461c-946e-d9823dbe9133)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:dune}
+```
+
+### Mudwraith
+![image](https://github.com/user-attachments/assets/138262ae-09e0-41f8-a4fe-47d1eccd302e)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:mudwraith}
+```
+
+### Sandwraith
 ![image](https://github.com/user-attachments/assets/4f579f62-9008-493d-9542-1ba6f1ddbdf3)
 
 Spawn Command:
