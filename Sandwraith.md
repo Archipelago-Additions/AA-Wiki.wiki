@@ -50,7 +50,7 @@ Spawn Command:
 ```
 
 ### Haili
-![image](https://github.com/user-attachments/assets/7fb9e98b-7089-407e-9b64-c79b4c2ddd05)
+![image](https://github.com/user-attachments/assets/85cdc28d-4efc-487a-8394-f3dc44190ca2)
 
 Spawn Command:
 ```
