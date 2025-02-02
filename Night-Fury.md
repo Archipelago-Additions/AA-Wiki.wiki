@@ -7,7 +7,8 @@ The Night Fury is a base IoB dragon, listed here for completeness.
     "minecraft:jagged_peaks",
     "minecraft:windswept_hills",
     "minecraft:windswept_gravelly_hills",
-    "minecraft:stony_peaks"```
+    "minecraft:stony_peaks"
+```
 
 ### Taming:
 Taming food:
