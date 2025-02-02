@@ -54,3 +54,39 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury}
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury_alpha}
 ```
+
+### Stella
+![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
+
+**This variant does not spawn naturally, and must be summoned or nametagged in.**
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:stella}
+```
+
+### Sveinn
+![image](https://github.com/user-attachments/assets/c4b1dec9-4ae2-4f07-a2da-a0cca224bc31)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:sveinn}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:sveinn_alpha}
+```
+
+### Sveinn Grogaldr
+![image](https://github.com/user-attachments/assets/ba6d865c-1376-4ad7-a3e1-cb40a327502d)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:sveinn_grogaldr}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:sveinn_grogaldr_alpha}
+```
+
+### Violet
+![image](https://github.com/user-attachments/assets/c9cbede1-8a26-4c0a-aee2-910903956920)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:violet}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:violet_alpha}
+```
