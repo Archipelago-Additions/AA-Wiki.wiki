@@ -28,6 +28,24 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:drottinn_alpha}
 ```
 
+### Drottinn Grogaldr
+![image](https://github.com/user-attachments/assets/9af5fe8d-024a-448a-b8e1-2bf39f219ac6)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:drottinn_grogaldr}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:drottinn_grogaldr_alpha}
+```
+
+### Grogaldr
+![image](https://github.com/user-attachments/assets/f30ced7b-f91b-4a68-a870-ee60219d8619)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:grogaldr}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:grogaldr_alpha}
+```
+
 ### Light Fury
 ![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
 
