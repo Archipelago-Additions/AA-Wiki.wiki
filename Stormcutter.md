@@ -39,15 +39,88 @@ Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:cookiecutter}
 ```
-![image](https://github.com/user-attachments/assets/c503a7c5-bb44-4600-ad5e-df97f8ae8bee)
-![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
-![image](https://github.com/user-attachments/assets/9481d073-f9d6-4877-b5a9-b7c916823e9d)
-![image](https://github.com/user-attachments/assets/dc53d76b-1926-4152-9033-c4d2d9bf9a57)
-![image](https://github.com/user-attachments/assets/a12430c6-a89d-4931-a83a-38872dffdf53)
-![image](https://github.com/user-attachments/assets/01a0ea74-517b-4bb0-a742-f7ca29a4f2db)
-![image](https://github.com/user-attachments/assets/cdc909b3-95de-457a-a2cb-4ec6c24a25f1)
+
+### Dimflight
 ![image](https://github.com/user-attachments/assets/f78287e3-7e4d-435e-a2c9-f236f3a41460)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dimflight}
+```
+
+### Gloomleer
+![image](https://github.com/user-attachments/assets/01a0ea74-517b-4bb0-a742-f7ca29a4f2db)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:gloomleer}
+```
+
+### Hopewing
+![image](https://github.com/user-attachments/assets/4186c384-2c1b-4e92-9da3-7e75800d01d4)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hopewing}
+```
+
+### Hurribane
 ![image](https://github.com/user-attachments/assets/1518d44a-dacd-48cd-9a0b-75e5bb913931)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hurribane}
+```
+
+### Melanistic Stormcutter
+![image](https://github.com/user-attachments/assets/c503a7c5-bb44-4600-ad5e-df97f8ae8bee)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_stormcutter}
+```
+
+### Owlhoot
 ![image](https://github.com/user-attachments/assets/5ece4f92-2d29-419c-8cce-cc609e361446)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:owlhoot}
+```
+
+### Serene Stormcutter
+![image](https://github.com/user-attachments/assets/dc53d76b-1926-4152-9033-c4d2d9bf9a57)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:serene_stormcutter}
+```
+
+### Snowy Owl
 ![image](https://github.com/user-attachments/assets/b0f606cf-4778-4964-ad7e-8c76adc16343)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:snowy_owl}
+```
+
+### Stormcutter
+![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:stormcutter}
+```
+
+### Tempestuous Scalestrom
+![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:tempestuous_scalestrom}
+```
+
+![image](https://github.com/user-attachments/assets/9481d073-f9d6-4877-b5a9-b7c916823e9d)
+![image](https://github.com/user-attachments/assets/a12430c6-a89d-4931-a83a-38872dffdf53)
+![image](https://github.com/user-attachments/assets/cdc909b3-95de-457a-a2cb-4ec6c24a25f1)
 ![image](https://github.com/user-attachments/assets/55619a66-24a7-4e5f-9538-12c15ec887d1)
