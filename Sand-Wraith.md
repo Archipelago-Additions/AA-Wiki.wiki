@@ -17,6 +17,14 @@
 - No weapons or tools held
 
 ## Variants
+### Cynder
+![image](https://github.com/user-attachments/assets/6dfb99cf-e25a-4248-a005-989aa1e21ec3)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:cynder}
+```
+
 ### Sand Wraith
 ![image](https://github.com/user-attachments/assets/4f579f62-9008-493d-9542-1ba6f1ddbdf3)
 
