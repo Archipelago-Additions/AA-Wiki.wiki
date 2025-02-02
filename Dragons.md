@@ -1,0 +1,15 @@
+AA adds a wide range of dragons. For convenience these are each given their own pages. These are sorted by class here and then alphabetically.
+
+### Boulder Class
+
+### Mystery Class
+
+### Sharp Class
+
+### Stoker Class
+
+### Strike Class
+
+### Tidal Class
+
+### Tracker Class
