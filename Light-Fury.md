@@ -1,0 +1,98 @@
+# Light Fury
+
+The Light Fury is a base IoB dragon, listed here for completeness.
+
+## Spawn biomes:
+```
+    "minecraft:jagged_peaks",
+    "minecraft:frozen_peaks",
+    "minecraft:windswept_forest"
+```
+
+## Taming:
+### Taming food:
+- Raw Cod
+- Raw Salmon
+### Additional taming requirements:
+- Night Vision/Invisibility effect
+- No armour worn
+- No weapons or tools held
+
+## Variants
+### Albino Night Fury
+![image](https://github.com/user-attachments/assets/205c508c-d0ea-4cfd-9b89-274e6683c479)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_night_fury}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_night_fury_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_night_fury_tail}
+```
+
+### Arsian
+![image](https://github.com/user-attachments/assets/c194af8e-5cd4-4312-bb90-9b035deca2b4)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:arsian}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:arsian_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:arsian_tail}
+```
+
+### Karma
+![image](https://github.com/user-attachments/assets/a83fa6e5-a5eb-4b0f-aad9-7e91714b8f36)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:karma}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:karma_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:karma_tail}
+```
+
+### Melanistic Night Fury
+![image](https://github.com/user-attachments/assets/e4b7b075-dd3a-4a76-ab82-bef445eed353)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury_tail}
+```
+
+### Light Fury
+![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury_alpha}
+```
+
+### Sentinel
+![image](https://github.com/user-attachments/assets/55ee2afe-2215-4b32-be36-3dfc0ebf02f5)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:sentinel}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:sentinel_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:sentinel_tail}
+```
+
+### Svartr
+![image](https://github.com/user-attachments/assets/ea2e4581-1427-4372-a66e-0c154539b050)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:svartr}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:svartr_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:svartr_tail}
+```
+
+### Toothless
+![image](https://github.com/user-attachments/assets/238cb374-32a6-4537-9e0f-428925486c1f)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless_alpha}
+```
