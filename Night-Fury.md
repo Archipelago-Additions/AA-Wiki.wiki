@@ -29,3 +29,12 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_alpha}
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_tail}
 ```
+
+### Toothless
+![image](https://github.com/user-attachments/assets/238cb374-32a6-4537-9e0f-428925486c1f)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless_alpha}
+```
