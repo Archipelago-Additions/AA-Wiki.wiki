@@ -24,9 +24,21 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_stormcutter}
 ```
 
-
+### Cloudjumper
 ![image](https://github.com/user-attachments/assets/8398883b-722a-4bcb-9712-36c4e31a5b31)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:cloudjumper}
+```
+
+### Cookiecutter
 ![image](https://github.com/user-attachments/assets/e9c99016-e301-4fb7-a8a6-63cae3f4d3c6)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:cookiecutter}
+```
 ![image](https://github.com/user-attachments/assets/c503a7c5-bb44-4600-ad5e-df97f8ae8bee)
 ![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
 ![image](https://github.com/user-attachments/assets/9481d073-f9d6-4877-b5a9-b7c916823e9d)
