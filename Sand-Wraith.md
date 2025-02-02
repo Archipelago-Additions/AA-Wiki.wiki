@@ -24,3 +24,11 @@ Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:sandwraith}
 ```
+
+### Seafoam
+![image](https://github.com/user-attachments/assets/4f709075-9c27-43b2-beb6-ef8766500a71)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:seafoam}
+```
