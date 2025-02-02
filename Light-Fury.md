@@ -19,6 +19,15 @@ The Light Fury is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Albino Light Fury
+![image](https://github.com/user-attachments/assets/8713b4b6-e854-4185-accf-5a362b86a634)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:albino_light_fury}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:albino_alpha_light_fury}
+```
+
 ### Drottinn
 ![image](https://github.com/user-attachments/assets/1ca5b37f-5904-477a-a883-0ee4136e8b57)
 
@@ -53,6 +62,15 @@ Spawn Commands:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury}
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury_alpha}
+```
+
+### Melanistic Light Fury
+![image](https://github.com/user-attachments/assets/925bfd96-06a7-48ec-aed1-68628ee9a220)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:melanistic_light_fury}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:melanistic_alpha_light_fury}
 ```
 
 ### Stella
