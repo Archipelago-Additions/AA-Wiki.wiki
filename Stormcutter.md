@@ -32,6 +32,5 @@ Spawn Command:
 ![image](https://github.com/user-attachments/assets/9481d073-f9d6-4877-b5a9-b7c916823e9d)
 ![image](https://github.com/user-attachments/assets/dc53d76b-1926-4152-9033-c4d2d9bf9a57)
 ![image](https://github.com/user-attachments/assets/a12430c6-a89d-4931-a83a-38872dffdf53)
-![image](https://github.com/user-attachments/assets/0f79b72d-970d-4bfc-b9fe-fc3f51a4b850)
 ![image](https://github.com/user-attachments/assets/01a0ea74-517b-4bb0-a742-f7ca29a4f2db)
 ![image](https://github.com/user-attachments/assets/cdc909b3-95de-457a-a2cb-4ec6c24a25f1)
