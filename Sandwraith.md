@@ -17,6 +17,22 @@
 - No weapons or tools held
 
 ## Variants
+### Albino Sandwraith
+![image](https://github.com/user-attachments/assets/859480f0-4a8a-4975-9882-cd3b8871bb4e)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:albinosw}
+```
+
+### Amber
+![image](https://github.com/user-attachments/assets/522dd088-d5a1-4c3e-b713-abe1ce33cc5b)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:amber}
+```
+
 ### Cynder
 ![image](https://github.com/user-attachments/assets/6dfb99cf-e25a-4248-a005-989aa1e21ec3)
 
@@ -33,12 +49,44 @@ Spawn Command:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:dune}
 ```
 
+### Haili
+![image](https://github.com/user-attachments/assets/a402e28a-bb9a-461c-946e-d9823dbe9133)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:haili}
+```
+
+### Melanistic Sandwraith
+![image](https://github.com/user-attachments/assets/35d5d13b-fea9-4885-98f9-cc2f2c76154b)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:melanistic_sw}
+```
+
+### Mesa
+![image](https://github.com/user-attachments/assets/35d5d13b-fea9-4885-98f9-cc2f2c76154b)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:mesa}
+```
+
 ### Mudwraith
 ![image](https://github.com/user-attachments/assets/138262ae-09e0-41f8-a4fe-47d1eccd302e)
 
 Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:mudwraith}
+```
+
+### Pie
+![image](https://github.com/user-attachments/assets/0ef020d4-f70c-4192-ba29-ca549fce6aaa)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:pie}
 ```
 
 ### Sandwraith
