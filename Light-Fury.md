@@ -56,9 +56,10 @@ Spawn Commands:
 ```
 
 ### Stella
-![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
+![image](https://github.com/user-attachments/assets/ce4ee617-6481-4bf4-8048-726171374e90)
 
 **This variant does not spawn naturally, and must be summoned or nametagged in.**
+:
 Spawn Commands:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:stella}
