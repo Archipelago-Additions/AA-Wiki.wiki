@@ -98,3 +98,9 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless}
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless_alpha}
 ```
+
+## Credits:
+- Model: ApprenticeNecromancer
+- Texture: ApprenticeNecromancer
+- Animations: Mqze
+- Variants: ApprenticeNecromancer, Mqze
