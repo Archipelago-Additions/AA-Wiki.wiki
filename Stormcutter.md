@@ -113,14 +113,33 @@ Spawn Command:
 ```
 
 ### Tempestuous Scalestrom
-![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
+![image](https://github.com/user-attachments/assets/cdc909b3-95de-457a-a2cb-4ec6c24a25f1)
 
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:tempestuous_scalestrom}
 ```
 
-![image](https://github.com/user-attachments/assets/9481d073-f9d6-4877-b5a9-b7c916823e9d)
+### Tripfire
 ![image](https://github.com/user-attachments/assets/a12430c6-a89d-4931-a83a-38872dffdf53)
-![image](https://github.com/user-attachments/assets/cdc909b3-95de-457a-a2cb-4ec6c24a25f1)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:tripfire}
+```
+
+### Warpstorm
 ![image](https://github.com/user-attachments/assets/55619a66-24a7-4e5f-9538-12c15ec887d1)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:warpstorm}
+```
+
+### Woodland Stormcutter
+![image](https://github.com/user-attachments/assets/9481d073-f9d6-4877-b5a9-b7c916823e9d)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:woodland_stormcutter}
+```
