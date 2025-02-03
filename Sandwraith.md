@@ -104,3 +104,10 @@ Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:seafoam}
 ```
+
+## Credits:
+- Model base: ApprenticeNecromancer
+- Model changes: Mqze, Lycan
+- Texture: Mqze
+- Animations: Mqze
+- Variants: Mqze, Gecko
