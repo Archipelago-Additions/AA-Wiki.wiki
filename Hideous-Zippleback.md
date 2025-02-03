@@ -146,3 +146,8 @@ Spawn Command:
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:whip_n_lash}
 ```
 
+## Credits:
+- Model: ApprenticeNecromancer
+- Texture: ApprenticeNecromancer
+- Animations: Mqze
+- Variants: ApprenticeNecromancer, Gecko, Mqze, Ness (?)
