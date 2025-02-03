@@ -55,9 +55,27 @@ Spawn Command:
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:gilded_zippleback}
 ```
 
+### Hamfeist
 ![image](https://github.com/user-attachments/assets/08537af5-5fd9-496d-92b7-bf027f192fd0)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:hamfeist}
+```
+
+### Hjarta
 ![image](https://github.com/user-attachments/assets/3013788c-8075-4111-b1cf-76126c67a6dd)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:hjarta}
+```
+
+### Hodd
 ![image](https://github.com/user-attachments/assets/0fb6deba-d8ce-4d06-a7b1-5fd86e0d5b0d)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:hodd}
+```
+
 ![image](https://github.com/user-attachments/assets/58d6ef50-16e9-46dc-aaa4-077598a8d600)
 ![image](https://github.com/user-attachments/assets/0669d903-2e60-4b05-b431-becd35ee8818)
 ![image](https://github.com/user-attachments/assets/85c041c5-3871-48b9-b916-651ee6345bff)
