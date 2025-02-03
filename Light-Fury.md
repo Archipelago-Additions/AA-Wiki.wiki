@@ -108,3 +108,9 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:violet}
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:violet_alpha}
 ```
+
+## Credits:
+- Model: ApprenticeNecromancer
+- Texture: ApprenticeNecromancer
+- Animations: Mqze
+- Variants: ApprenticeNecromancer, Sakura, Mqze
