@@ -10,7 +10,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 
 ### Stoker Class
-
+- [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
 ### Strike Class
 - [Light Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Fury)
