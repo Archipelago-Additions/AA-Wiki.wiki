@@ -18,19 +18,48 @@ The Nadder is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
-### Albino Zippleback
-![image](https://github.com/user-attachments/assets/a653ffc1-eb0c-40e5-b750-f4dc14fe27e4)
+### Albino Nadder
+![image](https://github.com/user-attachments/assets/8a8de118-a3be-41c4-90a2-7365ae57619b)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:albino_nadder}
 ```
 
-![image](https://github.com/user-attachments/assets/8a8de118-a3be-41c4-90a2-7365ae57619b)
+### Barklethorn
 ![image](https://github.com/user-attachments/assets/9c7d830f-cf64-469a-aecb-feb5255af97b)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:barklethorn}
+```
+
+### Bork Week
 ![image](https://github.com/user-attachments/assets/b218c04e-a661-496b-97a2-e5a33ad7a2b8)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:bork_week}
+```
+
+### Cane
 ![image](https://github.com/user-attachments/assets/1f7e3559-9609-4ed2-97ca-e694537354b6)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:cane}
+```
+
+### Deadly Nadder
 ![image](https://github.com/user-attachments/assets/caed3b87-cb24-45b4-b46c-18253e2c39ab)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:deadly_nadder}
+```
+
+### Flystorm
 ![image](https://github.com/user-attachments/assets/fd6ab0d2-e46a-4ba0-9f57-a582adea8149)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:flystorm}
+```
+
 ![image](https://github.com/user-attachments/assets/45ac380f-8631-410c-9032-59f5fc3bb3c8)
 ![image](https://github.com/user-attachments/assets/8989c798-79e7-4fc9-a2fd-5a7df9761d88)
 ![image](https://github.com/user-attachments/assets/49ed4cf2-29b4-473f-bf1e-03db2ff22fd1)
