@@ -1,4 +1,4 @@
-AA adds a wide range of dragons. For convenience these are each given their own pages. These are sorted by class here and then alphabetically. Nadders are considered Sharp, but are also listed as Tracker for convenience.
+AA adds a wide range of dragons. For convenience these are each given their own pages. These are sorted by class here and then alphabetically. Nadders are considered Sharp, but are also listed as Tracker.
 
 ### Boulder Class
 
