@@ -132,6 +132,17 @@ Spawn Command:
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:sparkles_n_sparks}
 ```
 
-![image](https://github.com/user-attachments/assets/fc1cdac9-b06b-4071-9cf1-236aa78b190a)
+### Water & Melon
 ![image](https://github.com/user-attachments/assets/3592febb-9322-40bc-adbd-1e2f1c546ba9)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:water_n_melon}
+```
+
+### Whip & Lash
 ![image](https://github.com/user-attachments/assets/b6da83a3-9cff-497b-bbb8-03fad8455f75)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:whip_n_lash}
+```
+
