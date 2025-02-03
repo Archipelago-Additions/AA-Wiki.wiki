@@ -16,9 +16,8 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Light Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Fury)
 - [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
 
-
 ### Tidal Class
-
+- [Sandwraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sandwraith)
 
 ### Tracker Class
 
