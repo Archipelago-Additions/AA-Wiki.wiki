@@ -7,6 +7,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 
 ### Sharp Class
+- [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
 - [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
 ### Stoker Class
@@ -20,4 +21,5 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Sandwraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sandwraith)
 
 ### Tracker Class
+- [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
 
