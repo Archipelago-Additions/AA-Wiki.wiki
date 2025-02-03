@@ -1,0 +1,114 @@
+# Singetail
+
+## Spawn biomes:
+```
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:dark_forest"
+```
+
+## Taming:
+### Taming food:
+- Raw Pork
+- Raw Mutton
+### Additional taming requirements:
+- Fire Resistance effect
+- No armour worn
+- No weapons or tools held
+
+## Variants
+### Albino Singetail
+![image](https://github.com/user-attachments/assets/e3360498-9880-43e1-aa91-116a60e29f86)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_singetail}
+```
+
+### Aske
+![image](https://github.com/user-attachments/assets/6119f416-02e1-4a9f-9fd7-f141aa2a6ee6)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:aske}
+```
+
+### Green
+![image](https://github.com/user-attachments/assets/954db808-70ec-404b-83fc-d9ff0c9795f6)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:green}
+```
+
+### Infernier
+![image](https://github.com/user-attachments/assets/72e1bd74-6e89-442c-8374-ef28528c82b1)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:infernier}
+```
+
+### Melanistic Singetail
+![image](https://github.com/user-attachments/assets/a75c971c-8ecf-40ed-895c-0626d0478bf4)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_singetail}
+```
+
+### Novatail
+![image](https://github.com/user-attachments/assets/d03bc6cf-10d8-4651-a433-786f0403de46)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:novatail}
+```
+
+### Purple
+![image](https://github.com/user-attachments/assets/8240f759-e06f-4a55-a7bd-7c5c21d722b0)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:purple}
+```
+
+### Red
+![image](https://github.com/user-attachments/assets/8c89b80d-e06f-4d71-8629-77e1ef28afc9)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:red}
+```
+
+### Singetail
+![image](https://github.com/user-attachments/assets/7d2be237-fe9b-45ad-a409-b733a75215bf)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:singetail}
+```
+
+### Spotless
+![image](https://github.com/user-attachments/assets/d09c63eb-0da2-40a7-a624-c16547e79aab)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:spotless}
+```
+
+### Yellow
+![image](https://github.com/user-attachments/assets/f3ff2c88-e1bb-4d27-8cb2-1449498e3627)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:yellow}
+```
+
+## Credits:
+- Model base: VLS
+- Rigging: Sakura
+- Model changes: Lycan
+- Texture: Lycan
+- Animations: Mqze
+- Variants: Gecko, Lycan
