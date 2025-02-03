@@ -1,0 +1,70 @@
+# Hideous Zippleback
+
+The Zippleback is a base IoB dragon, listed here for completeness.
+
+## Spawn biomes:
+```
+    "minecraft:sparse_jungle",
+    "minecraft:snowy_plains",
+    "minecraft:ice_spikes"
+```
+
+## Taming:
+### Taming food:
+- Raw Cod
+- Raw Salmon
+- Tropical Fish
+### Additional taming requirements:
+- Strength effect
+- No armour worn
+- No weapons or tools held
+
+## Variants
+### Albino Zippleback
+![image](https://github.com/user-attachments/assets/a653ffc1-eb0c-40e5-b750-f4dc14fe27e4)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:albino_zippleback}
+```
+
+### Brachi
+![image](https://github.com/user-attachments/assets/2bd55a4c-01bd-46a7-a83d-c4d9a04a74d4)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:brachi}
+```
+
+### Exiled
+![image](https://github.com/user-attachments/assets/a9ce73a1-1b38-4477-8f61-0703b7a6a32b)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:exiled}
+```
+
+### Fart & Sniff
+![image](https://github.com/user-attachments/assets/d9e6a226-77c7-4adf-9879-e6a1411705f6)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:fart_n_sniff}
+```
+
+### Gilded Zippleback
+![image](https://github.com/user-attachments/assets/30ed29b9-a171-469b-8266-0dcc925b0240)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:gilded_zippleback}
+```
+
+![image](https://github.com/user-attachments/assets/08537af5-5fd9-496d-92b7-bf027f192fd0)
+![image](https://github.com/user-attachments/assets/3013788c-8075-4111-b1cf-76126c67a6dd)
+![image](https://github.com/user-attachments/assets/0fb6deba-d8ce-4d06-a7b1-5fd86e0d5b0d)
+![image](https://github.com/user-attachments/assets/58d6ef50-16e9-46dc-aaa4-077598a8d600)
+![image](https://github.com/user-attachments/assets/0669d903-2e60-4b05-b431-becd35ee8818)
+![image](https://github.com/user-attachments/assets/85c041c5-3871-48b9-b916-651ee6345bff)
+![image](https://github.com/user-attachments/assets/5485b095-4b99-48b5-a562-29034b1e1637)
+![image](https://github.com/user-attachments/assets/6236b58f-32c1-4bfd-bef0-3ead23845201)
+![image](https://github.com/user-attachments/assets/865a0bf6-7cf0-4a92-bd77-56f2d77869bc)
+![image](https://github.com/user-attachments/assets/83b872fe-5de0-4fbe-9045-f77e5553bb3f)
+![image](https://github.com/user-attachments/assets/fc1cdac9-b06b-4071-9cf1-236aa78b190a)
+![image](https://github.com/user-attachments/assets/3592febb-9322-40bc-adbd-1e2f1c546ba9)
+![image](https://github.com/user-attachments/assets/b6da83a3-9cff-497b-bbb8-03fad8455f75)
