@@ -4,13 +4,12 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 
 ### Mystery Class
-
+- [Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 
 ### Sharp Class
-
+- [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
 ### Stoker Class
-- [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
 ### Strike Class
 - [Light Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Fury)
