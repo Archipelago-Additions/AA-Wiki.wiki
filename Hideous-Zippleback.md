@@ -24,7 +24,7 @@ The Zippleback is a base IoB dragon, listed here for completeness.
 ![image](https://github.com/user-attachments/assets/a653ffc1-eb0c-40e5-b750-f4dc14fe27e4)
 Spawn Command:
 ```
-/summon isleofberk:zippleback ~ ~ ~ {VariantName:albino_zippleback}
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:albino_zipple}
 ```
 
 ### Brachi
@@ -76,11 +76,41 @@ Spawn Command:
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:hodd}
 ```
 
+### Kandy & Kane
 ![image](https://github.com/user-attachments/assets/58d6ef50-16e9-46dc-aaa4-077598a8d600)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:kandy_n_kane}
+```
+
+### Leaf & Bark
 ![image](https://github.com/user-attachments/assets/0669d903-2e60-4b05-b431-becd35ee8818)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:leaf_n_bark}
+```
+
+### Melanistic Zippleback
 ![image](https://github.com/user-attachments/assets/85c041c5-3871-48b9-b916-651ee6345bff)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:melanistic_zipple}
+```
+
+### Pistill
 ![image](https://github.com/user-attachments/assets/5485b095-4b99-48b5-a562-29034b1e1637)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:pistill}
+```
+
+### Poison & Dart
 ![image](https://github.com/user-attachments/assets/6236b58f-32c1-4bfd-bef0-3ead23845201)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:poison_n_dart}
+```
+
 ![image](https://github.com/user-attachments/assets/865a0bf6-7cf0-4a92-bd77-56f2d77869bc)
 ![image](https://github.com/user-attachments/assets/83b872fe-5de0-4fbe-9045-f77e5553bb3f)
 ![image](https://github.com/user-attachments/assets/fc1cdac9-b06b-4071-9cf1-236aa78b190a)
