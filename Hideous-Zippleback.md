@@ -111,7 +111,13 @@ Spawn Command:
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:poison_n_dart}
 ```
 
+### Purple & Nurple
 ![image](https://github.com/user-attachments/assets/865a0bf6-7cf0-4a92-bd77-56f2d77869bc)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:purple_n_nurple}
+```
+
 ![image](https://github.com/user-attachments/assets/83b872fe-5de0-4fbe-9045-f77e5553bb3f)
 ![image](https://github.com/user-attachments/assets/fc1cdac9-b06b-4071-9cf1-236aa78b190a)
 ![image](https://github.com/user-attachments/assets/3592febb-9322-40bc-adbd-1e2f1c546ba9)
