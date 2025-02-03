@@ -143,3 +143,10 @@ Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:woodland_stormcutter}
 ```
+
+## Credits:
+- Model base: ApprenticeNecromancer
+- Model changes: Lycan
+- Texture: Sakura
+- Animations: Mqze
+- Variants: Sakura, Gecko, Roar
