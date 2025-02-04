@@ -1,4 +1,5 @@
 # Stormcutter
+The Stormcutter is on the Monstrous Nightmare base.
 
 ## Spawn biomes:
 ```
