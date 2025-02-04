@@ -1,4 +1,5 @@
 # Singetail
+The Singetail is on the Monstrous Nightmare base.
 
 ## Spawn biomes:
 ```
