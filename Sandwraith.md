@@ -1,4 +1,5 @@
 # Sandwraith
+The Sandwraith is on the Light Fury base.
 
 ## Spawn biomes:
 ```
