@@ -98,7 +98,7 @@ Spawn Command:
 ```
 
 ### Snowy Owl
-![image](https://github.com/user-attachments/assets/b0f606cf-4778-4964-ad7e-8c76adc16343)
+![image](https://github.com/user-attachments/assets/0247e98a-a725-4996-8975-7024bf41d8ff)
 
 Spawn Command:
 ```
