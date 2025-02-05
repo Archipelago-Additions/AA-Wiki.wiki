@@ -11,23 +11,257 @@ The Nightmare is a base IoB dragon, listed here for completeness.
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
+- Raw Pork
+- Raw Mutton
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
 - No weapons or tools held
 
 ## Variants
-### Albino Nadder
-![image](https://github.com/user-attachments/assets/8a8de118-a3be-41c4-90a2-7365ae57619b)
+### Albino Nightmare
+![image](https://github.com/user-attachments/assets/4c9276fa-aed5-4e4f-b458-abbc9ebb2eb2)
 Spawn Command:
 ```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:albino_nadder}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_nightmare}
+```
+
+### Batman
+**This variant was designed by GrayDoesntExist.**
+![image](https://github.com/user-attachments/assets/42faff2f-3504-40fa-b792-8e070158a47a)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_nightmare}
+```
+
+### Bloodroot
+![image](https://github.com/user-attachments/assets/b3be0fff-aa94-4ce5-8e7f-97b2ecb7c112)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:bloodroot}
+```
+
+### Burlystorm
+![image](https://github.com/user-attachments/assets/c0f2bb86-203b-407b-a0ee-042de09c2617)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:burlystorm}
+```
+
+### Cardinal
+![image](https://github.com/user-attachments/assets/0de9ab58-ab9b-405f-85f5-5f92cabcc1a2)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:cardinal}
+```
+
+### Carnation
+![image](https://github.com/user-attachments/assets/a7e9fd3d-0ecf-43a6-b317-34e775af6b2a)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:carnation}
+```
+
+### Corl
+![image](https://github.com/user-attachments/assets/9dddb258-2512-4e29-b566-721daf806837)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:corl}
+```
+
+### Ender Nightmare
+![image](https://github.com/user-attachments/assets/662a7c8f-dece-495a-ac90-68bc7100c4fd)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:ender_nightmare}
+```
+
+### Evolved Godzilla
+![image](https://github.com/user-attachments/assets/02abbf18-16b0-4c23-99bb-3ad03a10106c)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:godzilla_evolved}
+```
+
+### Exiled
+![image](https://github.com/user-attachments/assets/c9144146-7b92-477e-9098-d85326299f39)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:exiled}
+```
+
+### Fanghook
+![image](https://github.com/user-attachments/assets/ba713900-82d1-4117-9aa8-4f2eb33502fa)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:fanghook}
+```
+
+### Fangmaster
+![image](https://github.com/user-attachments/assets/1c99bcd8-3a24-48a4-8cd2-5073a9148949)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:fangmaster}
+```
+
+### Frost
+![image](https://github.com/user-attachments/assets/bdd176fc-a7e9-4716-ac9d-27ad479b94a0)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:frost}
+```
+
+### Ginger
+![image](https://github.com/user-attachments/assets/0aab5448-1436-410e-a842-0f1c463c4844)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:ginger_mn}
+```
+
+### Godzilla
+![image](https://github.com/user-attachments/assets/1ef493a0-e774-4f08-894c-17005ceacd99)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:godzilla}
+```
+
+### Gold Glimmer
+**This variant was designed by DeenersaurMarey.**
+![image](https://github.com/user-attachments/assets/b6fc833f-5fc0-4fb6-8996-df5c9d9cfc71)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:gold_glimmer}
+```
+
+### Hellebore
+![image](https://github.com/user-attachments/assets/5d7d8f38-bf65-49ef-89bd-8656572dc25d)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hellebore}
+```
+
+### High Honour
+![image](https://github.com/user-attachments/assets/b2ace0bb-1fa5-41d3-8580-366a11d9e4d9)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:high_honour}
+```
+
+### Hookfang
+![image](https://github.com/user-attachments/assets/e4690f4d-1ef1-4014-8b7b-2e5f194b9b2a)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hookfang}
+```
+
+### Low Honour
+![image](https://github.com/user-attachments/assets/cc6b1817-62e5-4636-a0f2-bc612c2d9726)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:low_honour}
+```
+
+### Melanistic Nightmare
+![image](https://github.com/user-attachments/assets/ab711b14-87da-4e2d-94a9-933aa6663036)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_nightmare}
+```
+
+### Mint
+![image](https://github.com/user-attachments/assets/a19dbb06-5ae0-4935-a620-ffe83ba11621)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mint}
+```
+
+### Mountain
+![image](https://github.com/user-attachments/assets/c9304de2-ac1d-4ed0-8d50-43b748453e25)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mountain}
+```
+
+### Rainbow
+![image](https://github.com/user-attachments/assets/cb0b98af-3501-421f-824e-f2e4e0351a1f)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:rainbow}
+```
+
+### Roseblaze
+![image](https://github.com/user-attachments/assets/9199dd7b-5963-4311-85dc-0b404fec495e)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:roseblaze}
+```
+
+### Runerigus
+![image](https://github.com/user-attachments/assets/59c9175a-e8af-4758-9a99-630cf1d1bfa8)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:runerigus}
+```
+
+### Shiny Runerigus
+![image](https://github.com/user-attachments/assets/43999683-f770-4fcc-bc19-c651d2df8f9a)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:runerigus_shiny}
+```
+
+### Smokey
+![image](https://github.com/user-attachments/assets/bf808e4b-bd16-4c00-951e-eda2a10ef082)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:smokey}
+```
+
+### Sunfyre
+![image](https://github.com/user-attachments/assets/600dfaa0-6661-4338-adee-bccb3f60ce8b)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:sunfyre}
+```
+
+### Thermo Blue
+![image](https://github.com/user-attachments/assets/bf57d59f-f309-4df0-aab1-b9da9d91f2f4)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:thermo_blue}
+```
+
+### Thermo Mothra
+![image](https://github.com/user-attachments/assets/44c8f69f-d056-40fa-b174-f0319401d921)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:thermo_mothra}
+```
+
+### Tsukarion
+![image](https://github.com/user-attachments/assets/e6f74363-91d2-459a-98d5-fbf78193c1b1)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:tsukarion}
+```
+
+### Winter
+![image](https://github.com/user-attachments/assets/27d56942-97c8-42be-8461-d71509fcce91)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:winter_mn}
+```
+
+### Wolfsbane
+![image](https://github.com/user-attachments/assets/f9a585da-324e-48fc-b5c1-0ffb2774afe0)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:wolfsbane}
 ```
 
 ## Credits:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Gecko, Mqze, Sakura
-- Variant Designs: DeenersaurMarey, Silly Suki
+- Variants: ApprenticeNecromancer, Gecko, Sakura
+- Variant Designs: DeenersaurMarey, GrayDoesntExist
