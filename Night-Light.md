@@ -54,11 +54,51 @@ Spawn Commands:
 ```
 
 ### Iridescence
-![image](https://github.com/user-attachments/assets/41c6dbd4-4852-4452-8d33-fea9941ebae5)
+![image](https://github.com/user-attachments/assets/1f0e1bca-58c2-4baf-a8dc-4f334d7498d2)
 Spawn Commands:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:iridescence}
 /summon isleofberk:night_light ~ ~ ~ {VariantName:iridescence_alpha}
+```
+
+### Leopard
+![image](https://github.com/user-attachments/assets/633cbb9c-4d1e-4a5a-9f09-f7598f33564a)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:leopard}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:leopard_alpha}
+```
+
+### Nightdancer
+![image](https://github.com/user-attachments/assets/fea6ec3e-c7ea-4c4c-98fa-bdf10338c614)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:nightdancer}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:nightdancer_alpha}
+```
+
+### Pouncer
+![image](https://github.com/user-attachments/assets/fdde0956-bb0a-4c85-8a55-fa58b3841fb4)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:pouncer}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:pouncer_alpha}
+```
+
+### Ruffrunner
+![image](https://github.com/user-attachments/assets/2ed27400-611b-4a03-b13d-484c9c08cf39)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:ruffrunner}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:ruffrunner_alpha}
+```
+
+### Skydancer
+![image](https://github.com/user-attachments/assets/8be7ea38-7d81-45cb-bd07-9a2009121129)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:skydancer}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:skydancer_alpha}
 ```
 
 ## Credits:
