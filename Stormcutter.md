@@ -25,6 +25,22 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_stormcutter}
 ```
 
+### Boreal Owl
+![image](https://github.com/user-attachments/assets/7e164613-7350-475e-9017-209b590d68e9)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:boreal_owl}
+```
+
+### Burrowing Owl
+![image](https://github.com/user-attachments/assets/6ae93ce3-0ed3-4582-b5f6-504fbedf4b31)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:burrowing_owl}
+```
+
 ### Cloudjumper
 ![image](https://github.com/user-attachments/assets/8398883b-722a-4bcb-9712-36c4e31a5b31)
 
