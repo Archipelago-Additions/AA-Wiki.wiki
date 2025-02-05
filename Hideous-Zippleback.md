@@ -105,6 +105,7 @@ Spawn Command:
 ```
 
 ### Poison & Dart
+**This variant was designed and made by Ness.**
 ![image](https://github.com/user-attachments/assets/6236b58f-32c1-4bfd-bef0-3ead23845201)
 Spawn Command:
 ```
