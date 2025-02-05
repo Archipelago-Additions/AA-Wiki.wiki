@@ -102,6 +102,7 @@ Spawn Commands:
 ```
 
 ### Snow Owl
+**This variant was designed and made by Ness.**
 ![image](https://github.com/user-attachments/assets/59c67306-ad16-4f80-a7be-96d9c89aa5e0)
 Spawn Commands:
 ```
