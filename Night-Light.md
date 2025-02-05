@@ -101,6 +101,22 @@ Spawn Commands:
 /summon isleofberk:night_light ~ ~ ~ {VariantName:skydancer_alpha}
 ```
 
+### Snow Owl
+![image](https://github.com/user-attachments/assets/59c67306-ad16-4f80-a7be-96d9c89aa5e0)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:snow_owl}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:snow_owl_alpha}
+```
+
+### Tiger
+![image](https://github.com/user-attachments/assets/c8b947af-8fe7-4bcb-bd80-3317da127aba)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:tiger}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:tiger_alpha}
+```
+
 ## Credits:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
