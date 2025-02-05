@@ -74,6 +74,7 @@ Spawn Command:
 ```
 
 ### Hopewing
+**This variant was designed and made by Roar.**
 ![image](https://github.com/user-attachments/assets/4186c384-2c1b-4e92-9da3-7e75800d01d4)
 
 Spawn Command:
