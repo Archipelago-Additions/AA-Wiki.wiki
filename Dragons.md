@@ -11,6 +11,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
 ### Stoker Class
+- [Monstrous Nightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous-Nightmare)
 - [Singetail](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singetail)
 
 ### Strike Class
