@@ -16,6 +16,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 ### Strike Class
 - [Light Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Fury)
 - [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
+- [Night Light](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Light)
 - [Skrill](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrill)
 
 ### Tidal Class
