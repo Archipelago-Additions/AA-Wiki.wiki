@@ -8,6 +8,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Sharp Class
 - [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
+- [Speed Stinger](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
 - [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
 ### Stoker Class
