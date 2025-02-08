@@ -6,5 +6,6 @@ Using sidebar navigation is not advised, it's chaos and makes no sense.
 
 For now:
 - [Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
+- [Who is who](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 
 # Note that the information on this wiki is correct to the latest dev build, not the latest release.
