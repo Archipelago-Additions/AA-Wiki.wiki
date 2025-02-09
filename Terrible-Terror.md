@@ -40,7 +40,7 @@ Spawn Command:
 ```
 
 ### Blue Frog
-**This variant may have been designed and made by Ness.**
+**This variant was designed and made by Ness.**
 ![image](https://github.com/user-attachments/assets/47e1a807-090a-437b-b24c-3ad7e44d4fb3)
 Spawn Command:
 ```
@@ -104,7 +104,7 @@ Spawn Command:
 ```
 
 ### Melanistic Terror
-**This variant may have been designed and made by Ness.**
+**This variant was designed and made by Ness.**
 ![image](https://github.com/user-attachments/assets/9676e6bd-ca71-46fb-bc2d-d2b4ad874d09)
 Spawn Command:
 ```
@@ -203,7 +203,7 @@ Spawn Command:
 ```
 
 ### Yellow Frog
-**This variant may have been designed and made by Ness.**
+**This variant was designed and made by Ness.**
 ![image](https://github.com/user-attachments/assets/3e248920-4c6c-465c-92a6-40e11c7a2a2f)
 Spawn Command:
 ```
