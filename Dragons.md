@@ -22,6 +22,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
 - [Night Light](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Light)
 - [Skrill](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrill)
+- [Triple Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 
 ### Tidal Class
 - [Sandwraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sandwraith)
