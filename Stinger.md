@@ -1,0 +1,194 @@
+# Stinger
+
+The Stinger is a base IoB dragon, listed here for completeness.
+
+## Spawn biomes:
+```
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands"
+```
+
+## Taming:
+### Taming food:
+- Raw Mutton
+### Additional taming requirements:
+- No armour worn
+- No weapons or tools held
+
+## Variants
+### Albino Stinger
+![image](https://github.com/user-attachments/assets/1d4a5a99-d69c-4f4a-8e2f-0a871f09210a)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:albino_stinger}
+```
+
+### Allo
+![image](https://github.com/user-attachments/assets/dfb80e53-714e-411c-97d6-94b8bc1dbabe)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:allo}
+```
+
+### Badlands
+![image](https://github.com/user-attachments/assets/3c9b133d-00f0-40a2-9a04-64f43f0366cc)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:badlands}
+```
+
+### Big Eatie
+![image](https://github.com/user-attachments/assets/d110dc16-80b5-4e08-9602-620f32dd3a4e)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:big_eatie}
+```
+
+### Chaos
+![image](https://github.com/user-attachments/assets/cdf0602b-f86e-4382-8194-9f5337c5b964)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:chaos}
+```
+
+### Coastal Predator
+![image](https://github.com/user-attachments/assets/8b9a043f-f96f-454f-84f2-a14bef2dcbd6)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:chaos}
+```
+
+### Demon Carno
+![image](https://github.com/user-attachments/assets/fee4cfa4-f588-4992-aa33-14872350471d)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:demon_carno}
+```
+
+### Fang
+![image](https://github.com/user-attachments/assets/5c848f4a-8b5c-4cc7-bc5f-f322504d123a)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:fang}
+```
+
+### Giga
+![image](https://github.com/user-attachments/assets/e011e6cd-092a-4fda-9487-82d9aa719712)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:giga}
+```
+
+### Grim
+![image](https://github.com/user-attachments/assets/10dae610-cb34-4987-ab6d-0810f33f7726)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:grim}
+```
+
+### Indominus
+![image](https://github.com/user-attachments/assets/fea1f11f-aeb4-47ee-b003-619987ecc8b2)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:indominus}
+```
+
+### Kingly
+![image](https://github.com/user-attachments/assets/958116aa-1eab-46d3-8d8b-b6160e91c13a)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:kingly}
+```
+
+### Lavender
+![image](https://github.com/user-attachments/assets/8b964c1a-27d0-4b64-a8fa-6ae1b8d4bfa6)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:lavender}
+```
+
+### Leucistic Bary
+![image](https://github.com/user-attachments/assets/7c59d7e3-7022-4ea1-a450-3a95afceaba7)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:leucistic_bary}
+```
+
+### Limbo
+![image](https://github.com/user-attachments/assets/5b4ff0fa-0df8-44c7-a7c4-f82d2c42cf57)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:limbo}
+```
+
+### Little Eatie
+![image](https://github.com/user-attachments/assets/fa7c7029-d967-4eb0-9846-fdf353fe315e)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:little_eatie}
+```
+
+### Melanistic Stinger
+![image](https://github.com/user-attachments/assets/cce020a7-7081-418c-9357-4582fecd92da)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:melanistic_stinger}
+```
+
+### Mudsmasher
+![image](https://github.com/user-attachments/assets/6afd7bbd-89cf-4cd5-a582-57958185aa31)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:melanistic_stinger}
+```
+
+### Rexy
+![image](https://github.com/user-attachments/assets/e6a39eee-c9f0-443c-81aa-0f8333e30a8c)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:rexy}
+```
+
+### Sandscorcher
+![image](https://github.com/user-attachments/assets/f2655783-f387-47b4-bbfb-08f893737dcd)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:sandscorcher}
+```
+
+### Soldier Boy
+![image](https://github.com/user-attachments/assets/075bddb2-1fcf-4f85-91e6-bb2609c32205)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:soldier_boy}
+```
+
+### Titan Stinger
+![image](https://github.com/user-attachments/assets/2e1d2475-8604-4e36-a647-656e3482e006)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:titan_stinger}
+```
+
+### Toro
+![image](https://github.com/user-attachments/assets/16a63b09-3854-4226-be84-3b5d13b28b71)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:toro}
+```
+
+### Wildroar
+![image](https://github.com/user-attachments/assets/008acc94-5003-4f7a-b1e6-fde0999b4e60)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:wildroar}
+```
+
+## Credits:
+- Model: ApprenticeNecromancer
+- Texture: ApprenticeNecromancer
+- Animations: Mqze
+- Variants: ApprenticeNecromancer (and I believe possibly AuroranKingslayer), Gecko
