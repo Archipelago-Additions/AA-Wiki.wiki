@@ -18,16 +18,18 @@ The Triple Stryke is a base IoB dragon, listed here for completeness.
 ## Variants
 ### Albino Triple Stryke
 ![image](https://github.com/user-attachments/assets/286a0a2f-fbe3-4d5b-b75f-b608aed87a85)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:albino_stryke}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:albino_alpha_stryke}
 ```
 
 ### Blue
 ![image](https://github.com/user-attachments/assets/936c0384-e618-42b1-9eb2-8511a44a458d)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:blue}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:blue_alpha}
 ```
 
 ### Boreas
@@ -37,11 +39,20 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:boreas}
 ```
 
+### Common
+![image](https://github.com/user-attachments/assets/0d6560b9-e7d7-43c0-a01f-b88e2e5dcb53)
+Spawn Commands:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common_alpha}
+```
+
 ### Champion
 ![image](https://github.com/user-attachments/assets/60963494-1b56-4698-9dc7-4e7c457b5f9d)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:champion}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:champion_alpha}
 ```
 
 ### DG
@@ -53,76 +64,94 @@ Spawn Command:
 
 ### Eclipser
 ![image](https://github.com/user-attachments/assets/4b7d6119-7e34-497b-ba8d-5b098d0951db)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:eclipser}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:eclipser_alpha}
 ```
 
 ### Indo
 ![image](https://github.com/user-attachments/assets/62f9a4d6-766e-490a-9d4c-e131ed9ab567)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:indo}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:indo_alpha}
 ```
 
 ### Melanistic Triple Stryke
 ![image](https://github.com/user-attachments/assets/c2dfa8d9-7a79-4ee2-b8a3-ac5decdac3aa)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:melanistic_stryke}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:melanistic_alpha_stryke}
 ```
 
 ### Nikora Triple Stryke
 ![image](https://github.com/user-attachments/assets/cce4f01e-c940-44e8-b620-aba71ff8ddf8)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:nikora_triple_stryke}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:nikora_triple_stryke_alpha}
 ```
 
 ### Rosethorn
 ![image](https://github.com/user-attachments/assets/f7bf1bf1-b732-43c5-9e99-d694e49eb9a1)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:rosethorn}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:rosethorn_alpha}
 ```
 
 ### Scorpius
 ![image](https://github.com/user-attachments/assets/66aab6f2-97cf-407f-989d-63c6b8b8dc30)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:scorpius}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:scorpius_alpha}
 ```
 
 ### Sleuther
 ![image](https://github.com/user-attachments/assets/18537bb6-3fd0-4568-8982-e8ff655ebe11)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:sleuther}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:sleuther_alpha}
 ```
 
 ### Spyro
 ![image](https://github.com/user-attachments/assets/3e7c3f9a-e259-4eb0-9f66-7e0e57809293)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:spyro}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:spyro_alpha}
 ```
 
 ### Starstreak
 ![image](https://github.com/user-attachments/assets/5de1e036-d8b9-4c45-83be-f963f0056ded)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:starstreak}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:starstreak_alpha}
+```
+
+### Stone Mother
+![image](https://github.com/user-attachments/assets/4c4303bb-8e52-42b7-9201-1e8d1be78ff2)
+Spawn Commands:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:stone_mother}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:stone_mother_alpha}
 ```
 
 ### Triple Stryke
 ![image](https://github.com/user-attachments/assets/2f7686d4-28e8-42e4-b049-0200ae683cf1)
-Spawn Command:
+Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:triple_stryke}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:triple_stryke_alpha}
 ```
 
 ## Credits:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Gecko
+- Variants: ApprenticeNecromancer, Gecko, Sakura
