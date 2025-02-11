@@ -78,6 +78,14 @@ Spawn Commands:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:indo_alpha}
 ```
 
+### Ketillkott
+![image](https://github.com/user-attachments/assets/cc34d8c2-b9e1-42cf-a35b-6b9bea9b2b4f)
+Spawn Commands:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:ketillkott}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:ketillkott_alpha}
+```
+
 ### Melanistic Triple Stryke
 ![image](https://github.com/user-attachments/assets/c2dfa8d9-7a79-4ee2-b8a3-ac5decdac3aa)
 Spawn Commands:
