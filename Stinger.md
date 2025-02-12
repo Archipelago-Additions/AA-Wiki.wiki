@@ -33,6 +33,13 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:allo}
 ```
 
+### Austro
+![image](https://github.com/user-attachments/assets/6924f092-c59e-417e-b347-ac0fb3b65404)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:austro}
+```
+
 ### Badlands
 ![image](https://github.com/user-attachments/assets/3c9b133d-00f0-40a2-9a04-64f43f0366cc)
 Spawn Command:
@@ -45,6 +52,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:stinger ~ ~ ~ {VariantName:big_eatie}
+```
+
+### Bucky
+![image](https://github.com/user-attachments/assets/6cbd7458-2ccb-4122-b005-d3039ef4d1de)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:bucky}
 ```
 
 ### Chaos
@@ -68,11 +82,25 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:demon_carno}
 ```
 
+### Ed
+![image](https://github.com/user-attachments/assets/d161b787-1a8e-4237-ae7b-def721c5e9d2)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:ed}
+```
+
 ### Fang
 ![image](https://github.com/user-attachments/assets/5c848f4a-8b5c-4cc7-bc5f-f322504d123a)
 Spawn Command:
 ```
 /summon isleofberk:stinger ~ ~ ~ {VariantName:fang}
+```
+
+### Fire
+![image](https://github.com/user-attachments/assets/004a47f5-0967-4001-aa18-4bf796142aee)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:fire}
 ```
 
 ### Giga
@@ -89,6 +117,13 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:grim}
 ```
 
+### Ice
+![image](https://github.com/user-attachments/assets/c704a4c9-87c2-463e-9d76-8892f52d2ffc)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:ice}
+```
+
 ### Indominus
 ![image](https://github.com/user-attachments/assets/fea1f11f-aeb4-47ee-b003-619987ecc8b2)
 Spawn Command:
@@ -101,6 +136,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:stinger ~ ~ ~ {VariantName:kingly}
+```
+
+### Koko
+![image](https://github.com/user-attachments/assets/5a622d32-f631-4326-afb3-f22ecb88ea8f)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:koko}
 ```
 
 ### Lavender
@@ -145,6 +187,20 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:melanistic_stinger}
 ```
 
+### Qianblue
+![image](https://github.com/user-attachments/assets/c8e37dd6-92a7-402b-a7b9-5405d7be503e)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:qianblue}
+```
+
+### Qianred
+![image](https://github.com/user-attachments/assets/28abd5d2-0eff-4b75-91c5-2c67e00a8495)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:qianred}
+```
+
 ### Rexy
 ![image](https://github.com/user-attachments/assets/e6a39eee-c9f0-443c-81aa-0f8333e30a8c)
 Spawn Command:
@@ -159,11 +215,39 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:sandscorcher}
 ```
 
+### Scotty
+![image](https://github.com/user-attachments/assets/f70d9e35-7b47-437f-a0c7-6a6628329400)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:scotty}
+```
+
 ### Soldier Boy
 ![image](https://github.com/user-attachments/assets/075bddb2-1fcf-4f85-91e6-bb2609c32205)
 Spawn Command:
 ```
 /summon isleofberk:stinger ~ ~ ~ {VariantName:soldier_boy}
+```
+
+### Spinoraptor
+![image](https://github.com/user-attachments/assets/c652eb99-c109-48ee-a311-9090049edfc8)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:spinoraptor}
+```
+
+### Stygi
+![image](https://github.com/user-attachments/assets/8cb86e0b-341a-4266-a6aa-9c6dc446c0b5)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:stygi}
+```
+
+### Sue
+![image](https://github.com/user-attachments/assets/b1d03690-4fda-4d53-b3ec-5dd76ab9a5d3)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:sue}
 ```
 
 ### Titan Stinger
