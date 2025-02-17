@@ -19,11 +19,117 @@ The Phantom is on the Night Fury base.
 
 ## Variants
 ### Albino Phantom
-![image](https://github.com/user-attachments/assets/859480f0-4a8a-4975-9882-cd3b8871bb4e)
+![image](https://github.com/user-attachments/assets/8403e03b-aa92-4223-bdc9-f26ffdc83737)
 
 Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:albino_phantom}
+```
+
+### Apoapsis
+**This variant does not spawn naturally.**
+![image](https://github.com/user-attachments/assets/8ee71501-0e7c-4164-b2af-30a833aa3468)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:apoapsis}
+```
+
+### Blackout
+![image](https://github.com/user-attachments/assets/aea2c686-f5d1-42b6-9cb9-8ed2ff3edd31)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:blackout}
+```
+
+### Blood Phantom
+![image](https://github.com/user-attachments/assets/66b1016f-6134-4a54-a3b7-7a26461038fd)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:blood_phantom}
+```
+
+### Forest Phantom
+![image](https://github.com/user-attachments/assets/3235518f-fb04-4178-ac95-a4a199488eb0)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:forest_phantom}
+```
+
+### Melanistic Phantom
+![image](https://github.com/user-attachments/assets/1775c580-63ba-4536-965d-f6e9f19687eb)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_phantom}
+```
+
+### Night Phantom
+![image](https://github.com/user-attachments/assets/d6f63a6f-a702-41b2-b37d-66cfdaef7672)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_phantom}
+```
+
+### Pearlescent Poltergeist
+![image](https://github.com/user-attachments/assets/9ca6e9d4-a005-479c-bcc3-9f03a37fbc85)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:pearlescent_poltergeist}
+```
+
+### Periapsis
+**This variant does not spawn naturally.**
+![image](https://github.com/user-attachments/assets/061d96ee-85fe-458b-a005-35c0ec0663ca)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:periapsis}
+```
+
+### Phantom
+![image](https://github.com/user-attachments/assets/d69d70a3-7128-40f8-9992-fd56b060b2bc)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:phantom}
+```
+
+### Platinum Phantom
+![image](https://github.com/user-attachments/assets/b0228b0f-0b2a-4b9f-94fd-9e517ab217e5)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:platinum_phantom}
+```
+
+### Rise of Berk Phantom
+![image](https://github.com/user-attachments/assets/69773ac9-58d2-4823-b23e-8df32e7f2387)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:rob_phantom}
+```
+
+### Starshard
+![image](https://github.com/user-attachments/assets/f3578839-64f3-418d-8be0-75c7bb6b7517)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:starshard}
+```
+
+### Wave Phantom
+![image](https://github.com/user-attachments/assets/23fefaf2-2a73-41c2-b3d9-369e79f4a6d8)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:wave_phantom}
 ```
 
 ## Credits:
