@@ -20,7 +20,7 @@ The Stinger is a base IoB dragon, listed here for completeness.
 
 ## Variants
 ### Albino Stinger
-![image](https://github.com/user-attachments/assets/795a6cad-9af5-4e72-84f2-193371e63e9d)
+![image](https://github.com/user-attachments/assets/ae43d8fd-1e59-43ca-8c48-b77305f5d1a5)
 Spawn Command:
 ```
 /summon isleofberk:stinger ~ ~ ~ {VariantName:albino_stinger}
