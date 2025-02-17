@@ -52,11 +52,25 @@ Spawn Command:
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:cheesemonger}
 ```
 
+### Coal
+![image](https://github.com/user-attachments/assets/905082d6-c03c-4b7a-b115-e735716f49d4)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:coal}
+```
+
 ### Crubble
 ![image](https://github.com/user-attachments/assets/041f33c4-7d39-4546-be6c-bf15375deb32)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:crubble}
+```
+
+### Diamond
+![image](https://github.com/user-attachments/assets/f648de7f-6042-4b98-a370-b627a62e8fd6)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:diamond}
 ```
 
 ### Doge
@@ -66,11 +80,25 @@ Spawn Command:
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:doge}
 ```
 
+### Emerald
+![image](https://github.com/user-attachments/assets/ea1a08d8-dd36-4f26-bd10-784586fe6d27)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:emerald}
+```
+
 ### Exiled
 ![image](https://github.com/user-attachments/assets/97897f3c-e93e-4eba-8dbb-f9ac8a1e8053)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:exiled}
+```
+
+### Gold
+![image](https://github.com/user-attachments/assets/8618b41d-60de-43c4-b7d6-5d49a4f3c2f6)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:gold}
 ```
 
 ### Gronckle
@@ -94,11 +122,25 @@ Spawn Command:
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:hjarta}
 ```
 
+### Iron
+![image](https://github.com/user-attachments/assets/f654927d-c364-4dc5-a6ae-5b99617adea4)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:iron}
+```
+
 ### Junior Tuffnut Jr.
 ![image](https://github.com/user-attachments/assets/f4e88647-1a26-4525-a9fe-6974314ef8c1)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:junior_tuffnut_junior}
+```
+
+### Lapis
+![image](https://github.com/user-attachments/assets/f17c5d7d-e79e-423b-ab6b-213666030c3c)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:lapis}
 ```
 
 ### Meatlug
@@ -113,6 +155,27 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:melanistic_gronck}
+```
+
+### Nether Gold
+![image](https://github.com/user-attachments/assets/53036b47-412d-4770-acae-8216f8361c83)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:nether_gold}
+```
+
+### Netherite
+![image](https://github.com/user-attachments/assets/bc7123b6-5f2e-4695-b43c-5e5c0c0fb207)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:netherite}
+```
+
+### Redstone
+![image](https://github.com/user-attachments/assets/b8b7f52d-09b4-42af-8a87-cfb529e8bab4)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:redstone}
 ```
 
 ### Rubblegrubber
