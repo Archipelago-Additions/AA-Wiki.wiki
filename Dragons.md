@@ -14,6 +14,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Stoker Class
 - [Monstrous Nightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous-Nightmare)
+- [Silver Phantom](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Silver-Phantom)
 - [Singetail](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singetail)
 - [Terrible Terror](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Terrible-Terror)
 
