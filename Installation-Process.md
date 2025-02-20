@@ -26,3 +26,42 @@ See the video in the #video-tutorial channel on our server.
 3. Download **all five** files for AA.
 ![image](https://github.com/user-attachments/assets/e9c7b7d3-4e22-45f5-bf88-8ef2eebb83da)
 4. Launch your instance to the main menu.
+![image](https://github.com/user-attachments/assets/be793b65-9d37-4408-92d7-0f21dc9c539f)
+5. Open the options menu (bottom left button on the main menu).
+![image](https://github.com/user-attachments/assets/6be99e0e-f32c-4fd0-9ff5-9c38ad5212ca)
+6. Open the resource packs menu (bottom-most button in the left column).
+![image](https://github.com/user-attachments/assets/a6839d9d-f371-449e-8c7f-bdc2b01d2fc0)
+7. Click the "Open Pack Folder" button, then close Minecraft. Not minimised, actually closed. Otherwise these next changes will revert.
+![image](https://github.com/user-attachments/assets/cd1ac0c4-c85e-4347-aafd-2c3c6d361f5c)
+8. Take the Resource Pack file from Step 3 and place it into the folder you have just opened.
+![image](https://github.com/user-attachments/assets/1a395687-d575-41fd-be45-8ce39ac91429)
+9. Go back one folder to the root folder of the instance.
+![image](https://github.com/user-attachments/assets/e877ebf6-cca6-496b-9cfb-25d0e1fa707e)
+10. Open the config folder at the top.
+![image](https://github.com/user-attachments/assets/537bdb00-2ccd-4ad9-9bbb-8eefb6b9fd9f)
+11. Import the two TOML files and the JSON file from Step 3. Confirm to replace the files when prompted.
+![image](https://github.com/user-attachments/assets/618e7b1a-9f77-4213-af67-9a09a32d3eb0)
+12. You may now close the folder. Keep downloads open, however, as we still have the Datapack to attend to.
+13. Relaunch the instance.
+14. Renavigate to the Resource Packs menu (Steps 5-6).
+![image](https://github.com/user-attachments/assets/8d93c0f9-fb14-4fa6-bd33-0ebab611318a)
+15. Click on the picture of the Singetail on the AA pack to cause it to move to the right side of the screen.
+![image](https://github.com/user-attachments/assets/003ddab0-d50d-400e-8ffe-5d1382a5d53e)
+16. Click "Done" and allow the resource packs to reload, then return to the main menu.
+![image](https://github.com/user-attachments/assets/01afbbef-9de4-438a-ba93-08d3eb076392)
+17. Datapack: Go to the create a world menu, and set up gamerules, cheats, and the rest as per your preferences.
+![image](https://github.com/user-attachments/assets/2d500406-1f84-44bc-9aae-cfc150008c66)
+18. Click the "Datapacks" button.
+![image](https://github.com/user-attachments/assets/12b7290d-99fc-4c93-8167-a729a223101f)
+19. Drag the downloaded datapack (the last file we have left) onto the screen and drop it somewhere (location does not matter, it will always appear on the left).
+![image](https://github.com/user-attachments/assets/276519ea-4838-4969-a48e-3916b0b7f542)
+20. Click it over to the right as per Step 15 for the resource pack, and confirm to load anyway.
+![image](https://github.com/user-attachments/assets/64cb85ca-3e49-4129-83ca-53d24ed6f874)
+![image](https://github.com/user-attachments/assets/8815e9a9-a3d3-4921-b877-c76b33d9ba73)
+21. Click "Done", and then press "Create World" (this is why you set it up in Step 17, so that we could launch it directly).
+![image](https://github.com/user-attachments/assets/54dfa9c9-d266-4f56-9329-48d50c961bde)
+22. Confirm to create world with experimental settings. This is an expected but annoying behaviour of vanilla minecraft when worldgen mods such as Inferno's are in use.
+![image](https://github.com/user-attachments/assets/7e5efef9-fbce-4be6-9e88-a5a83005f0f4)
+23. Spawn a Gronckle from a spawn egg to check that the datapack is correctly installed. We use Gronckles because Hotburples spawn in plains, so they're easy to check for.
+![image](https://github.com/user-attachments/assets/93045d4b-18b6-4dc2-a33c-ec45e180c858)
+24. Unfortunately, due to Vanilla datapack code, Steps 17-22 must be repeated for each new world.
