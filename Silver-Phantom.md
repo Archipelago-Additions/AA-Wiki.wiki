@@ -58,9 +58,22 @@ Spawn Command:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:forest_phantom}
 ```
 
+### Howl
+![image](https://github.com/user-attachments/assets/1bd65d96-b0e7-460a-96eb-7a64fc2eef16)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:howl}
+```
+
+### Howl 2
+![image](https://github.com/user-attachments/assets/b4562601-fc20-41fa-9193-6ee25717b5cb)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:howl_b}
+```
+
 ### Melanistic Phantom
 ![image](https://github.com/user-attachments/assets/1775c580-63ba-4536-965d-f6e9f19687eb)
-
 Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_phantom}
@@ -68,7 +81,6 @@ Spawn Command:
 
 ### Night Phantom
 ![image](https://github.com/user-attachments/assets/d6f63a6f-a702-41b2-b37d-66cfdaef7672)
-
 Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:night_phantom}
