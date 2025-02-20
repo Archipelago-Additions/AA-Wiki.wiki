@@ -22,7 +22,7 @@ See the video in the #video-tutorial channel on our server.
 - Oculus: Shaders (**not** optimisation, despite what a lot of people have tried to tell me)
 - Inferno's IoB Addon: HTTYD odds and ends
 - Just Enough Items (JEI): AA changes recipes, you may find this useful
-![image](https://github.com/user-attachments/assets/0821cb47-f23b-43fd-98b0-c7b2211d3bdb)
+![image](https://github.com/user-attachments/assets/8e07940a-3300-4662-a5f4-54939012a2a0)
 3. Download **all five** files for AA.
 ![image](https://github.com/user-attachments/assets/e9c7b7d3-4e22-45f5-bf88-8ef2eebb83da)
 4. Launch your instance to the main menu.
