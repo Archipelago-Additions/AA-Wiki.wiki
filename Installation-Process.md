@@ -9,5 +9,20 @@
 ### Pack Download:
 AA can be downloaded from [our server](https://discord.gg/tAsbYg97Nk) or from our thread in the [NBD server](https://discord.gg/new-berks-dawn-official).
 
-### Installation Tutorial:
+### Tutorial Video:
 See the video in the #video-tutorial channel on our server.
+
+### Step-by-Step Tutorial:
+1. Create a 1.18.2 Forge instance (in a launcher of your choice, but [Modrinth](https://modrinth.com) is recommended.
+![image](https://github.com/user-attachments/assets/d28cfa20-1a78-44fa-9af9-d01907cc0028)
+2. Download the following mods: Isle of Berk, Isle of Berk Addons, Isle of Berk Variant Loader, Geckolib
+![image](https://github.com/user-attachments/assets/f0606c01-e275-47c5-9e1f-007f64ec5b69)
+2a. Recommended but not required mods:
+- Embeddium, Entity Culling, and Ferritecore: Optimisation
+- Oculus: Shaders (**not** optimisation, despite what a lot of people have tried to tell me)
+- Inferno's IoB Addon: HTTYD odds and ends
+- Just Enough Items (JEI): AA changes recipes, you may find this useful
+![image](https://github.com/user-attachments/assets/0821cb47-f23b-43fd-98b0-c7b2211d3bdb)
+3. Download **all five** files for AA.
+![image](https://github.com/user-attachments/assets/e9c7b7d3-4e22-45f5-bf88-8ef2eebb83da)
+4. Launch your instance to the main menu.
