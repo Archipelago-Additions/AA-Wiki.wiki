@@ -18,7 +18,7 @@ See the video in the #video-tutorial channel on our server.
 2. Download the following mods: Isle of Berk, Isle of Berk Addons, Isle of Berk Variant Loader, Geckolib
 ![image](https://github.com/user-attachments/assets/f0606c01-e275-47c5-9e1f-007f64ec5b69)
 2a. Recommended but not required mods:
-- Embeddium, Entity Culling, and Ferritecore: Optimisation
+- Rubidium, Entity Culling, and Ferritecore: Optimisation (Note: Do not add both Embeddium and Rubidium. They are both ports of the same mod, and will cause your game to crash if they are added together)
 - Oculus: Shaders (**not** optimisation, despite what a lot of people have tried to tell me)
 - Inferno's IoB Addon: HTTYD odds and ends
 - Just Enough Items (JEI): AA changes recipes, you may find this useful
