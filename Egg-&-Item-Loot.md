@@ -72,6 +72,9 @@ Dragon eggs and some items can be found in structure loot. What can be found whe
 - Vindicator
 - Woodland Mansion
 
+### Terrible Terror Eggs:
+- Cat Morning Gift
+
 ### Tidal Class Eggs:
 - Buried Treasure
 - Desert Pyramid
