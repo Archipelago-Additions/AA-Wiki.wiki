@@ -3,6 +3,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 ### Boulder Class
 - [Gronckle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Gronckle)
 - [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
+- [Sentinel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sentinel)
 
 ### Mystery Class
 - [Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
