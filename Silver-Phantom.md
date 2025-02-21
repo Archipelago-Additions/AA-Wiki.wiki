@@ -58,6 +58,14 @@ Spawn Command:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:forest_phantom}
 ```
 
+### Green Dragon
+![image](https://github.com/user-attachments/assets/8c4808f3-87c7-4753-8f0b-542bf6edaf86)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:green_dragon}
+```
+
 ### Howl
 ![image](https://github.com/user-attachments/assets/1bd65d96-b0e7-460a-96eb-7a64fc2eef16)
 Spawn Command:
