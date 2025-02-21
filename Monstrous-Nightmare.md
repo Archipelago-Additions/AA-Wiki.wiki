@@ -34,6 +34,13 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_nightmare}
 ```
 
+### Black Dragon
+![image](https://github.com/user-attachments/assets/32d783e0-c7b2-4aa5-bd02-ecbe28d880b3)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:black_dragon}
+```
+
 ### Bloodroot
 ![image](https://github.com/user-attachments/assets/b3be0fff-aa94-4ce5-8e7f-97b2ecb7c112)
 Spawn Command:
