@@ -3,27 +3,94 @@ The Screaming Death is on the Deadly Nadder base.
 
 ## Spawn biomes:
 ```
-    "minecraft:beach",
-    "minecraft:desert",
-    "minecraft:badlands"
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks",
+    "minecraft:stony_shore"
 ```
 
 ## Taming:
 ### Taming food:
-- Raw Cod
-- Raw Salmon
+- Raw Chicken
 ### Additional taming requirements:
-- Night Vision/Invisibility effect
 - No armour worn
 - No weapons or tools held
 
 ## Variants
-### Albino Sandwraith
-![image](https://github.com/user-attachments/assets/859480f0-4a8a-4975-9882-cd3b8871bb4e)
-
+### Black Mamba
+![image](https://github.com/user-attachments/assets/79c8796c-8109-4bb7-9c69-4782ba483875)
 Spawn Command:
 ```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:albinosw}
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:black_mamba}
+```
+
+### Deadly Death
+![image](https://github.com/user-attachments/assets/713f0f9e-5aa3-4d65-a0eb-10d03e34aec2)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:deadly_death}
+```
+
+### No Face
+![image](https://github.com/user-attachments/assets/49b11d6c-4cd7-4347-b566-9309f1043674)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:no_face}
+```
+
+### Screaming Ball
+![image](https://github.com/user-attachments/assets/99ebf209-90a0-42e5-919d-aeca2f6f0d90)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:screaming_ball}
+```
+
+### Screaming Death
+![image](https://github.com/user-attachments/assets/3575b1f5-4c17-446d-8eea-bd9ae1fc698d)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:screaming_death}
+```
+
+### Screaming Desert
+![image](https://github.com/user-attachments/assets/1fd8eea2-6194-433c-84e5-137020414254)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:screaming_desert}
+```
+
+### Sinmara
+![image](https://github.com/user-attachments/assets/55f33bae-41b1-49e3-a59b-038d6400d711)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:sinmara}
+```
+
+### Surtr
+![image](https://github.com/user-attachments/assets/bea437db-e995-451b-9d1c-6788201b1401)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:surtr}
+```
+
+### Soul Screamer
+![image](https://github.com/user-attachments/assets/36828be4-f980-4284-98e3-b74747ab02e5)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:soul_screamer}
+```
+
+### Talking Death
+![image](https://github.com/user-attachments/assets/ec577218-6ae0-413d-94ee-1d1912047d87)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:talking_death}
+```
+
+### World Serpent
+![image](https://github.com/user-attachments/assets/ec577218-6ae0-413d-94ee-1d1912047d87)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:world_serpent}
 ```
 
 ## Credits:
