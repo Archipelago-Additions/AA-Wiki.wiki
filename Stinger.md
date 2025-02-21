@@ -264,6 +264,13 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:toro}
 ```
 
+### White Dragon
+![image](https://github.com/user-attachments/assets/0effcb0c-33e8-4229-83ae-6a40886326f2)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:white_dragon}
+```
+
 ### Wildroar
 ![image](https://github.com/user-attachments/assets/008acc94-5003-4f7a-b1e6-fde0999b4e60)
 Spawn Command:
