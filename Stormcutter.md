@@ -106,6 +106,14 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:owlhoot}
 ```
 
+### Red Dragon
+![image](https://github.com/user-attachments/assets/39dba616-d70f-40cc-8b9a-d7ae82886d8c)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:owlhoot}
+```
+
 ### Serene Stormcutter
 ![image](https://github.com/user-attachments/assets/dc53d76b-1926-4152-9033-c4d2d9bf9a57)
 
