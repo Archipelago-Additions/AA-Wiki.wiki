@@ -87,7 +87,7 @@ Spawn Command:
 ```
 
 ### World Serpent
-![image](https://github.com/user-attachments/assets/ec577218-6ae0-413d-94ee-1d1912047d87)
+![image](https://github.com/user-attachments/assets/9e5b35e5-ca95-4a3b-b88c-9c9857025a2a)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:world_serpent}
