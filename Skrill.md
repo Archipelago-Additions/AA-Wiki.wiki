@@ -26,6 +26,13 @@ Spawn Command:
 /summon isleofberk:skrill ~ ~ ~ {VariantName:albino}
 ```
 
+### Blue Dragon
+![image](https://github.com/user-attachments/assets/f0aba542-b804-4285-a6a1-210db9157dc2)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:blue_dragon}
+```
+
 ### Butter
 ![image](https://github.com/user-attachments/assets/c27756a6-4c2a-4e7d-97c4-e9fa34d1ea37)
 Spawn Command:
