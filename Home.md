@@ -4,6 +4,8 @@ This page is a temporary fixture which will be completed later.
 
 Using sidebar navigation is not advised, it's chaos and makes no sense.
 
+There are assets in this pack created by persons other than those who are on the team, including models, textures, and variants. All credits, either external or otherwise, are marked in the credits section at the bottom of each dragon's page, but variants are only credited when external.
+
 For now:
 - [Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 - [Installation](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Installation-process)
