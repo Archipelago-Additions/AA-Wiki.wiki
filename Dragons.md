@@ -33,4 +33,5 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Tracker Class
 - [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
+- [Wolf-Fang](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Wolf%E2%80%90Fang)
 
