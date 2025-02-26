@@ -3,4 +3,4 @@
 
 
 
-[Dragon Directory]()
+[Dragon Directory](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
