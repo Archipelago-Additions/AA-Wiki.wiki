@@ -6,6 +6,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Sentinel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sentinel)
 
 ### Mystery Class
+- [Boneknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Boneknapper)
 - [Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 
 ### Sharp Class
