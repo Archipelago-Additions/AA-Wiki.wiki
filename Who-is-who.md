@@ -18,4 +18,4 @@ Modeller, Varianter
 Varianter
 
 ### Blue
-Varianter, Bot controller
+Varianter
