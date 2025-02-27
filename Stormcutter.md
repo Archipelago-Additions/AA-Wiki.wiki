@@ -99,6 +99,7 @@ Spawn Command:
 ```
 
 ### Owlhoot
+**This variant was designed and made by Wispy.**
 ![image](https://github.com/user-attachments/assets/5ece4f92-2d29-419c-8cce-cc609e361446)
 
 Spawn Command:
@@ -175,4 +176,4 @@ Spawn Command:
 - Model changes: Lycan
 - Texture: Sakura
 - Animations: Mqze
-- Variants: Sakura, Gecko, Roar
+- Variants: Sakura, Gecko, Roar, Wispy
