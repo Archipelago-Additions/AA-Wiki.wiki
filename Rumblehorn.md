@@ -17,7 +17,7 @@ The Rumblehorn is on the Gronckle base.
 
 ## Variants
 ### Albino Rumblehorn
-![image](https://github.com/user-attachments/assets/6a089aec-e8b5-437b-8bd3-3e1e31f9bc9a)
+![image](https://github.com/user-attachments/assets/ceae6629-0baa-4c38-ba4a-5586fcb13913)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:albino_rumble}
