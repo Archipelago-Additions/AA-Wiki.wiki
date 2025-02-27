@@ -3,17 +3,15 @@ The Rumblehorn is on the Gronckle base.
 
 ## Spawn biomes:
 ```
-    "minecraft:dripstone_caves",
-    "minecraft:eroded_badlands",
-    "minecraft:stony_shore"
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest"
 ```
 
 ## Taming:
 ### Taming food:
-- Raw Pork
-- Raw Mutton
+- Raw Beef
 ### Additional taming requirements:
-- Fire Resistance effect
 - No armour worn
 - No weapons or tools held
 
