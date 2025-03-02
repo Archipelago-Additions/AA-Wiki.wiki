@@ -4,6 +4,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Gronckle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Gronckle)
 - [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
 - [Sentinel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sentinel)
+- [Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
 
 ### Mystery Class
 - [Boneknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Boneknapper)
