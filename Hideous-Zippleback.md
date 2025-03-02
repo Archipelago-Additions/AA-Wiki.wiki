@@ -35,6 +35,7 @@ Spawn Command:
 ```
 
 ### Exiled
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/a9ce73a1-1b38-4477-8f61-0703b7a6a32b)
 Spawn Command:
 ```
@@ -42,6 +43,7 @@ Spawn Command:
 ```
 
 ### Fart & Sniff
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/d9e6a226-77c7-4adf-9879-e6a1411705f6)
 Spawn Command:
 ```
@@ -56,6 +58,7 @@ Spawn Command:
 ```
 
 ### Hamfeist
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/08537af5-5fd9-496d-92b7-bf027f192fd0)
 Spawn Command:
 ```
@@ -63,6 +66,7 @@ Spawn Command:
 ```
 
 ### Hjarta
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3013788c-8075-4111-b1cf-76126c67a6dd)
 Spawn Command:
 ```
@@ -70,6 +74,7 @@ Spawn Command:
 ```
 
 ### Hodd
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/0fb6deba-d8ce-4d06-a7b1-5fd86e0d5b0d)
 Spawn Command:
 ```
@@ -77,6 +82,7 @@ Spawn Command:
 ```
 
 ### Kandy & Kane
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/58d6ef50-16e9-46dc-aaa4-077598a8d600)
 Spawn Command:
 ```
@@ -84,6 +90,7 @@ Spawn Command:
 ```
 
 ### Leaf & Bark
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/0669d903-2e60-4b05-b431-becd35ee8818)
 Spawn Command:
 ```
@@ -98,6 +105,7 @@ Spawn Command:
 ```
 
 ### Pistill
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5485b095-4b99-48b5-a562-29034b1e1637)
 Spawn Command:
 ```
@@ -113,6 +121,7 @@ Spawn Command:
 ```
 
 ### Purple & Nurple
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/865a0bf6-7cf0-4a92-bd77-56f2d77869bc)
 Spawn Command:
 ```
@@ -120,6 +129,7 @@ Spawn Command:
 ```
 
 ### Sandr
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/83b872fe-5de0-4fbe-9045-f77e5553bb3f)
 Spawn Command:
 ```
@@ -141,6 +151,7 @@ Spawn Command:
 ```
 
 ### Whip & Lash
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/b6da83a3-9cff-497b-bbb8-03fad8455f75)
 Spawn Command:
 ```
