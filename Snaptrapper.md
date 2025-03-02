@@ -19,8 +19,71 @@ The Snaptrapper is on the Zippleback base.
 - No weapons or tools held
 
 ## Variants
+### Albino Snaptrapper
+![image](https://github.com/user-attachments/assets/5984d39a-3b01-47fd-b408-05fcca934c91)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:albino_snaptrapper}
+```
+
+### Book of Dragons Snaptrapper
+![image](https://github.com/user-attachments/assets/5c7db055-ee50-457b-9705-141d04070702)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:bod_snaptrapper}
+```
+
+### Cocotrapper
+![image](https://github.com/user-attachments/assets/edcc913a-d6a7-41b4-9d80-7541a0593fc8)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:cocotrapper}
+```
+
+### Kalanchoe
+![image](https://github.com/user-attachments/assets/91f016a8-44c0-40e8-a7c9-5759957d6299)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:kalanchoe}
+```
+
+### Maple
+![image](https://github.com/user-attachments/assets/8de16ef0-e116-4f18-97ea-6b8e1636a45f)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:maple}
+```
+
+### Melanistic Snaptrapper
+![image](https://github.com/user-attachments/assets/ff9b77ca-0c26-4192-a853-b3e82f20fe96)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:melanistic_snaptrapper}
+```
+
+### Orchids
+![image](https://github.com/user-attachments/assets/a1a62bca-6b4f-45fd-b20e-0f198042050c)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:orchids}
+```
+
+### Outsnapper
+![image](https://github.com/user-attachments/assets/a016a017-2456-49a5-8709-e9084edf9a37)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:out_snapper}
+```
+
+### Palm
+![image](https://github.com/user-attachments/assets/888e7363-152d-4bb8-9e0b-6c31c48795a8)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:palm}
+```
+
 ### Snaptrapper
-![image](https://github.com/user-attachments/assets/0bb0c49c-e000-47ca-bb88-e3a012bee03e)
+![image](https://github.com/user-attachments/assets/dba226f4-6c6c-4b5e-a1d6-aae3ae709e05)
 Spawn Command:
 ```
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:snaptrapper}
