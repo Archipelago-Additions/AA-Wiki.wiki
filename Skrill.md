@@ -20,6 +20,7 @@ The Skrill is a base IoB dragon, listed here for completeness.
 
 ## Variants
 ### Albino Skrill
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5b6e1e84-8071-4a1c-9c20-4637897ae756)
 Spawn Command:
 ```
@@ -41,6 +42,7 @@ Spawn Command:
 ```
 
 ### Crimson
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/90b37160-9f30-4e64-a522-63d70e298f16)
 Spawn Command:
 ```
@@ -48,6 +50,7 @@ Spawn Command:
 ```
 
 ### Fryir
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/56ced1c0-4edc-472c-b766-87a500f1b659)
 Spawn Command:
 ```
@@ -55,6 +58,7 @@ Spawn Command:
 ```
 
 ### Icebane
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3b21f3b2-d835-4b53-bd8c-f0944f426e10)
 Spawn Command:
 ```
@@ -76,6 +80,7 @@ Spawn Command:
 ```
 
 ### Moonshock
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/ff2b57e3-f602-42ff-8993-8131732a7097)
 Spawn Command:
 ```
@@ -83,6 +88,7 @@ Spawn Command:
 ```
 
 ### Nemesis
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/c9859036-2bb6-48ef-b0e3-11c1df10bb59)
 Spawn Command:
 ```
@@ -90,6 +96,7 @@ Spawn Command:
 ```
 
 ### Pickle
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5ab7a78e-1203-48f7-b1e3-e0d3b43b0c26)
 Spawn Command:
 ```
@@ -97,6 +104,7 @@ Spawn Command:
 ```
 
 ### Skrill
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5fc1ad01-684e-4aba-a9c0-9ba6aa90859b)
 Spawn Command:
 ```
@@ -104,6 +112,7 @@ Spawn Command:
 ```
 
 ### Spark
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f643d419-a184-4752-918b-55ecb9f41595)
 Spawn Command:
 ```
@@ -118,6 +127,7 @@ Spawn Command:
 ```
 
 ### Spring Storm
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/a478449b-5890-43ab-8705-8dbfb7023cb0)
 Spawn Command:
 ```
@@ -125,6 +135,7 @@ Spawn Command:
 ```
 
 ### Stormshadow
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/0ed2bd5b-0bd6-4bee-a706-8391bcd66105)
 Spawn Command:
 ```
@@ -132,6 +143,7 @@ Spawn Command:
 ```
 
 ### Tempest
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/b5c02779-d267-47d7-9951-3ad198ef1c68)
 Spawn Command:
 ```
@@ -139,6 +151,7 @@ Spawn Command:
 ```
 
 ### Zen
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3702248e-86ba-4eec-9ef3-01cf594eee26)
 Spawn Command:
 ```
