@@ -1,5 +1,5 @@
 # Smothering Smokebreath
-The Smokebreath is on the Terrible Terror base.
+The Smokebreath is on the Terrible Terror base. Note that this is the old model, as not all textures are yet updated for the new one.
 
 ## Spawn biomes:
 ```
