@@ -25,6 +25,7 @@ Spawn Command:
 ```
 
 ### Barn
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/0dbf3859-cf72-4a15-8817-c73317e34518)
 Spawn Command:
 ```
@@ -46,6 +47,7 @@ Spawn Command:
 ```
 
 ### Cheesemonger
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/d68534ce-df8e-48f1-89f2-f504f738a90c)
 Spawn Command:
 ```
@@ -60,6 +62,7 @@ Spawn Command:
 ```
 
 ### Crubble
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/041f33c4-7d39-4546-be6c-bf15375deb32)
 Spawn Command:
 ```
@@ -88,6 +91,7 @@ Spawn Command:
 ```
 
 ### Exiled
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/97897f3c-e93e-4eba-8dbb-f9ac8a1e8053)
 Spawn Command:
 ```
@@ -102,6 +106,7 @@ Spawn Command:
 ```
 
 ### Gronckle
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/025a8f76-a218-4778-859a-d18a871d5412)
 Spawn Command:
 ```
@@ -116,6 +121,7 @@ Spawn Command:
 ```
 
 ### Hjarta
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/31bac087-9abc-4213-a433-0b6ea7c2edd3)
 Spawn Command:
 ```
@@ -130,6 +136,7 @@ Spawn Command:
 ```
 
 ### Junior Tuffnut Jr.
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f4e88647-1a26-4525-a9fe-6974314ef8c1)
 Spawn Command:
 ```
@@ -144,6 +151,7 @@ Spawn Command:
 ```
 
 ### Meatlug
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/a60ba037-208e-42af-be61-ab5ef0ae8a89)
 Spawn Command:
 ```
@@ -179,6 +187,7 @@ Spawn Command:
 ```
 
 ### Rubblegrubber
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3a2136ff-b574-4611-b7a5-47a2eac2f171)
 Spawn Command:
 ```
@@ -186,6 +195,7 @@ Spawn Command:
 ```
 
 ### Yawnckle
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f698ef88-e4df-47b4-9dee-e36cab75c0a7)
 Spawn Command:
 ```
