@@ -21,6 +21,7 @@ The Night Fury is a base IoB dragon, listed here for completeness.
 
 ## Variants
 ### Albino Night Fury
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/205c508c-d0ea-4cfd-9b89-274e6683c479)
 
 Spawn Commands:
@@ -31,6 +32,7 @@ Spawn Commands:
 ```
 
 ### Arsian
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/c194af8e-5cd4-4312-bb90-9b035deca2b4)
 
 Spawn Commands:
@@ -41,6 +43,7 @@ Spawn Commands:
 ```
 
 ### Karma
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/a83fa6e5-a5eb-4b0f-aad9-7e91714b8f36)
 
 Spawn Commands:
@@ -61,6 +64,7 @@ Spawn Commands:
 ```
 
 ### Night Fury
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/761c6844-6e02-4b2e-b8d0-e4ad9ec89214)
 
 Spawn Commands:
@@ -71,6 +75,7 @@ Spawn Commands:
 ```
 
 ### Sentinel
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/55ee2afe-2215-4b32-be36-3dfc0ebf02f5)
 
 Spawn Commands:
@@ -81,6 +86,7 @@ Spawn Commands:
 ```
 
 ### Svartr
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/ea2e4581-1427-4372-a66e-0c154539b050)
 
 Spawn Commands:
@@ -91,6 +97,7 @@ Spawn Commands:
 ```
 
 ### Toothless
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/238cb374-32a6-4537-9e0f-428925486c1f)
 
 Spawn Commands:
