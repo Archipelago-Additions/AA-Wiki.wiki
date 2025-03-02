@@ -59,7 +59,7 @@ Spawn Command:
 ```
 
 ### Melanistic Sandwraith
-![image](https://github.com/user-attachments/assets/35d5d13b-fea9-4885-98f9-cc2f2c76154b)
+![image](https://github.com/user-attachments/assets/d1281e07-83c7-4455-8158-da5d16715eb6)
 
 Spawn Command:
 ```
