@@ -16,11 +16,74 @@ The Hotburple is on the Gronckle base.
 - No weapons or tools held
 
 ## Variants
-### Albino Rumblehorn
-![image](https://github.com/user-attachments/assets/ceae6629-0baa-4c38-ba4a-5586fcb13913)
+### Albino Hotburple
+![image](https://github.com/user-attachments/assets/9f429a65-8df2-4c71-beaa-a8555bbdeddf)
 Spawn Command:
 ```
-/summon isleofberk:gronckle ~ ~ ~ {VariantName:albino_rumble}
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:albino_hotburple}
+```
+
+### Beachcomber
+![image](https://github.com/user-attachments/assets/bca59a94-1155-46c0-b893-97968ee28605)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:beachcomber}
+```
+
+### Blistering Belcher
+![image](https://github.com/user-attachments/assets/0a68c4d1-1334-4bb2-a482-5f12853804b3)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:blistering_belcher}
+```
+
+### Bushwacker
+![image](https://github.com/user-attachments/assets/e1839c7c-a342-4986-a699-877ecc99e4af)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:bushwacker}
+```
+
+### Grump
+![image](https://github.com/user-attachments/assets/2f357892-b6bb-48cf-b40f-38bcd950698a)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:grump}
+```
+
+### Hotburple
+![image](https://github.com/user-attachments/assets/f8d87472-337d-4987-a2f5-f550c4855e42)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:hotburple}
+```
+
+### Melanistic Hotburple
+![image](https://github.com/user-attachments/assets/a4d0d374-daaf-45b2-bc96-2276233ada37)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:melanistic_hotburple}
+```
+
+### Ogre
+![image](https://github.com/user-attachments/assets/cd849b45-2646-48c3-b020-d4d2d22fe88e)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:ogre}
+```
+
+### Tomato
+![image](https://github.com/user-attachments/assets/a3c56858-01e9-49ba-9e87-966fd98d43b5)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:tomato}
+```
+
+### Varmtrykke
+![image](https://github.com/user-attachments/assets/af1177a1-a10e-4038-a12a-b140d1799cd4)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:varmtrykke}
 ```
 
 ## Credits:
