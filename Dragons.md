@@ -8,6 +8,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Mystery Class
 - [Boneknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Boneknapper)
+- [Flightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Flightmare)
 - [Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 
 ### Sharp Class
