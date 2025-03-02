@@ -42,6 +42,7 @@ Spawn Command:
 ```
 
 ### Bloodroot
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/b3be0fff-aa94-4ce5-8e7f-97b2ecb7c112)
 Spawn Command:
 ```
@@ -49,6 +50,7 @@ Spawn Command:
 ```
 
 ### Burlystorm
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/c0f2bb86-203b-407b-a0ee-042de09c2617)
 Spawn Command:
 ```
@@ -56,6 +58,7 @@ Spawn Command:
 ```
 
 ### Cardinal
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/0de9ab58-ab9b-405f-85f5-5f92cabcc1a2)
 Spawn Command:
 ```
@@ -63,6 +66,7 @@ Spawn Command:
 ```
 
 ### Carnation
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/a7e9fd3d-0ecf-43a6-b317-34e775af6b2a)
 Spawn Command:
 ```
@@ -91,6 +95,7 @@ Spawn Command:
 ```
 
 ### Exiled
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/c9144146-7b92-477e-9098-d85326299f39)
 Spawn Command:
 ```
@@ -98,6 +103,7 @@ Spawn Command:
 ```
 
 ### Fanghook
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/ba713900-82d1-4117-9aa8-4f2eb33502fa)
 Spawn Command:
 ```
@@ -105,6 +111,7 @@ Spawn Command:
 ```
 
 ### Fangmaster
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/1c99bcd8-3a24-48a4-8cd2-5073a9148949)
 Spawn Command:
 ```
@@ -141,6 +148,7 @@ Spawn Command:
 ```
 
 ### Hellebore
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5d7d8f38-bf65-49ef-89bd-8656572dc25d)
 Spawn Command:
 ```
@@ -155,6 +163,7 @@ Spawn Command:
 ```
 
 ### Hookfang
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/e4690f4d-1ef1-4014-8b7b-2e5f194b9b2a)
 Spawn Command:
 ```
@@ -183,6 +192,7 @@ Spawn Command:
 ```
 
 ### Mountain
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/c9304de2-ac1d-4ed0-8d50-43b748453e25)
 Spawn Command:
 ```
@@ -190,6 +200,7 @@ Spawn Command:
 ```
 
 ### Rainbow
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/cb0b98af-3501-421f-824e-f2e4e0351a1f)
 Spawn Command:
 ```
@@ -225,6 +236,7 @@ Spawn Command:
 ```
 
 ### Sunfyre
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/600dfaa0-6661-4338-adee-bccb3f60ce8b)
 Spawn Command:
 ```
@@ -246,6 +258,7 @@ Spawn Command:
 ```
 
 ### Tsukarion
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/e6f74363-91d2-459a-98d5-fbf78193c1b1)
 Spawn Command:
 ```
@@ -260,6 +273,7 @@ Spawn Command:
 ```
 
 ### Wolfsbane
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f9a585da-324e-48fc-b5c1-0ffb2774afe0)
 Spawn Command:
 ```
