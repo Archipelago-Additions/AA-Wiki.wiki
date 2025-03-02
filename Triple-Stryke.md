@@ -25,6 +25,7 @@ Spawn Commands:
 ```
 
 ### Blue
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/936c0384-e618-42b1-9eb2-8511a44a458d)
 Spawn Commands:
 ```
@@ -33,6 +34,7 @@ Spawn Commands:
 ```
 
 ### Boreas
+**Base IoB variant, by Gecko.**
 ![image](https://github.com/user-attachments/assets/0cb5e5b5-6a2e-482f-9c98-7fcb0d17f117)
 Spawn Command:
 ```
@@ -48,6 +50,7 @@ Spawn Commands:
 ```
 
 ### Champion
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/60963494-1b56-4698-9dc7-4e7c457b5f9d)
 Spawn Commands:
 ```
@@ -63,6 +66,7 @@ Spawn Command:
 ```
 
 ### Eclipser
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/4b7d6119-7e34-497b-ba8d-5b098d0951db)
 Spawn Commands:
 ```
@@ -95,6 +99,7 @@ Spawn Commands:
 ```
 
 ### Nikora Triple Stryke
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/cce4f01e-c940-44e8-b620-aba71ff8ddf8)
 Spawn Commands:
 ```
@@ -103,6 +108,7 @@ Spawn Commands:
 ```
 
 ### Rosethorn
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f7bf1bf1-b732-43c5-9e99-d694e49eb9a1)
 Spawn Commands:
 ```
@@ -119,6 +125,7 @@ Spawn Commands:
 ```
 
 ### Sleuther
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/18537bb6-3fd0-4568-8982-e8ff655ebe11)
 Spawn Commands:
 ```
@@ -127,6 +134,7 @@ Spawn Commands:
 ```
 
 ### Spyro
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3e7c3f9a-e259-4eb0-9f66-7e0e57809293)
 Spawn Commands:
 ```
@@ -135,6 +143,7 @@ Spawn Commands:
 ```
 
 ### Starstreak
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5de1e036-d8b9-4c45-83be-f963f0056ded)
 Spawn Commands:
 ```
@@ -151,6 +160,7 @@ Spawn Commands:
 ```
 
 ### Triple Stryke
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/2f7686d4-28e8-42e4-b049-0200ae683cf1)
 Spawn Commands:
 ```
