@@ -3,8 +3,7 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 
 ## Spawn biomes:
 ```
-    "minecraft:dripstone_caves",
-    "minecraft:eroded_badlands",
+    "minecraft:jagged_peaks",
     "minecraft:stony_shore"
 ```
 
