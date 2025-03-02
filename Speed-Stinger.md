@@ -29,6 +29,7 @@ Spawn Command:
 ```
 
 ### Floutscout
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/6238c37d-b58f-4f55-90c7-383287ca9998)
 Spawn Command:
 ```
@@ -36,6 +37,7 @@ Spawn Command:
 ```
 
 ### Floutscout Leader
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5d1176db-6be3-415d-ae7a-145c80c40861)
 Spawn Command:
 ```
@@ -43,6 +45,7 @@ Spawn Command:
 ```
 
 ### Ice Breaker
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/cce0f94e-6087-4bc3-9302-92422a5827c2)
 Spawn Command:
 ```
@@ -50,6 +53,7 @@ Spawn Command:
 ```
 
 ### Ice Breaker Leader
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/0853e6a7-d4de-4c78-b625-42e588c6d9d0)
 Spawn Command:
 ```
@@ -78,6 +82,7 @@ Spawn Command:
 ```
 
 ### Speed Stinger
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/12997621-9734-43bb-8a87-e10acc3f1559)
 Spawn Command:
 ```
@@ -85,6 +90,7 @@ Spawn Command:
 ```
 
 ### Speed Stinger Leader
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/cb27af86-2277-4bfe-b98c-c6bc3235a166)
 Spawn Command:
 ```
@@ -92,6 +98,7 @@ Spawn Command:
 ```
 
 ### Sweet Sting
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/e70e9520-277b-4437-a21b-9da5abb07589)
 Spawn Command:
 ```
@@ -99,6 +106,7 @@ Spawn Command:
 ```
 
 ### Sweet Sting Leader
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/952c5ec3-5fbb-49cf-9e53-2f010b442abf)
 Spawn Command:
 ```
