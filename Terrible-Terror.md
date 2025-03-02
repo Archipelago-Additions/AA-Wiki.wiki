@@ -33,6 +33,7 @@ Spawn Command:
 ```
 
 ### Blar
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/264a233b-7c78-4c31-8de3-6d79748349b3)
 Spawn Command:
 ```
@@ -48,6 +49,7 @@ Spawn Command:
 ```
 
 ### Chomp
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/71812ede-904e-4ad7-af58-816476227c04)
 Spawn Command:
 ```
@@ -76,6 +78,7 @@ Spawn Command:
 ```
 
 ### Head
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/b13ab7b9-e695-4974-a112-efd0b537e4ec)
 Spawn Command:
 ```
@@ -83,6 +86,7 @@ Spawn Command:
 ```
 
 ### Iggy
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/dedfb3e8-06c6-4fdc-b00b-eddc159f410a)
 Spawn Command:
 ```
@@ -140,6 +144,7 @@ Spawn Command:
 ```
 
 ### Pain
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/e214d600-e230-4250-a706-14705e1e255a)
 Spawn Command:
 ```
@@ -154,6 +159,7 @@ Spawn Command:
 ```
 
 ### Sharpshot
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/21018062-1293-4578-844e-8025a4414a48)
 Spawn Command:
 ```
@@ -161,6 +167,7 @@ Spawn Command:
 ```
 
 ### Sneaky
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/8774d02a-aed9-4d72-8107-a64e56bae940)
 Spawn Command:
 ```
@@ -168,6 +175,7 @@ Spawn Command:
 ```
 
 ### Terrible Terror
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/7c0ddbdb-80d9-4eb1-8727-16bb6e9426dd)
 Spawn Command:
 ```
@@ -175,6 +183,7 @@ Spawn Command:
 ```
 
 ### Terror
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3198dbcf-a15d-4094-89d6-f5fcc6a602b8)
 Spawn Command:
 ```
@@ -182,6 +191,7 @@ Spawn Command:
 ```
 
 ### Titanwing Terror
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/4dd5d090-e65f-4860-a2d9-448d7e9a0ff4)
 Spawn Command:
 ```
