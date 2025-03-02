@@ -14,6 +14,7 @@ The Night Light is a base IoB dragon, listed here for completeness.
 
 ## Variants
 ### Appaloosa
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/a943f704-1777-4cd6-8648-dcacf1bb883a)
 Spawn Commands:
 ```
@@ -22,6 +23,7 @@ Spawn Commands:
 ```
 
 ### Ashwing
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f68bdd5f-4a50-4507-990d-a2d11f7799e2)
 Spawn Commands:
 ```
@@ -30,6 +32,7 @@ Spawn Commands:
 ```
 
 ### Dart
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/14a82ab6-715c-476b-8dc1-9a73bb345c99)
 Spawn Commands:
 ```
@@ -38,6 +41,7 @@ Spawn Commands:
 ```
 
 ### Dusk
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5622d48f-6283-474b-8eb4-85b64e805555)
 Spawn Commands:
 ```
@@ -46,6 +50,7 @@ Spawn Commands:
 ```
 
 ### Harlequeen
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/41c6dbd4-4852-4452-8d33-fea9941ebae5)
 Spawn Commands:
 ```
@@ -54,6 +59,7 @@ Spawn Commands:
 ```
 
 ### Iridescence
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/1f0e1bca-58c2-4baf-a8dc-4f334d7498d2)
 Spawn Commands:
 ```
@@ -62,6 +68,7 @@ Spawn Commands:
 ```
 
 ### Leopard
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/633cbb9c-4d1e-4a5a-9f09-f7598f33564a)
 Spawn Commands:
 ```
@@ -70,6 +77,7 @@ Spawn Commands:
 ```
 
 ### Nightdancer
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/fea6ec3e-c7ea-4c4c-98fa-bdf10338c614)
 Spawn Commands:
 ```
@@ -78,6 +86,7 @@ Spawn Commands:
 ```
 
 ### Pouncer
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/fdde0956-bb0a-4c85-8a55-fa58b3841fb4)
 Spawn Commands:
 ```
@@ -86,6 +95,7 @@ Spawn Commands:
 ```
 
 ### Ruffrunner
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/2ed27400-611b-4a03-b13d-484c9c08cf39)
 Spawn Commands:
 ```
@@ -94,6 +104,7 @@ Spawn Commands:
 ```
 
 ### Skydancer
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/8be7ea38-7d81-45cb-bd07-9a2009121129)
 Spawn Commands:
 ```
