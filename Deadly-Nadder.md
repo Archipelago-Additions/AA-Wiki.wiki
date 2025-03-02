@@ -26,6 +26,7 @@ Spawn Command:
 ```
 
 ### Barklethorn
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/9c7d830f-cf64-469a-aecb-feb5255af97b)
 Spawn Command:
 ```
@@ -33,6 +34,7 @@ Spawn Command:
 ```
 
 ### Bork Week
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/b218c04e-a661-496b-97a2-e5a33ad7a2b8)
 Spawn Command:
 ```
@@ -47,6 +49,7 @@ Spawn Command:
 ```
 
 ### Deadly Nadder
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/caed3b87-cb24-45b4-b46c-18253e2c39ab)
 Spawn Command:
 ```
@@ -54,6 +57,7 @@ Spawn Command:
 ```
 
 ### Flystorm
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/fd6ab0d2-e46a-4ba0-9f57-a582adea8149)
 Spawn Command:
 ```
@@ -61,6 +65,7 @@ Spawn Command:
 ```
 
 ### Hjaldr
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/45ac380f-8631-410c-9032-59f5fc3bb3c8)
 Spawn Command:
 ```
@@ -68,6 +73,7 @@ Spawn Command:
 ```
 
 ### Hjarta
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/8989c798-79e7-4fc9-a2fd-5a7df9761d88)
 Spawn Command:
 ```
@@ -75,6 +81,7 @@ Spawn Command:
 ```
 
 ### Kingstail
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/49ed4cf2-29b4-473f-bf1e-03db2ff22fd1)
 Spawn Command:
 ```
@@ -82,6 +89,7 @@ Spawn Command:
 ```
 
 ### Lethal Lancebeak
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/09924737-ad3c-4863-b5bc-f405c109ab78)
 Spawn Command:
 ```
@@ -117,6 +125,7 @@ Spawn Command:
 ```
 
 ### Scardian
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5ab71ba8-4df6-46b9-b65a-47f8a981bbd4)
 Spawn Command:
 ```
@@ -131,6 +140,7 @@ Spawn Command:
 ```
 
 ### Springshedder
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/376a71dc-1039-4e6d-854a-2e570659ceee)
 Spawn Command:
 ```
@@ -138,6 +148,7 @@ Spawn Command:
 ```
 
 ### Stormfly
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/db05d57a-b0f9-4c8a-bfc2-3f418cefe713)
 Spawn Command:
 ```
