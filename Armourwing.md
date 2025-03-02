@@ -1,11 +1,11 @@
 # Armourwing
-The Armourwing is on the Monstrous Nightmare base.
+The Armourwing is on the Monstrous Nightmare base. Note that this page uses the old base texture, as the new one is unrevealed and not all variants are yet converted.
 
 ## Spawn biomes:
 ```
-    "minecraft:dripstone_caves",
+    "minecraft:sparse_jungle",
     "minecraft:eroded_badlands",
-    "minecraft:stony_shore"
+    "minecraft:forest"
 ```
 
 ## Taming:
@@ -18,11 +18,74 @@ The Armourwing is on the Monstrous Nightmare base.
 - No weapons or tools held
 
 ## Variants
-### Albino Boneknapper
-![image](https://github.com/user-attachments/assets/6a089aec-e8b5-437b-8bd3-3e1e31f9bc9a)
+### Albino Armourwing
+![image](https://github.com/user-attachments/assets/467c5c18-2743-46b7-82ba-ddfc55052b2d)
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_boneknapper}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_armorwing}
+```
+
+### Armourwing
+![image](https://github.com/user-attachments/assets/41c20dfb-8a31-4f32-9200-98b1dd2ed137)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:armorwing}
+```
+
+### Battlenaenae
+![image](https://github.com/user-attachments/assets/aae6d3f7-8272-478d-a5ca-985dd994427d)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:battlenaenae}
+```
+
+### Battlewhip
+![image](https://github.com/user-attachments/assets/8f89749b-27d6-4016-8a91-49272394b347)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:battlewhip}
+```
+
+### Copperwing
+![image](https://github.com/user-attachments/assets/7c9ea319-70bb-42e1-a9a5-cc811a8fbf13)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:copperwing}
+```
+
+### Diamondback
+![image](https://github.com/user-attachments/assets/4af4bc54-9bbc-46fd-8a89-b0a63e10d6fc)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:diamondback}
+```
+
+### Emerald Guardian
+![image](https://github.com/user-attachments/assets/36aa88e1-970d-4c1f-8e43-307882fc778a)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:emerald_guardian}
+```
+
+### Goldrush
+![image](https://github.com/user-attachments/assets/a228a121-26ea-487f-89d3-a5c8f2507563)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:goldrush}
+```
+
+### Netherwing
+![image](https://github.com/user-attachments/assets/96720709-fe40-482d-99b3-810ba896e48d)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:netherwing}
+```
+
+### Melanistic Armourwing
+![image](https://github.com/user-attachments/assets/d2405686-09a0-450a-9f73-43a5e849d3e2)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_armorwing}
 ```
 
 ## Credits:
