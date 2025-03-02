@@ -1,5 +1,5 @@
 # Snaptrapper
-The Snaptrapper is on the Deadly Nadder base.
+The Snaptrapper is on the Zippleback base.
 
 ## Spawn biomes:
 ```
