@@ -10,8 +10,11 @@ The Snaptrapper is on the Zippleback base.
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
+- Raw Cod
+- Raw Salmon
+- Tropical Fish
 ### Additional taming requirements:
+- Strength effect
 - No armour worn
 - No weapons or tools held
 
