@@ -41,6 +41,7 @@ Spawn Command:
 ```
 
 ### Badlands
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3c9b133d-00f0-40a2-9a04-64f43f0366cc)
 Spawn Command:
 ```
@@ -69,6 +70,7 @@ Spawn Command:
 ```
 
 ### Coastal Predator
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/8b9a043f-f96f-454f-84f2-a14bef2dcbd6)
 Spawn Command:
 ```
@@ -132,6 +134,7 @@ Spawn Command:
 ```
 
 ### Kingly
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/958116aa-1eab-46d3-8d8b-b6160e91c13a)
 Spawn Command:
 ```
@@ -181,6 +184,7 @@ Spawn Command:
 ```
 
 ### Mudsmasher
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/6afd7bbd-89cf-4cd5-a582-57958185aa31)
 Spawn Command:
 ```
@@ -209,6 +213,7 @@ Spawn Command:
 ```
 
 ### Sandscorcher
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f2655783-f387-47b4-bbfb-08f893737dcd)
 Spawn Command:
 ```
@@ -251,6 +256,7 @@ Spawn Command:
 ```
 
 ### Titan Stinger
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/2e1d2475-8604-4e36-a647-656e3482e006)
 Spawn Command:
 ```
@@ -272,6 +278,7 @@ Spawn Command:
 ```
 
 ### Wildroar
+**Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/008acc94-5003-4f7a-b1e6-fde0999b4e60)
 Spawn Command:
 ```
