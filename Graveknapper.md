@@ -84,4 +84,4 @@ Spawn Command:
 - Model changes: Lycan
 - Texture: Lycan, ApprenticeNecromancer
 - Animations: Mqze
-- Variants: Gecko
+- Variants: Gecko, Lycan, DragonTamer
