@@ -14,6 +14,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Flightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Flightmare)
 - [Hideous Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 - [Smothering Smokebreath](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Smothering-Smokebreath)
+- [Snaptrapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snaptrapper)
 
 ### Sharp Class
 - [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
