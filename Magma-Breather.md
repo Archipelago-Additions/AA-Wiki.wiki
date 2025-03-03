@@ -1,0 +1,93 @@
+# Magma Breather
+The Magma Breather is on the Gronckle base.
+
+## Spawn biomes:
+```
+    "minecraft:badlands",
+    "minecraft:bamboo_jungle"
+```
+
+## Taming:
+### Taming food:
+- Raw Beef
+### Additional taming requirements:
+- No armour worn
+- No weapons or tools held
+
+## Variants
+### Albino Magma Breather
+![image](https://github.com/user-attachments/assets/2ab29392-b995-4b2a-998e-05f6de9869e6)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:albino_magma}
+```
+
+### Butterball
+![image](https://github.com/user-attachments/assets/af5c5f6f-31aa-4f12-8e9c-f71d32adf6e6)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:butterball}
+```
+
+### Magma Breather
+![image](https://github.com/user-attachments/assets/204e918f-78fd-4875-a44d-2c7d2709c5df)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:magma_breather}
+```
+
+### Melanistic Magma Breather
+![image](https://github.com/user-attachments/assets/f83bb399-0752-4834-acce-2d8d5fa9df90)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:melanistic_magma}
+```
+
+### Peppa
+![image](https://github.com/user-attachments/assets/0ec2c939-dfee-40ea-abf0-8971cedb7181)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:peppa}
+```
+
+### Red
+![image](https://github.com/user-attachments/assets/494b0009-d755-478b-9c3b-0825ed11bdce)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:red}
+```
+
+### Toxin Breather
+![image](https://github.com/user-attachments/assets/3c3a6b34-5efa-41ac-a6a5-04b9b996e794)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:toxin_breather}
+```
+
+### Truffle
+![image](https://github.com/user-attachments/assets/48daafe6-06f1-486c-8ce9-976460bacca6)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:truffle}
+```
+
+### Whale
+![image](https://github.com/user-attachments/assets/edf39467-fada-4a07-9b33-fc32695f8154)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:whale}
+```
+
+### Zogler
+![image](https://github.com/user-attachments/assets/eb1434ed-24d3-4966-adc6-4cca74f331d7)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:zogler}
+```
+
+## Credits:
+- Model base: ApprenticeNecromancer
+- Model changes: Lycan
+- Texture: Lycan
+- Animations: Mqze
+- Variants: Gecko, Lycan
