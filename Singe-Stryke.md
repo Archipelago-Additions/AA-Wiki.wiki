@@ -14,8 +14,7 @@ The Singe Stryke is on the Triple Stryke base.
 ### Taming food:
 - Raw Beef
 ### Additional taming requirements:
-- No armour worn
-- No weapons or tools held
+- Violence
 
 ## Variants
 ### Albino Rumblehorn
@@ -30,4 +29,4 @@ Spawn Command:
 - Model changes: Sakura
 - Texture: ApprenticeNecromaner, Sakura
 - Animations: Mqze
-- Variants: Sakura, DragonTamer
+- Variants: Sakura, DragonTamer, Mqze
