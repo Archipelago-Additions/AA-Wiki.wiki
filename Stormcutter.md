@@ -176,4 +176,4 @@ Spawn Command:
 - Model changes: Lycan
 - Texture: Sakura
 - Animations: Mqze
-- Variants: Sakura, Gecko, Roar, Wispy
+- Variants: Sakura, Gecko, Roar, Wispy, Deathbringerva
