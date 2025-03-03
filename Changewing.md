@@ -93,4 +93,4 @@ Spawn Command:
 - Model changes: SomeGuy
 - Texture: Immersed
 - Animations: Mqze
-- Variants: SomeGuy, Immersed, Gecko
+- Variants: Gecko, Lycan, Mqze
