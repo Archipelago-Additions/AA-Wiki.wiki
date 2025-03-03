@@ -16,11 +16,11 @@ The Dramillion is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
-### Bone Mamba
-![image](https://github.com/user-attachments/assets/a9fc8100-423b-461c-a1be-e39acd7ba4c6)
+### Dramillion
+![image](https://github.com/user-attachments/assets/f31ba006-ff83-43e6-b957-75446078b6a9)
 Spawn Command:
 ```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:bone_mamba}
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:dramillion}
 ```
 
 ## Credits:
