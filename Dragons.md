@@ -34,6 +34,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Terrible Terror](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Terrible-Terror)
 
 ### Strike Class
+- [Deathgripper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathgripper)
 - [Light Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Fury)
 - [Light Night](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Night)
 - [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
