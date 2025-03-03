@@ -58,6 +58,13 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:ragnarok}
 ```
 
+### Silent Grave
+![image](https://github.com/user-attachments/assets/7738a98f-a75f-4a96-9eaa-60896e0194aa)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:silent_grave}
+```
+
 ### Tannkrem
 ![image](https://github.com/user-attachments/assets/40b2ab08-58dd-4efe-9b4a-fce64e0a234b)
 Spawn Command:
