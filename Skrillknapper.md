@@ -1,0 +1,33 @@
+# Skrillknapper
+The Skrillknapper is on the Skrill base.
+
+## Spawn biomes:
+```
+    "minecraft:dripstone_caves",
+    "minecraft:eroded_badlands",
+    "minecraft:stony_shore"
+```
+
+## Taming:
+### Taming food:
+- Raw Pork
+- Raw Mutton
+### Additional taming requirements:
+- Fire Resistance effect
+- No armour worn
+- No weapons or tools held
+
+## Variants
+### Albino Boneknapper
+![image](https://github.com/user-attachments/assets/6a089aec-e8b5-437b-8bd3-3e1e31f9bc9a)
+Spawn Command:
+```
+/summon isleofberk:skrill~ ~ ~ {VariantName:albino_boneknapper}
+```
+
+## Credits:
+- Model base: ApprenticeNecromancer
+- Model changes: Lycan
+- Texture: Lycan, ApprenticeNecromancer
+- Animations: Mqze
+- Variants: Gecko, Sakura
