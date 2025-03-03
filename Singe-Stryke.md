@@ -1,5 +1,6 @@
 # Singe Stryke
 "*A rose by any other name is just as sweet.*"
+
 The Singe Stryke is on the Triple Stryke base. 
 
 ## Spawn biomes:
