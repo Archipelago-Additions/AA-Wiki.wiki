@@ -10,6 +10,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
 
 ### Mystery Class
+- [Ancient Grovewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Ancient-Grovewing)
 - [Armourwing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Armourwing)
 - [Boneknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Boneknapper)
 - [Changewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Changewing)
