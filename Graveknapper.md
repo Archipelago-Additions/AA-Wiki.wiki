@@ -16,11 +16,53 @@ The Graveknapper is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
+### Bone Mamba
+![image](https://github.com/user-attachments/assets/a9fc8100-423b-461c-a1be-e39acd7ba4c6)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:bone_mamba}
+```
+
+### Brann
+![image](https://github.com/user-attachments/assets/453c199f-84e0-4892-b6e7-6cb6dc700135)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:brann}
+```
+
+### Bushviper
+![image](https://github.com/user-attachments/assets/5170821d-7a2a-4c99-85ef-7d1018d7e990)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:bushviper}
+```
+
 ### Graveknapper
 ![image](https://github.com/user-attachments/assets/3f949249-ca3a-44f2-98ed-34e1ed3aa0ce)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:graveknapper}
+```
+
+### Hell's Grave
+![image](https://github.com/user-attachments/assets/c0597554-fe47-4ce3-96f3-933bc055c81e)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:hells_grave}
+```
+
+### Ragnarok
+![image](https://github.com/user-attachments/assets/23651a8c-b1b6-46f7-a117-803f65c466ae)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:ragnarok}
+```
+
+### Tannkrem
+![image](https://github.com/user-attachments/assets/40b2ab08-58dd-4efe-9b4a-fce64e0a234b)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:tannkrem}
 ```
 
 ### Warbat
