@@ -9,6 +9,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Mystery Class
 - [Boneknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Boneknapper)
+- [Changewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Changewing)
 - [Flightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Flightmare)
 - [Hideous Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 - [Smothering Smokebreath](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Smothering-Smokebreath)
@@ -33,6 +34,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
 - [Night Light](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Light)
 - [Skrill](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrill)
+- [Skrillknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillknapper)
 - [Triple Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 
 ### Tidal Class
