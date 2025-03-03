@@ -1,8 +1,10 @@
 AA adds a wide range of dragons. For convenience these are each given their own pages. These are sorted by class here and then alphabetically. Nadders are considered Sharp, but are also listed as Tracker.
 
 ### Boulder Class
+- [Graveknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Graveknapper)
 - [Gronckle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Gronckle)
 - [Hotburple](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hotburple)
+- [Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle)
 - [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
 - [Sentinel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sentinel)
 - [Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
