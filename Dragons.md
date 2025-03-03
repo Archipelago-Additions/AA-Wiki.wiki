@@ -38,6 +38,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Light Night](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Light-Night)
 - [Night Fury](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Fury)
 - [Night Light](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Night-Light)
+- [Singe Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singe-Stryke)
 - [Skrill](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrill)
 - [Skrillknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillknapper)
 - [Triple Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
