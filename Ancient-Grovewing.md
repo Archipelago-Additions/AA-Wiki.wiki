@@ -23,6 +23,7 @@ Spawn Command:
 ```
 
 ## Credits:
+- Concept: Blue
 - Model: GrayDoesn'tExist
 - Rigging: Sakura
 - Texture: Chrys
