@@ -26,6 +26,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Razorwhip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Razorwhip)
 - [Scuttleclaw](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Scuttleclaw)
 - [Speed Stinger](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
+- [Speed Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stryke)
 - [Stinger](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stinger)
 - [Stormcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Stormcutter)
 
