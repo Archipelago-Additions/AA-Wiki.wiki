@@ -22,6 +22,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Sharp Class
 - [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
+- [Deathly Galeslash](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathly-Galeslash)
 - [Razorwhip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Razorwhip)
 - [Scuttleclaw](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Scuttleclaw)
 - [Speed Stinger](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
