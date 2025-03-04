@@ -14,6 +14,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Armourwing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Armourwing)
 - [Boneknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Boneknapper)
 - [Changewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Changewing)
+- [Dramillion](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dramillion)
 - [Flightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Flightmare)
 - [Hideous Zippleback](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hideous-Zippleback)
 - [Smothering Smokebreath](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Smothering-Smokebreath)
