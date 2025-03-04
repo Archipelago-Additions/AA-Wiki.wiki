@@ -98,7 +98,7 @@ Spawn Command:
 ![image](https://github.com/user-attachments/assets/64d3f13c-8a1f-4653-a238-efdd41950124)
 Spawn Command:
 ```
-/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:melanistic_speed_stryke}
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:conlectus}
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:oceanus}
 ```
 
