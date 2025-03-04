@@ -48,7 +48,7 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:alpha_blood_stalker}
 ```
 
-### Colelure
+### Coleure
 ![image](https://github.com/user-attachments/assets/1d9dbc45-b137-448e-b8ef-4fa29fcab181)
 ![image](https://github.com/user-attachments/assets/9e0c330e-7850-4e27-a4b1-e757d36923d3)
 Spawn Command:
