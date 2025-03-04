@@ -97,7 +97,7 @@ Spawn Command:
 
 ## Credits:
 - Model base: ApprenticeNecromancer
-- Model changes: Mqze, Immersed
+- Model changes: Immersed, Mqze, Lycan
 - Texture: Immersed
 - Animations: Mqze
 - Variants: Immersed, Sakura
