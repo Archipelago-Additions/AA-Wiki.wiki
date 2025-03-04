@@ -2,10 +2,7 @@
 The Grovewing is on the Monstrous Nightmare base.
 
 ## Spawn biomes:
-```
-    "minecraft:frozen_peaks",
-    "minecraft:windswept_hills"
-```
+The Grovewing does not spawn. It can be found, however. Details will be revealed presently.
 
 ## Taming:
 ### Taming food:
