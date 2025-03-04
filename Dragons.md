@@ -46,6 +46,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Skrillcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillcutter)
 - [Skrillknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillknapper)
 - [Triple Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
+- [Woolly Howl](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Woolly-Howl)
 
 ### Tidal Class
 - [Sandwraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sandwraith)
