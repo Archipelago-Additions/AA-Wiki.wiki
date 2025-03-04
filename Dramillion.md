@@ -3,9 +3,8 @@ The Dramillion is on the Deadly Nadder base.
 
 ## Spawn biomes:
 ```
-    "minecraft:jagged_peaks",
-    "minecraft:stony_shore",
-    "minecraft:dripstone_caves"
+    "minecraft:taiga",
+    "minecraft:windswept_forest"
 ```
 
 ## Taming:
