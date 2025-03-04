@@ -21,6 +21,34 @@ Spawn Command:
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:albino_speed_stinger}
 ```
 
+### Blue
+![image](https://github.com/user-attachments/assets/52d7427a-7eb8-478c-9a3c-567842db5816)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:blue}
+```
+
+### Charlie
+![image](https://github.com/user-attachments/assets/927da508-92e6-4ad9-a440-b2475bbbb608)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:charlie}
+```
+
+### Delta
+![image](https://github.com/user-attachments/assets/0c09c944-60ff-4b2e-80d2-b9677ec34731)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:delta}
+```
+
+### Echo
+![image](https://github.com/user-attachments/assets/a4d06637-71e0-40af-a73c-0b495a3ef995)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:echo}
+```
+
 ### Exotic
 ![image](https://github.com/user-attachments/assets/f61e94da-5033-449c-8b1c-09a97fc3fc3d)
 Spawn Command:
@@ -42,6 +70,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:floutscout_leader}
+```
+
+### Ghost
+![image](https://github.com/user-attachments/assets/12838b02-5100-4835-9d20-01dcd687bac5)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:ghost}
 ```
 
 ### Ice Breaker
@@ -81,6 +116,20 @@ Spawn Command:
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:melanistic_speed_stinger}
 ```
 
+### Panthera
+![image](https://github.com/user-attachments/assets/711be08f-8712-4ca3-affe-b3ba6a4587fd)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:panthera}
+```
+
+### Red
+![image](https://github.com/user-attachments/assets/2ffa1364-f98f-4504-815f-887c91944a8d)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:red}
+```
+
 ### Speed Stinger
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/12997621-9734-43bb-8a87-e10acc3f1559)
@@ -111,6 +160,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:sweet_sting_leader}
+```
+
+### Tiger
+![image](https://github.com/user-attachments/assets/c4c57b0d-0117-4def-af9b-34e95f3b3e73)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:tiger}
 ```
 
 ### Timberprickle
