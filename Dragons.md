@@ -33,6 +33,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Monstrous Nightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous-Nightmare)
 - [Silver Phantom](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Silver-Phantom)
 - [Singetail](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singetail)
+- [Storming Nightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Storming-Nightmare)
 - [Terrible Terror](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Terrible-Terror)
 
 ### Strike Class
