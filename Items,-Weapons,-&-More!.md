@@ -168,7 +168,11 @@ Fireworms (Stegos Dragon Addon)
 
 [Trader Johann]()
 
-## Dragon Training Items
+## Credits:
+- Texture bases: Lycan, GACMD Team
+- Textures: Lycan
+
+# Dragon Training Items
 All the items & weapons below can be used to control your dragon as if you were using a Stick! 
 
 ### Dragon Nip
@@ -224,5 +228,4 @@ Breaking Tall Grass (Dragon Nip Plant)
 [Trader Johann]()
 
 ## Credits:
-- Texture bases: Lycan, GACMD Team
 - Textures: Lycan
