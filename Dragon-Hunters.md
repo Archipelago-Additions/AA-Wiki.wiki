@@ -34,8 +34,12 @@ Spawn Command:
 /summon minecraft:ravager ~ ~ ~
 ```
 
-## Dragon Hunter Items
-### Dragon Hunter Armor
+## Credits:
+- Model base: Mojang
+- Texture: Lycan
+
+## Dragon Hunter Armor
+### Replaces Chainmail Armor
 ![dragon hunter armour](https://github.com/user-attachments/assets/7a3fde36-b024-4f36-a669-82088eb1e160)
 
 Dropped by:
@@ -61,9 +65,6 @@ Armorer Villager
 [Dragon Hunter Trader]()
 
 Recipe:
-
-
-
 
 ## Credits:
 - Model base: Mojang
