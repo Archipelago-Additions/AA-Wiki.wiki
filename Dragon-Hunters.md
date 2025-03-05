@@ -45,7 +45,10 @@ Dropped by:
 Give Command:
 ```
 /give minecraft:chainmail_boots
+```
+```
 /give minecraft:chainmail_chestplate
+```
 /give minecraft:chainmail_helmet
 /give minecraft:chainmail_leggings
 ```
