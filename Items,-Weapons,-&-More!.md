@@ -16,19 +16,12 @@ Fireworm Queens (Stegos Dragon Addon)
 
 ```
 minecraft:abandoned_mineshaft
-
 minecraft:bastion
-
 minecraft:desert_pyramid
-
 minecraft:jungle_temple
-
 minecraft:pillager_outpost
-
 minecraft:ruined_portal
-
 minecraft:stronghold
-
 minecraft:woodland_mansion
 ```
 
