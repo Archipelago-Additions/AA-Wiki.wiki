@@ -72,6 +72,10 @@ Armorer Villager
 
 Recipe:
 
+## Credits:
+- Model base: Mojang
+- Texture: Lycan
+
 ## Dragon Hunter Weapons
 ### Dragon Hunter Bow
 
@@ -79,7 +83,7 @@ Recipe:
 
 Give Command:
 ```
-/give minecraft:crossbow{display:{Name:'{"text":"Dragon Hunter Crossbow","color":"dark_aqua","italic":false}',Lore:['{"text":"A Weapon for a Dragon Hunter","color":"gold"}']},Unbreakable:1b,CustomModelData:20108}
+/give minecraft:bow{display:{Name:'{"text":"Dragon Hunter Bow","color":"dark_aqua","italic":false}',Lore:['{"text":"A Weapon for a Dragon Hunter","color":"gold"}']},Unbreakable:1b,CustomModelData:20107}
 ```
 
 Sold by:
