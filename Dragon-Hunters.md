@@ -39,12 +39,16 @@ Spawn Command:
 - Texture: Lycan
 
 ## Dragon Hunter Armor
-### Replaces Chainmail Armor
+Replaces Chainmail Armor
+
 ![dragon hunter armour](https://github.com/user-attachments/assets/7a3fde36-b024-4f36-a669-82088eb1e160)
 
 Dropped by:
+
 [Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
+
 [Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
+
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
 Give Command:
@@ -61,7 +65,9 @@ Give Command:
 /give minecraft:chainmail_leggings
 ```
 Sold by:
+
 Armorer Villager
+
 [Dragon Hunter Trader]()
 
 Recipe:
