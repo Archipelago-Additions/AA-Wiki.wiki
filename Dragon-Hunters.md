@@ -42,12 +42,6 @@ Spawn Command:
 Replaces Chainmail Armor
 
 ![dragon hunter armour](https://github.com/user-attachments/assets/7a3fde36-b024-4f36-a669-82088eb1e160)
-![3](https://github.com/user-attachments/assets/a67abb63-25c4-4683-9271-04bfd7977361)
-![2](https://github.com/user-attachments/assets/ac5f71df-58b1-486a-9749-772d11e0dbeb)
-![4](https://github.com/user-attachments/assets/030a0a96-3d7d-4969-b7ff-f468ba430e5a)
-![1](https://github.com/user-attachments/assets/69b03a31-4d39-43ab-82ca-99159e1f508d)
-
-
 
 Dropped by:
 
