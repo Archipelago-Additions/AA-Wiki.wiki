@@ -28,7 +28,25 @@ Spawn Command:
 ```
 
 Trades:
-[Alvins Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Alvins-Axe)
+[Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Alvins-Axe)
+
+[Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Astrids-Axe)
+
+[Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dagurs-Axe)
+
+[Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Hofferson-Axe)
+
+[Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Jorgenson-Ceremonial-Axe)
+
+[Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Macey)
+
+[Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Rykers-Sword)
+
+[Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Stoicks-Axe)
+
+[Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Viggos-Sword)
+
+
 
 ## Vikings
 Reskins for the Plains, Snow & Taiga Villagers
