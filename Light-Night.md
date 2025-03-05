@@ -97,7 +97,7 @@ Spawn Command:
 ```
 
 ### Shimmer
-![image](https://github.com/user-attachments/assets/7dda4c3e-adc0-45ec-9b98-9b74238639b0)
+![image](https://github.com/user-attachments/assets/49554f7b-35ee-4302-bee1-f8d20f250e48)
 Spawn Commands:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:shimmer}
