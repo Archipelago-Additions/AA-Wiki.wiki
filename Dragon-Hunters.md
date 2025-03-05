@@ -43,10 +43,6 @@ Dropped by:
 [Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
-Sold by:
-Armorer Villager
-[Dragon Hunter Trader]()
-
 Give Command:
 ```
 /give minecraft:chainmail_boots
@@ -60,6 +56,13 @@ Give Command:
 ```
 /give minecraft:chainmail_leggings
 ```
+Sold by:
+Armorer Villager
+[Dragon Hunter Trader]()
+
+Recipe:
+
+
 
 
 ## Credits:
