@@ -111,10 +111,6 @@ Sold by:
 - Model base: Mojang
 - Texture: Lycan
 
-  "item.isleofberk.belzium_pickaxe": "§dDragon Proof Pickaxe",
-    "item.isleofberk.belzium_sword": "§dDragon Proof Sword",
-
-
 ### Dragon Hunter Axe
 
 ![dhaxe](https://github.com/user-attachments/assets/5ae424e6-e626-4c6e-999e-426bf678d055)
@@ -195,3 +191,34 @@ Recipe:
 ## Credits:
 - Original Texture: GACMD Team
 - New Texture: Lycan
+
+## Dragon Hunter Items
+### Dragon Proof Ingot
+
+
+
+Give Command:
+```
+/give isleofberk:belzium
+```
+
+Sold by:
+
+[Dragon Hunter Trader]()
+
+Recipe:
+
+### Dragon Proof Block
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_block
+```
+
+Recipe:
+
+## Credits:
+- Model base: GACMD Team
+- Texture: Lycan
