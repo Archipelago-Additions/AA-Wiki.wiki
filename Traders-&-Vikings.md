@@ -28,6 +28,7 @@ Spawn Command:
 ```
 
 Trades:
+
 [Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Alvins-Axe)
 
 [Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Astrids-Axe)
