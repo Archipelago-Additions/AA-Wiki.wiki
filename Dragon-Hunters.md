@@ -78,6 +78,8 @@ Armorer Villager
 
 Recipe:
 
+![dharmor_recipes](https://github.com/user-attachments/assets/84b6d9c7-9c3f-412a-8a15-8661074d80c0)
+
 ## Credits:
 - Model base: Mojang
 - Texture: Lycan
