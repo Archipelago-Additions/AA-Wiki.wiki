@@ -24,6 +24,11 @@ Spawn Command:
 Trades:
 
 
+## Vikings
+![viking 1](https://github.com/user-attachments/assets/2d30f8c3-b64c-4bb4-b513-2508849da013)
+![viking 2](https://github.com/user-attachments/assets/09564e94-d94e-4006-968e-1dd90a7c1e82)
+![Viking 3](https://github.com/user-attachments/assets/3ba6a90a-554a-4916-a6e3-59da4cc61eda)
+
 ## Credits:
 - Model base: Mojang
 - Texture: Lycan
