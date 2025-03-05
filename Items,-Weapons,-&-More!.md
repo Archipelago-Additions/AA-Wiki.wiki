@@ -28,6 +28,8 @@ Fireworms (Stegos Dragon Addon)
 
 ## Red Oleander
 
+![Red Oleander](https://github.com/user-attachments/assets/e83e9bc1-5e29-4d8c-a9a3-94bbc20f9a3c)
+
 **Give Command:**
 ```
 /give minecraft:nether_wart
