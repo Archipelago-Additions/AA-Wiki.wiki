@@ -35,7 +35,7 @@ Spawn Command:
 ```
 
 ## Dragon Hunter Items
-## Dragon Hunter Armor
+### Dragon Hunter Armor
 ![dragon hunter armour](https://github.com/user-attachments/assets/7a3fde36-b024-4f36-a669-82088eb1e160)
 
 Dropped by:
