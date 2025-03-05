@@ -49,3 +49,41 @@ Fireworms (Stegos Dragon Addon)
 
 ## Credits:
 - Texture: Lycan
+
+# Weapons
+### Astrid's Axe
+
+
+
+Give Command:
+```
+/give isleofberk:
+```
+
+Sold by:
+
+[Trader Johann]()
+
+
+
+
+
+
+
+
+### 
+
+
+
+Give Command:
+```
+/give isleofberk:
+```
+
+Sold by:
+
+[Trader Johann]()
+
+## Credits:
+- Texture bases: GACMD Team(?)
+- Textures: Lycan
