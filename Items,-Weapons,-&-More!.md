@@ -142,21 +142,70 @@ Fireworms (Stegos Dragon Addon)
 
 [Trader Johann]()
 
-
-
-
-
-
-
-
-
-### 
+### Viggo's Sword
 
 
 
 **Give Command:**
 ```
-/give isleofberk:
+/give isleofberk:belzium_sword{display:{Name:'{"text":"Viggo\'s Sword","color":"#a5200e","italic":false}',Lore:['{"text":"Pieces, as with people, are expendable. No one is irreplaceable.","color":"gold"}']},Unbreakable:1b,CustomModelData:20101}
+```
+
+**Sold by:**
+
+[Trader Johann]()
+
+### Ryker's Sword
+
+
+
+**Give Command:**
+```
+/give isleofberk:belzium_sword{display:{Name:'{"text":"Ryker\'s Sword","color":"#0b6449","italic":false}',Lore:['{"text":"You feel the air? That\'s fear. Soon, there\'ll be death.","color":"gold"}']},Unbreakable:1b,CustomModelData:201015}
+```
+
+**Sold by:**
+
+[Trader Johann]()
+
+
+
+
+
+
+### Drago's Bullhook
+
+
+
+**Give Command:**
+```
+/give minecraft:stick{display:{Name:'{"text":"Drago\'s Bullhook","color":"#550f0a","italic":false}',Lore:['{"text":"A cruel weapon that has subjugated many a dragon","color":"gold"}']},CustomModelData:201011,AttributeModifiers:[{AttributeName:"generic.attack_damage",Name:"generic.attack_damage",Amount:4,Operation:0,UUID:[I;717004445,-680705346,-1170384808,816247126],Slot:"mainhand"},{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:1.6,Operation:0,UUID:[I;517347360,1860387367,-1622413622,-1594529295],Slot:"mainhand"}]}
+```
+
+**Sold by:**
+
+[Trader Johann]()
+
+### Mildew's Staff
+
+
+
+**Give Command:**
+```
+/give minecraft:stick{display:{Name:'{"text":"Mildew\'s Staff","color":"#1a3805","italic":false}',Lore:['{"text":"We\'ll clobber \'em on the cliffs... Bash \'em on the beaches-- Smash \'em in the surf!","color":"gold"}']},CustomModelData:201012,AttributeModifiers:[{AttributeName:"generic.attack_damage",Name:"generic.attack_damage",Amount:3,Operation:0,UUID:[I;717004445,-680705346,-1170384808,816247126],Slot:"mainhand"},{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:1.6,Operation:0,UUID:[I;517347360,1860387367,-1622413622,-1594529295],Slot:"mainhand"}]}
+```
+
+**Sold by:**
+
+[Trader Johann]()
+
+### Valka's Staff
+
+
+
+**Give Command:**
+```
+/give minecraft:stick{display:{Name:'{"text":"Valka\'s Staff","color":"#51DBDB","italic":false}',Lore:['{"text":"I wonder who made this?","color":"gold"}']},CustomModelData:201010,AttributeModifiers:[{AttributeName:"generic.attack_damage",Name:"generic.attack_damage",Amount:3,Operation:0,UUID:[I;717004445,-680705346,-1170384808,816247126],Slot:"mainhand"},{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:1.6,Operation:0,UUID:[I;517347360,1860387367,-1622413622,-1594529295],Slot:"mainhand"}]}
 ```
 
 **Sold by:**
