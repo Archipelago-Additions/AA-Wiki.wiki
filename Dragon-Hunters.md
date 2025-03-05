@@ -42,6 +42,12 @@ Spawn Command:
 Replaces Chainmail Armor
 
 ![dragon hunter armour](https://github.com/user-attachments/assets/7a3fde36-b024-4f36-a669-82088eb1e160)
+![3](https://github.com/user-attachments/assets/a67abb63-25c4-4683-9271-04bfd7977361)
+![2](https://github.com/user-attachments/assets/ac5f71df-58b1-486a-9749-772d11e0dbeb)
+![4](https://github.com/user-attachments/assets/030a0a96-3d7d-4969-b7ff-f468ba430e5a)
+![1](https://github.com/user-attachments/assets/69b03a31-4d39-43ab-82ca-99159e1f508d)
+
+
 
 Dropped by:
 
@@ -124,7 +130,7 @@ Recipe:
 
 ### Dragon Hunter Dagger
 
-
+![dhdagger](https://github.com/user-attachments/assets/3ba76405-60f4-49b9-a942-15fa1fd30efc)
 
 Give Command:
 ```
@@ -135,7 +141,7 @@ Recipe:
 
 ### Dragon Hunter Double-Axe
 
-
+![dhdoubleaxe](https://github.com/user-attachments/assets/d60799f6-1d8d-43ea-a169-270d60bd1499)
 
 Give Command:
 ```
@@ -146,7 +152,7 @@ Recipe:
 
 ### Dragon Hunter Flail
 
-
+![dhflail](https://github.com/user-attachments/assets/5a10c89b-81af-48f2-a471-9cc6508d4f9b)
 
 Give Command:
 ```
@@ -157,7 +163,7 @@ Recipe:
 
 ### Dragon Hunter Hammer
 
-
+![dhhammer](https://github.com/user-attachments/assets/65aa51e9-3810-4610-a4cf-9dfc6498147b)
 
 Give Command:
 ```
@@ -168,7 +174,7 @@ Recipe:
 
 ### Dragon Hunter Pickaxe
 
-
+![dhpickaxe](https://github.com/user-attachments/assets/0933a59e-9fde-4aa6-bf71-3c454a84d688)
 
 Give Command:
 ```
@@ -179,7 +185,7 @@ Recipe:
 
 ### Dragon Hunter Sword
 
-
+![dhsword](https://github.com/user-attachments/assets/6570e275-d221-4ba1-bcfb-516dc6fbb9d8)
 
 Give Command:
 ```
@@ -195,7 +201,7 @@ Recipe:
 ## Dragon Hunter Items
 ### Dragon Proof Ingot
 
-
+![dragon_proof_ingot](https://github.com/user-attachments/assets/091fb662-12b4-4cc2-8bbf-ab2dde169e10)
 
 Give Command:
 ```
@@ -210,7 +216,7 @@ Recipe:
 
 ### Dragon Proof Block
 
-
+![dragon_proof_block](https://github.com/user-attachments/assets/43fb941d-454d-42ee-91c0-c4f363b2cafc)
 
 Give Command:
 ```
