@@ -10,9 +10,7 @@ Spawn Command:
 /summon minecraft:villager ~ ~ ~ {VillagerData:{profession:"minecraft:nitwit"}}​
 ```
 Trades:
-```
 
-```
 
 ### Trader Johann
 ![wandering_trader](https://github.com/user-attachments/assets/3b0f1267-6310-436c-a915-8d02283d3ab5)
@@ -24,9 +22,7 @@ Spawn Command:
 ```
 
 Trades:
-```
 
-```
 
 ## Credits:
 - Model base: Mojang
