@@ -103,6 +103,19 @@ Fireworms (Stegos Dragon Addon)
 
 [Trader Johann]()
 
+### Macey
+
+
+
+**Give Command:**
+```
+/give isleofberk:gronckle_iron_hammer{display:{Name:'{"text":"Macey","color":"#47703f","italic":false}',Lore:['{"text":"There will always be a mace-sized hole in my heart, where she once lived.","color":"gold"}']},Unbreakable:1b,CustomModelData:20102}
+```
+
+**Sold by:**
+
+[Trader Johann]()
+
 ### Stoick's Axe
 
 
@@ -116,6 +129,18 @@ Fireworms (Stegos Dragon Addon)
 
 [Trader Johann]()
 
+### Hofferson Axe
+
+
+
+**Give Command:**
+```
+/give minecraft:iron_axe{display:{Name:'{"text":"Hofferson Axe","color":"#dab46e","italic":false}',Lore:['{"text":"Passed from mother to daughter... and now to you?","color":"gold"}']},Unbreakable:1b,CustomModelData:20104}
+```
+
+**Sold by:**
+
+[Trader Johann]()
 
 
 
