@@ -10,6 +10,7 @@ Spawn Command:
 /summon minecraft:villager ~ ~ ~ {VillagerData:{profession:"minecraft:nitwit"}}​
 ```
 Trades:
+
 [Dragon Hunter Armor](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Armor)
 
 [Dragon Hunter Bow](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Bow)
