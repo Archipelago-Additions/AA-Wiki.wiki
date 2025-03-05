@@ -40,6 +40,8 @@ Spawn Command:
 
 Dropped by:
 [Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
+[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
+[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
 Sold by: 
 [Dragon Hunter Trader]()
