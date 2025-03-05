@@ -8,4 +8,4 @@ Give Command:
 ```
 Dropped by:
 
-[War Yaks](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
+[War Yaks](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#War-Yak)
