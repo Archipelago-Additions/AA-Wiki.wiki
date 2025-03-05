@@ -7,7 +7,7 @@ Fireworm Queens (Stegos Dragon Addon)
 
 **Give Command:**
 ```
-/give minecraft:blazerod
+/give minecraft:blaze_rod
 ```
 
 **Looted from:**
@@ -21,7 +21,16 @@ Fireworms (Stegos Dragon Addon)
 
 **Give Command:**
 ```
-/give minecraft:blazerod
+/give minecraft:blaze_powder
+```
+
+**Looted from:**
+
+## Red Oleander
+
+**Give Command:**
+```
+/give minecraft:nether_wart
 ```
 
 **Looted from:**
