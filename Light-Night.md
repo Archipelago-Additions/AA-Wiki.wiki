@@ -2,7 +2,8 @@
 
 The Light Night is on the Night Light base.
 
-## Spawn biomes: **Nil.**
+## Spawn biomes:
+**Nil.**
 
 ## Taming:
 ### Taming food:
