@@ -55,12 +55,12 @@ Fireworms (Stegos Dragon Addon)
 
 
 
-Give Command:
+**Give Command:**
 ```
 /give minecraft:stone_axe{display:{Name:'{"text":"Alvin\'s Hatchet","color":"#505050","italic":false}',Lore:['{"text":"An Outcast\'s weapon... From their younger years.","color":"gold"}']},Unbreakable:1b,CustomModelData:20106}
 ```
 
-Sold by:
+**Sold by:**
 
 [Trader Johann]()
 
@@ -68,12 +68,12 @@ Sold by:
 
 
 
-Give Command:
+**Give Command:**
 ```
 /give isleofberk:gronckle_iron_doubleaxe{display:{Name:'{"text":"Astrid\'s Axe","color":"#50abcf","italic":false}',Lore:['{"text":"A weapon of a great Chieftess","color":"gold"}']},Unbreakable:1b,CustomModelData:20103}
 ```
 
-Sold by:
+**Sold by:**
 
 [Trader Johann]()
 
@@ -81,12 +81,25 @@ Sold by:
 
 
 
-Give Command:
+**Give Command:**
 ```
 /give minecraft:iron_axe{display:{Name:'{"text":"Dagur\'s Axe","color":"#373a10","italic":false}',Lore:['{"text":"A Weapon fit for only the most Berserk Berserkers","color":"gold"}']},Unbreakable:1b,CustomModelData:201014}
 ```
 
-Sold by:
+**Sold by:**
+
+[Trader Johann]()
+
+### Jorgenson Ceremonial Axe
+
+
+
+**Give Command:**
+```
+/give minecraft:iron_axe{display:{Name:'{"text":"Jorgenson Ceremonial Axe","color":"#a56b20","italic":false}',Lore:['{"text":"This ceremonial axe has cut down the Betrothal Birch at every Jorgenson wedding.","color":"gold"}']},Unbreakable:1b,CustomModelData:20105}
+```
+
+**Sold by:**
 
 [Trader Johann]()
 
@@ -94,12 +107,12 @@ Sold by:
 
 
 
-Give Command:
+**Give Command:**
 ```
 /give isleofberk:gronckle_iron_doubleaxe{display:{Name:'{"text":"Stoick\'s Axe","color":"#632411","italic":false}',Lore:['{"text":"The axe of the great Stoick the Vast!","color":"gold"}']},Unbreakable:1b,CustomModelData:201013}
 ```
 
-Sold by:
+**Sold by:**
 
 [Trader Johann]()
 
@@ -116,12 +129,12 @@ Sold by:
 
 
 
-Give Command:
+**Give Command:**
 ```
 /give isleofberk:
 ```
 
-Sold by:
+**Sold by:**
 
 [Trader Johann]()
 
