@@ -110,3 +110,18 @@ Sold by:
 ## Credits:
 - Model base: Mojang
 - Texture: Lycan
+
+### Dragon Hunter Axe
+
+![dhaxe](https://github.com/user-attachments/assets/5ae424e6-e626-4c6e-999e-426bf678d055)
+
+Give Command:
+```
+/give isleofberk:belzium_axe
+```
+
+Recipe:
+
+## Credits:
+- Original Texture: GACMD Team
+- New Texture: Lycan
