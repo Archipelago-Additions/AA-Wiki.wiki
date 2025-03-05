@@ -75,7 +75,7 @@ Recipe:
 ## Dragon Hunter Weapons
 ### Dragon Hunter Crossbow
 
-![dhcb1](https://github.com/user-attachments/assets/129080d0-2d01-4c9a-bb5c-0f257bc4aa7a)
+![dhcb1](https://github.com/user-attachments/assets/129080d0-2d01-4c9a-bb5c-0f257bc4aa7a) ![dhcb2](https://github.com/user-attachments/assets/339d3948-72e6-4153-9705-7512a23d3425)
 
 Dropped by:
 
