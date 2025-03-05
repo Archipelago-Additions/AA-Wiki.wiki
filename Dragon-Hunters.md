@@ -72,6 +72,24 @@ Armorer Villager
 
 Recipe:
 
+## Dragon Hunter Weapons
+### Dragon Hunter Crossbow
+
+![dhcb1](https://github.com/user-attachments/assets/129080d0-2d01-4c9a-bb5c-0f257bc4aa7a)
+
+Dropped by:
+
+[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
+
+Give Command:
+```
+/give minecraft:crossbow{display:{Name:'{"text":"Dragon Hunter Crossbow","color":"dark_aqua","italic":false}',Lore:['{"text":"A Weapon for a Dragon Hunter","color":"gold"}']},Unbreakable:1b,CustomModelData:20108}
+```
+
+Sold by:
+
+[Dragon Hunter Trader]()
+
 ## Credits:
 - Model base: Mojang
 - Texture: Lycan
