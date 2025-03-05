@@ -49,7 +49,7 @@ Spawn Command:
 ![image](https://github.com/user-attachments/assets/e8bfca15-089b-4c80-a12e-b8ada79e1d44)
 Spawn Command:
 ```
-/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:chesnut_wolf_fang}
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:chestnut_wolf_fang}
 ```
 
 ### Cyan Wolf-Fang
