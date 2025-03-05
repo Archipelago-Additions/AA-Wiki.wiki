@@ -37,6 +37,18 @@ Fireworms (Stegos Dragon Addon)
 
 **Looted from:**
 
+Bastion Remnant
+
+Jungle Temple
+
+Nether Fortress
+
+Pillager Outpost
+
+Ruined Portal
+
+Woodland Mansions
+
 ## Yaknog
 ![Yaknog](https://github.com/user-attachments/assets/4c9b9225-69df-44c7-b9e3-dc3153c5dca1)
 
