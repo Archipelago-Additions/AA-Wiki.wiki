@@ -84,7 +84,7 @@ minecraft:woodland_mansion
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Astrid's Axe
 
@@ -97,7 +97,7 @@ minecraft:woodland_mansion
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Dagur's Axe
 
@@ -110,46 +110,7 @@ minecraft:woodland_mansion
 
 **Sold by:**
 
-[Trader Johann]()
-
-### Jorgenson Ceremonial Axe
-
-![Jorgenson Ceremonial Axe](https://github.com/user-attachments/assets/5f938f8b-d771-4d0e-8c9e-2c7a2e8649b6)
-
-**Give Command:**
-```
-/give minecraft:iron_axe{display:{Name:'{"text":"Jorgenson Ceremonial Axe","color":"#a56b20","italic":false}',Lore:['{"text":"This ceremonial axe has cut down the Betrothal Birch at every Jorgenson wedding.","color":"gold"}']},Unbreakable:1b,CustomModelData:20105}
-```
-
-**Sold by:**
-
-[Trader Johann]()
-
-### Macey
-
-![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
-
-**Give Command:**
-```
-/give isleofberk:gronckle_iron_hammer{display:{Name:'{"text":"Macey","color":"#47703f","italic":false}',Lore:['{"text":"There will always be a mace-sized hole in my heart, where she once lived.","color":"gold"}']},Unbreakable:1b,CustomModelData:20102}
-```
-
-**Sold by:**
-
-[Trader Johann]()
-
-### Stoick's Axe
-
-![Stoicks Axe](https://github.com/user-attachments/assets/3e94789b-51fd-4a08-9295-01ef51ef9df8)
-
-**Give Command:**
-```
-/give isleofberk:gronckle_iron_doubleaxe{display:{Name:'{"text":"Stoick\'s Axe","color":"#632411","italic":false}',Lore:['{"text":"The axe of the great Stoick the Vast!","color":"gold"}']},Unbreakable:1b,CustomModelData:201013}
-```
-
-**Sold by:**
-
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Hofferson Axe
 
@@ -162,20 +123,33 @@ minecraft:woodland_mansion
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
-### Viggo's Sword
+### Jorgenson Ceremonial Axe
 
-![Viggos Sword](https://github.com/user-attachments/assets/61bc9c96-0417-4e98-82ec-90455025e0a0)
+![Jorgenson Ceremonial Axe](https://github.com/user-attachments/assets/5f938f8b-d771-4d0e-8c9e-2c7a2e8649b6)
 
 **Give Command:**
 ```
-/give isleofberk:belzium_sword{display:{Name:'{"text":"Viggo\'s Sword","color":"#a5200e","italic":false}',Lore:['{"text":"Pieces, as with people, are expendable. No one is irreplaceable.","color":"gold"}']},Unbreakable:1b,CustomModelData:20101}
+/give minecraft:iron_axe{display:{Name:'{"text":"Jorgenson Ceremonial Axe","color":"#a56b20","italic":false}',Lore:['{"text":"This ceremonial axe has cut down the Betrothal Birch at every Jorgenson wedding.","color":"gold"}']},Unbreakable:1b,CustomModelData:20105}
 ```
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
+### Macey
+
+![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
+
+**Give Command:**
+```
+/give isleofberk:gronckle_iron_hammer{display:{Name:'{"text":"Macey","color":"#47703f","italic":false}',Lore:['{"text":"There will always be a mace-sized hole in my heart, where she once lived.","color":"gold"}']},Unbreakable:1b,CustomModelData:20102}
+```
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Ryker's Sword
 
@@ -188,7 +162,33 @@ minecraft:woodland_mansion
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
+### Stoick's Axe
+
+![Stoicks Axe](https://github.com/user-attachments/assets/3e94789b-51fd-4a08-9295-01ef51ef9df8)
+
+**Give Command:**
+```
+/give isleofberk:gronckle_iron_doubleaxe{display:{Name:'{"text":"Stoick\'s Axe","color":"#632411","italic":false}',Lore:['{"text":"The axe of the great Stoick the Vast!","color":"gold"}']},Unbreakable:1b,CustomModelData:201013}
+```
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
+### Viggo's Sword
+
+![Viggos Sword](https://github.com/user-attachments/assets/61bc9c96-0417-4e98-82ec-90455025e0a0)
+
+**Give Command:**
+```
+/give isleofberk:belzium_sword{display:{Name:'{"text":"Viggo\'s Sword","color":"#a5200e","italic":false}',Lore:['{"text":"Pieces, as with people, are expendable. No one is irreplaceable.","color":"gold"}']},Unbreakable:1b,CustomModelData:20101}
+```
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ## Credits:
 - Texture bases: Lycan, GACMD Team
@@ -221,7 +221,7 @@ Breaking Tall Grass (Dragon Nip Plant)
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Mildew's Staff
 
@@ -234,7 +234,7 @@ Breaking Tall Grass (Dragon Nip Plant)
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Valka's Staff
 
@@ -247,7 +247,7 @@ Breaking Tall Grass (Dragon Nip Plant)
 
 **Sold by:**
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ## Credits:
 - Textures: Lycan
