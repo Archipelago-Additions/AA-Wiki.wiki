@@ -168,7 +168,21 @@ Fireworms (Stegos Dragon Addon)
 
 [Trader Johann]()
 
-## Dragon Staffs
+## Dragon Training Items
+All the items & weapons below can be used to control your dragon as if you were using a Stick! 
+
+### Dragon Nip
+
+![dragon nip](https://github.com/user-attachments/assets/e1a223b6-459b-46c8-ae8b-771eeb540fea)
+
+**Give Command:**
+```
+/give minecraft:stick{display:{Name:'{"text":"Dragon Nip","italic":false}',Lore:['{"text":"Dragons can't seem to get enough of the stuff!","color":"gold"}']},CustomModelData:201016}
+```
+
+**Dropped by:** 
+
+Breaking Tall Grass (Dragon Nip Plant)
 
 ### Drago's Bullhook
 
