@@ -37,8 +37,6 @@ Fireworms (Stegos Dragon Addon)
 /give minecraft:blaze_powder
 ```
 
-**Looted from:**
-
 ## Red Oleander
 
 ![Red Oleander](https://github.com/user-attachments/assets/e83e9bc1-5e29-4d8c-a9a3-94bbc20f9a3c)
@@ -50,17 +48,14 @@ Fireworms (Stegos Dragon Addon)
 
 **Looted from:**
 
-Bastion Remnant
-
-Jungle Temple
-
-Nether Fortress
-
-Pillager Outpost
-
-Ruined Portal
-
-Woodland Mansions
+```
+minecraft:bastion_remnant
+minecraft:jungle_temple
+minecraft:nether_fortress
+minecraft:pillager_outpost
+minecraft:ruined_portal
+minecraft:woodland_mansion
+```
 
 ## Yaknog
 ![Yaknog](https://github.com/user-attachments/assets/4c9b9225-69df-44c7-b9e3-dc3153c5dca1)
