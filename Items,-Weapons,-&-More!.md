@@ -53,7 +53,7 @@ Fireworms (Stegos Dragon Addon)
 # Weapons
 ### Alvin's Axe
 
-
+![Alvins Axe](https://github.com/user-attachments/assets/c2abe4f6-fd52-4b1e-a986-7c7f50a7a4d4)
 
 **Give Command:**
 ```
@@ -66,7 +66,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Astrid's Axe
 
-
+![Astrids Axe](https://github.com/user-attachments/assets/0e208479-f7c6-4b4c-93bc-161d7171866d)
 
 **Give Command:**
 ```
@@ -79,7 +79,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Dagur's Axe
 
-
+![Dagurs Axe](https://github.com/user-attachments/assets/3bb27e70-d039-448c-bdb8-b17a3f11e45f)
 
 **Give Command:**
 ```
@@ -92,7 +92,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Jorgenson Ceremonial Axe
 
-
+![Jorgenson Ceremonial Axe](https://github.com/user-attachments/assets/5f938f8b-d771-4d0e-8c9e-2c7a2e8649b6)
 
 **Give Command:**
 ```
@@ -105,7 +105,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Macey
 
-
+![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
 
 **Give Command:**
 ```
@@ -118,7 +118,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Stoick's Axe
 
-
+![Stoicks Axe](https://github.com/user-attachments/assets/3e94789b-51fd-4a08-9295-01ef51ef9df8)
 
 **Give Command:**
 ```
@@ -131,7 +131,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Hofferson Axe
 
-
+![Hofferson Axe](https://github.com/user-attachments/assets/6433f00d-2288-40e1-9d87-06b9d425f6bd)
 
 **Give Command:**
 ```
@@ -144,7 +144,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Viggo's Sword
 
-
+![Viggos Sword](https://github.com/user-attachments/assets/61bc9c96-0417-4e98-82ec-90455025e0a0)
 
 **Give Command:**
 ```
@@ -157,7 +157,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Ryker's Sword
 
-
+![Rykers Sword](https://github.com/user-attachments/assets/3bc5c636-3f43-47ae-8be5-37a165800bab)
 
 **Give Command:**
 ```
@@ -168,14 +168,11 @@ Fireworms (Stegos Dragon Addon)
 
 [Trader Johann]()
 
-
-
-
-
+## Dragon Staffs
 
 ### Drago's Bullhook
 
-
+![bullhook](https://github.com/user-attachments/assets/8df09ba4-6921-4ac1-aa22-3e894f5bcb41)
 
 **Give Command:**
 ```
@@ -188,7 +185,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Mildew's Staff
 
-
+![Mildews Staff](https://github.com/user-attachments/assets/312c6484-3722-4be8-a6f5-a5cbb2d0e3b8)
 
 **Give Command:**
 ```
@@ -201,7 +198,7 @@ Fireworms (Stegos Dragon Addon)
 
 ### Valka's Staff
 
-
+![valkas_staff](https://github.com/user-attachments/assets/5579a17b-4bf1-4956-823c-93d847a619c6)
 
 **Give Command:**
 ```
@@ -213,5 +210,5 @@ Fireworms (Stegos Dragon Addon)
 [Trader Johann]()
 
 ## Credits:
-- Texture bases: GACMD Team(?)
+- Texture bases: Lycan, GACMD Team
 - Textures: Lycan
