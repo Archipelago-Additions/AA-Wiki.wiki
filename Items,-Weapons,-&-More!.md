@@ -3,6 +3,8 @@
 
 **Dropped by:**
 
+Blaze
+
 Fireworm Queens (Stegos Dragon Addon)
 
 **Give Command:**
@@ -11,6 +13,22 @@ Fireworm Queens (Stegos Dragon Addon)
 ```
 
 **Looted from:**
+
+Abandoned Mineshaft
+
+Bastion
+
+Desert Pyramid
+
+Jungle Temple
+
+Pillager Outpost
+
+Ruined Portal
+
+Stronghold
+
+Woodland Mansion
 
 ## Firecomb Gel
 ![firecombgel](https://github.com/user-attachments/assets/32f54f0b-1c3e-4f1f-aa52-fb64903ed50c)
