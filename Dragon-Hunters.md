@@ -111,6 +111,10 @@ Sold by:
 - Model base: Mojang
 - Texture: Lycan
 
+  "item.isleofberk.belzium_pickaxe": "§dDragon Proof Pickaxe",
+    "item.isleofberk.belzium_sword": "§dDragon Proof Sword",
+
+
 ### Dragon Hunter Axe
 
 ![dhaxe](https://github.com/user-attachments/assets/5ae424e6-e626-4c6e-999e-426bf678d055)
@@ -118,6 +122,72 @@ Sold by:
 Give Command:
 ```
 /give isleofberk:belzium_axe
+```
+
+Recipe:
+
+### Dragon Hunter Dagger
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_dagger
+```
+
+Recipe:
+
+### Dragon Hunter Double-Axe
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_doubleaxe
+```
+
+Recipe:
+
+### Dragon Hunter Flail
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_mace
+```
+
+Recipe:
+
+### Dragon Hunter Hammer
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_hammer
+```
+
+Recipe:
+
+### Dragon Hunter Pickaxe
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_pickaxe
+```
+
+Recipe:
+
+### Dragon Hunter Sword
+
+
+
+Give Command:
+```
+/give isleofberk:belzium_sword
 ```
 
 Recipe:
