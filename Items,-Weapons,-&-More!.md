@@ -14,21 +14,23 @@ Fireworm Queens (Stegos Dragon Addon)
 
 **Looted from:**
 
-Abandoned Mineshaft
+```
+minecraft:abandoned_mineshaft
 
-Bastion
+minecraft:bastion
 
-Desert Pyramid
+minecraft:desert_pyramid
 
-Jungle Temple
+minecraft:jungle_temple
 
-Pillager Outpost
+minecraft:pillager_outpost
 
-Ruined Portal
+minecraft:ruined_portal
 
-Stronghold
+minecraft:stronghold
 
-Woodland Mansion
+minecraft:woodland_mansion
+```
 
 ## Firecomb Gel
 ![firecombgel](https://github.com/user-attachments/assets/32f54f0b-1c3e-4f1f-aa52-fb64903ed50c)
