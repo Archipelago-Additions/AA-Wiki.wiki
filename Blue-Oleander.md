@@ -5,7 +5,7 @@ Blue Oleanders replace Wither roses, in addition to all vanilla Wither related c
 
 Give Command:
 ```
-/give minecraft:wither_rose ~ ~ ~
+/give minecraft:wither_rose
 ```
 
 ### Oleander Skull
@@ -13,7 +13,7 @@ Give Command:
 
 Give Command:
 ```
-/give minecraft:wither_skull ~ ~ ~
+/give minecraft:wither_skull
 ```
 
 ## Blue Oleander Effect
