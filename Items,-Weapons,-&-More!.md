@@ -34,6 +34,28 @@ minecraft:woodland_mansion
 - Original Texture: GACMD Team
 - Adjusted Texture: Lycan
 
+## Dragonfly MK1
+![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
+
+**Give Command:**
+```
+/give minecraft:elytra
+```
+
+**Looted from:**
+
+```
+minecraft:end_city
+```
+**Recipe:**
+
+
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
+
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
@@ -124,6 +146,13 @@ minecraft:mineshaft
 ```
 minecraft:
 ```
+
+**Recipe:**
+
+
+
+**Sold by:**
+
 
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
