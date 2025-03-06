@@ -97,6 +97,7 @@ minecraft:woodland_mansion
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
 
 **Dropped by:**
+Cave Spiders
 
 [Deathgrippers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathgripper)
 
@@ -106,11 +107,21 @@ minecraft:woodland_mansion
 
 [Speed Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stryke)
 
+Spiders
+
 [Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
+
+Witches
 
 **Give Command:**
 ```
 /give minecraft:spider_eye
+```
+
+**Looted from:**
+
+```
+minecraft:desert_temple
 ```
 
 ## Yaknog
