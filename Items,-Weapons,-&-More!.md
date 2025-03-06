@@ -144,7 +144,7 @@ minecraft:mineshaft
 **Looted from:**
 
 ```
-minecraft:
+minecraft:shipwreck
 ```
 
 **Recipe:**
@@ -153,6 +153,9 @@ minecraft:
 
 **Sold by:**
 
+Farmer
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
