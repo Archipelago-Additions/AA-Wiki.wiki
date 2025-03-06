@@ -1,3 +1,5 @@
+![archipelago additions](https://github.com/user-attachments/assets/61c43fa7-8704-4315-8fc9-7828fdc2f7ff)
+
 Welcome to the AA wiki!
 
 This page is a temporary fixture which will be completed later.
