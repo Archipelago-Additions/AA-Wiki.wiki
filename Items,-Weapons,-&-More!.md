@@ -104,6 +104,8 @@ minecraft:woodland_mansion
 
 [Speed Stingers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
 
+[Speed Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stryke)
+
 [Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 
 **Give Command:**
