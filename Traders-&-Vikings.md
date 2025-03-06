@@ -38,6 +38,8 @@ Trades:
 
 [Drago's Bullhook](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#dragos-bullhook)
 
+[Dragonfly MK1](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragonfly-MK1)
+
 [Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Hofferson-Axe)
 
 [Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Jorgenson-Ceremonial-Axe)
