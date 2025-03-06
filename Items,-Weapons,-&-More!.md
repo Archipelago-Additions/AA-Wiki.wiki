@@ -6,11 +6,11 @@
 
 [Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 
-[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunters)
+[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
 
-[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserkers)
+[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
 
-[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trappers)
+[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
 **Give Command:**
 ```
