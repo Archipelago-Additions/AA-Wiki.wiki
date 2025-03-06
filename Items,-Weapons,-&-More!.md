@@ -93,6 +93,38 @@ minecraft:ruined_portal
 minecraft:woodland_mansion
 ```
 
+## Sage Fruit
+
+![Sage_Fruit](https://github.com/user-attachments/assets/33aa6a1a-6d9d-4c0a-bc51-3f8161f3796b)
+
+**Give Command:**
+```
+/give minecraft:glow_berries
+```
+
+**Looted from:**
+
+```
+minecraft:lush_caves
+
+minecraft:mineshaft
+```
+
+## Sage Fruit Stew
+
+![Sage_Fruit_Stew](https://github.com/user-attachments/assets/d8419aa6-e83a-4d7e-85fe-e453bc5878c7)
+
+**Give Command:**
+```
+/give minecraft:suspicious_stew
+```
+
+**Looted from:**
+
+```
+minecraft:
+```
+
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
 
