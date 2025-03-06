@@ -36,19 +36,23 @@ Trades:
 
 [Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dagurs-Axe)
 
+[Drago's Bullhook](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#dragos-bullhook)
+
 [Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Hofferson-Axe)
 
 [Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Jorgenson-Ceremonial-Axe)
 
 [Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Macey)
 
+[Mildew's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Mildews-Staff)
+
 [Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Rykers-Sword)
 
 [Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Stoicks-Axe)
 
+[Valka's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Valkas-Staff)
+
 [Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Viggos-Sword)
-
-
 
 ## Vikings
 Reskins for the Plains, Snow & Taiga Villagers
