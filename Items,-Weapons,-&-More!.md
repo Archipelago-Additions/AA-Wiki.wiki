@@ -1,3 +1,39 @@
+## Dragon Scale
+
+![dragon scales](https://github.com/user-attachments/assets/8668db39-93dd-410a-be0c-d7c921c993ef)
+
+**Dropped by:**
+
+[Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
+
+[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunters)
+
+[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserkers)
+
+[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trappers)
+
+**Give Command:**
+```
+/give minecraft:magma_cream
+```
+
+**Looted from:**
+
+```
+minecraft:abandoned_mineshaft
+minecraft:bastion
+minecraft:desert_pyramid
+minecraft:jungle_temple
+minecraft:pillager_outpost
+minecraft:ruined_portal
+minecraft:stronghold
+minecraft:woodland_mansion
+```
+
+## Credits:
+- Original Texture: GACMD Team
+- Adjusted Texture: Lycan
+
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
