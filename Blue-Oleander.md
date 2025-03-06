@@ -17,6 +17,8 @@ Give Command:
 ```
 Recipe:
 
+![oleander Skull recipe](https://github.com/user-attachments/assets/aa29a7c9-e2fa-49fb-9301-d3146d2087e8)
+
 ## Blue Oleander Effect
 ### Oleander Toxicity
 ![blue oleander toxicity](https://github.com/user-attachments/assets/798d839a-8331-4959-807d-c75e707a195b)
