@@ -1,6 +1,6 @@
-# Egg & Item Loot
+# Egg Loot
 
-Dragon eggs and some items can be found in structure loot. What can be found where is as follows:
+Dragon eggs can be found in structure loot. What can be found where is as follows:
 
 ### Boulder Class Eggs:
 - Abandoned Mineshaft
@@ -10,20 +10,6 @@ Dragon eggs and some items can be found in structure loot. What can be found whe
 - Pillager Outpost
 - Vindicator
 - Woodland Mansion
-
-### Dragon Hunter Armour:
-- Evoker
-- Pillager
-- Vindicator
-
-### Dragon Hunter Weapons:
-- Pillager
-
-### Dragon Scales:
-- Dragon
-- Evoker
-- Pillager
-- Vindicator
 
 ### Mystery Class Eggs:
 - Desert Pyramid
@@ -96,6 +82,3 @@ Dragon eggs and some items can be found in structure loot. What can be found whe
 - Shipwreck Treasure Chest
 - Vindicator
 - Woodland Mansion
-
-### Yaknog:
-- Ravager
