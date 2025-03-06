@@ -98,13 +98,13 @@ minecraft:woodland_mansion
 
 **Dropped by:**
 
-[Deathgrippers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons/Deathgripper)
+[Deathgrippers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathgripper)
 
-[Singe Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons/Singe-Stryke)
+[Singe Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singe-Stryke)
 
-[Speed Stingers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons/Speed-Stinger)
+[Speed Stingers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
 
-[Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons/Triple-Stryke)
+[Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 
 **Give Command:**
 ```
