@@ -105,6 +105,13 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:fire}
 ```
 
+### Frog
+![image](https://github.com/user-attachments/assets/31f8a2c2-568d-40e5-8aba-e84adb8eccc3)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:frog}
+```
+
 ### Giga
 ![image](https://github.com/user-attachments/assets/e011e6cd-092a-4fda-9487-82d9aa719712)
 Spawn Command:
