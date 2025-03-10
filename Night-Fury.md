@@ -54,7 +54,7 @@ Spawn Commands:
 ```
 
 ### Melanistic Night Fury
-![image](https://github.com/user-attachments/assets/e4b7b075-dd3a-4a76-ab82-bef445eed353)
+![image](https://github.com/user-attachments/assets/297db9f0-e6bd-4b8c-8b68-40ff26f0c52b)
 
 Spawn Commands:
 ```
