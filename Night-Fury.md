@@ -79,6 +79,14 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_tail}
 ```
 
+### Pink
+![image](https://github.com/user-attachments/assets/87d4c719-c9ca-440f-97ad-8a35de5f3785)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:pink}
+```
+
 ### Sentinel
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/55ee2afe-2215-4b32-be36-3dfc0ebf02f5)
