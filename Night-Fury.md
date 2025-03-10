@@ -1,9 +1,9 @@
 # Night Fury
-*Speed: Unknown
+*Speed: Unknown*
 
-Size: Unknown
+*Size: Unknown*
 
-The unholy offspring of lightning and death itself. Do not engage this dragon. Your only chance: hide and pray it does not find you.*
+*The unholy offspring of lightning and death itself. Do not engage this dragon. Your only chance: hide and pray it does not find you.*
 
 The Night Fury is a base IoB dragon, listed here for completeness.
 
