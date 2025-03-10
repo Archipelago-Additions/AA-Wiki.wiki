@@ -69,7 +69,7 @@ Spawn Commands:
 ```
 
 ### Melanistic Light Fury
-![image](https://github.com/user-attachments/assets/925bfd96-06a7-48ec-aed1-68628ee9a220)
+![image](https://github.com/user-attachments/assets/0c56b5d9-9456-4bf5-9422-a59c8371994d)
 
 Spawn Commands:
 ```
