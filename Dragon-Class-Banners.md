@@ -113,7 +113,7 @@ minecraft:curly_border_banner_pattern
 minecraft:bricks_banner_pattern
 ```
 
-## Deathsong Banner Pattern
+## Deathsong Crest Banner Pattern
 ![banner_deathsong](https://github.com/user-attachments/assets/f1f5c989-28e3-49b2-a97a-e6c695921a00)
 
 **Replaces at the Loom:**
@@ -121,5 +121,13 @@ minecraft:bricks_banner_pattern
 minecraft:rhombus_banner_pattern
 ```
 
+## Berserker Crest Banner Pattern
+![skrill](https://github.com/user-attachments/assets/612f7bc0-3266-4f09-bdaf-e1df20af3dc6)
+
+**Replaces at the Loom:**
+```
+minecraft:circle_banner_pattern
+```
+
 ## Credit
-Texture: MazingaZ2806
+Texture: MazingaZ2806, Lycan
