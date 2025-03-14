@@ -19,10 +19,23 @@ The Stormcutter is on the Monstrous Nightmare base.
 ## Variants
 ### Albino Stormcutter
 ![image](https://github.com/user-attachments/assets/aa50fb04-8e4a-43f3-8379-dee23a0039de)
-
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_stormcutter}
+```
+
+### Barn Owl
+![image](https://github.com/user-attachments/assets/9835bc1f-cac7-4b3d-b9f9-a6138eb535ed)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:barn_owl}
+```
+
+### Black Barn Owl
+![image](https://github.com/user-attachments/assets/bdc76677-90d2-4c42-9a1c-92575accdd33)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:black_barn_owl}
 ```
 
 ### Boreal Owl
