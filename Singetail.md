@@ -34,6 +34,14 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:aske}
 ```
 
+### Dragonfruit
+![image](https://github.com/user-attachments/assets/85b492cd-805d-448f-914c-8465bb42a0ce)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dragonfruit}
+```
+
 ### Green
 ![image](https://github.com/user-attachments/assets/954db808-70ec-404b-83fc-d9ff0c9795f6)
 
