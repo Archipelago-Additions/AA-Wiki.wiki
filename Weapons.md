@@ -41,7 +41,7 @@ Archipelago Additions
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 150127](https://github.com/user-attachments/assets/6f5f027e-8d8e-4428-ba9c-1473fa552614)
 
 ### Dragon Hunter Dagger
 
@@ -54,7 +54,7 @@ Archipelago Additions
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 150034](https://github.com/user-attachments/assets/aac68ae6-1a35-412b-b575-214a52f34642)
 
 ### Dragon Hunter Double-Axe
 
@@ -67,7 +67,7 @@ Archipelago Additions
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 150148](https://github.com/user-attachments/assets/0ede04e8-9572-480a-b19e-4789372f7264)
 
 ### Dragon Hunter Flail
 
@@ -79,6 +79,7 @@ Archipelago Additions
 ```
 
 **Recipe:**
+
 
 
 ### Dragon Hunter Mace
@@ -93,6 +94,7 @@ Archipelago Additions
 **Recipe:**
 
 
+
 ### Dragon Hunter Pickaxe
 
 ![dragon hunter pickaxe](https://github.com/user-attachments/assets/de438d67-3f57-4fad-ae57-d85f0b43b97d)
@@ -104,7 +106,7 @@ Archipelago Additions
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 150217](https://github.com/user-attachments/assets/29975d35-b8b4-4735-8261-def0b14ac786)
 
 ### Dragon Hunter Sword
 
@@ -116,6 +118,8 @@ Archipelago Additions
 ```
 
 **Recipe:**
+
+![Screenshot 2025-03-24 150058](https://github.com/user-attachments/assets/7ac0fa29-65d1-4b6d-9f02-6e1325f28baa)
 
 ## Credits:
 - Base Texture: GACMD Team
