@@ -117,7 +117,9 @@ Archipelago Additions
 
 **Recipe:**
 
-
+## Credits:
+- Base Texture: GACMD Team
+- Texture: Lycan
 
 ## Reinforced Dragon Hunter Weapons
 
@@ -206,9 +208,12 @@ Archipelago Additions
 ```
 
 **Recipe:**
+
 ![rdhs](https://github.com/user-attachments/assets/76d79ab6-8606-44f4-a7c3-20fd7c11d9a8)
 
-
+## Credits:
+- Base Texture: GACMD Team
+- Texture: Lycan
 
 ## Reinforced Dragon Hunter Weapons
 
