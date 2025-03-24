@@ -4,9 +4,9 @@
 
 **Drops:**
 
-Blue Oleander (With Shears)
+[Blue Oleander (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Blue-Oleander)
 
-[Blue Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Blue-Oleander_petals)
+[Blue Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Blue-Oleander-flower)
 
 **Creative Tab:**
 ```
@@ -23,7 +23,7 @@ Jungles
 
 **Drops:**
 
-Dragon Nip Grass (With Shears)
+[Dragon Nip Grass (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Nip-Grass)
 
 [Dragon Nip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragon-Nip)
 
@@ -44,9 +44,9 @@ Plains
 
 **Drops:**
 
-Red Oleander (With Shears)
+[Red Oleander (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Red-Oleander)
 
-[Red Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Red-Oleander_petals)
+[Red Oleander Flower](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Red-Oleander-Flower)
 
 **Creative Tab:**
 ```
