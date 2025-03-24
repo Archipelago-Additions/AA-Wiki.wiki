@@ -109,7 +109,7 @@ Archipelago Additions
 
 **Recipe:**
 ```
-Place in a Campfire
+Place Monstrous Nightmare Gel in a Campfire
 ```
 
 ## Flight Suit Fin
