@@ -39,6 +39,15 @@ Recipe:
 - Base Textures: GACMD Team
 - Textures: Lycan
 
+## Blue Oleander Flower
+
+![blue oleander flower](https://github.com/user-attachments/assets/3dc2086b-a8e5-4888-ab87-50e55cf937dd)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
 ## Dragon Proof Metal Scrap
 
 ![dragon proof metal scrap](https://github.com/user-attachments/assets/41a16238-c031-49f6-b1f0-4c5286739989)
