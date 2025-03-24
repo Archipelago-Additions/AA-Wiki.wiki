@@ -1,6 +1,25 @@
+## Blue Oleander
+
+![blue oleander](https://github.com/user-attachments/assets/c1e45567-6036-499c-9296-21521427842a)
+
+**Drops:**
+
+Blue Oleander (With Shears)
+
+[Blue Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Blue-Oleander_petals)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+**Found in:**
+```
+Jungles
+```
+
 ## Dragon Nip Grass
 
-![dragon scales](https://github.com/user-attachments/assets/93a7049a-2aaa-4a29-b0ab-986137848b44)
+![dragon nip grass](https://github.com/user-attachments/assets/23a2a954-a276-4546-ab15-e9aa539daf6d)
 
 **Drops:**
 
@@ -11,6 +30,31 @@ Dragon Nip Grass (With Shears)
 **Creative Tab:**
 ```
 Archipelago Additions
+```
+
+**Found in:**
+```
+Plains
+```
+
+
+## Red Oleander
+
+![red oleander](https://github.com/user-attachments/assets/d94c8dca-0861-45dc-a6f7-78ed10fcc047)
+
+**Drops:**
+
+Red Oleander (With Shears)
+
+[Red Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Red-Oleander_petals)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+**Found in:**
+```
+Forests
 ```
 
 ## Credits:
