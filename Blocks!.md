@@ -57,5 +57,28 @@ Archipelago Additions
 Forests
 ```
 
+## Whispering Death Nest
+
+![whispering death nest](https://github.com/user-attachments/assets/6abb549e-a71a-4d98-832d-36588257976b)
+
+**Drops:**
+
+Red Oleander (With Shears)
+
+[Whispering Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/whispering_death)
+
+[Screaming Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/screaming_death)
+
+[Graveknapper Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/graveknapper)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+**Found in:**
+```
+Forests
+```
+
 ## Credits:
 - Textures: Lycan
