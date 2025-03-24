@@ -98,6 +98,79 @@ Fireworms (Stegos Dragon Addon)
 Brewing
 ```
 
+## Fireproof Adhesive
+
+![fireproof adhesive](https://github.com/user-attachments/assets/eff68ef5-0cc3-45a0-9177-63be22fe9295)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+```
+Place in a Campfire
+```
+
+## Flight Suit Fin
+
+![flight suit fin](https://github.com/user-attachments/assets/7f3513c6-6b59-4701-bb1d-41963a124742)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+![Screenshot 2025-03-24 154833](https://github.com/user-attachments/assets/3a07f5e5-fb3e-4c4a-adc2-65d1566a84c5)
+
+## Flight Suit Membrane
+
+![flight suit membrane](https://github.com/user-attachments/assets/6fe8005e-bdf8-42fc-932c-1710a09acec6)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+![Screenshot 2025-03-24 154859](https://github.com/user-attachments/assets/788484ca-0a09-40c8-9787-acdc7b92893a)
+
+## Monstrous Nightmare Gel
+
+![nightmare gel](https://github.com/user-attachments/assets/fb34e953-59c9-4ce1-8bf8-739b21374d19)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+## Monstrous Nightmare Gel Pot
+
+![nightmare gel pot](https://github.com/user-attachments/assets/6f6963ba-c4f5-4406-aa2b-8e40f9af5708)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+![Screenshot 2025-03-24 154158](https://github.com/user-attachments/assets/d34cb76d-60e8-411e-a4c1-3b96888b1bb3)
+
+## Mouldy Bread
+
+![mouldy bread](https://github.com/user-attachments/assets/3d2a778f-c37d-4018-9fd1-8e8c9016d763)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
 ## Red Oleander Flower
 
 ![Red Oleander](https://github.com/user-attachments/assets/e83e9bc1-5e29-4d8c-a9a3-94bbc20f9a3c)
@@ -146,6 +219,19 @@ minecraft:shipwreck
 **Sold by:**
 
 Farmer
+
+## Thor's Ore
+
+![Thor's Ore](https://github.com/user-attachments/assets/7c358a0c-0342-40c7-9af5-c69e468daaf5)
+
+**Creative Tab:**
+```
+Isle of Berk
+```
+
+**Dropped By:**
+
+[Thor's Ore Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Block!Thor's-Ore-Block)
 
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
