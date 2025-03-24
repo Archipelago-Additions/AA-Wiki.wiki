@@ -35,7 +35,7 @@ Recipe:
 
 
 ## Credits:
-- Base Texture: GACMD Team
+- Base Textures: GACMD Team
 - Textures: Lycan
 
 
