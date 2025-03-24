@@ -223,12 +223,12 @@ Archipelago Additions
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 145425](https://github.com/user-attachments/assets/e93eb3e6-36c8-4c4a-b184-16445d20fc51)
 
 ### Reinforced Gronckle Iron Dagger
 
@@ -236,12 +236,12 @@ Isle or Berk
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 145505](https://github.com/user-attachments/assets/11805a9c-f4e6-41c1-9210-5cf42f67bece)
 
 ### Reinforced Gronckle Iron Double-Axe
 
@@ -249,12 +249,12 @@ Isle or Berk
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 145448](https://github.com/user-attachments/assets/80ab336f-7dc7-489f-90b2-e95da8cd9a26)
 
 ### Reinforced Gronckle Iron Flail
 
@@ -262,10 +262,12 @@ Isle or Berk
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
+
+![Screenshot 2025-03-24 145525](https://github.com/user-attachments/assets/d638e8ce-54f1-4d22-9c5d-d49fb96a9847)
 
 ### Reinforced Gronckle Iron Hammer
 
@@ -273,11 +275,12 @@ Isle or Berk
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
 
+![Screenshot 2025-03-24 145539](https://github.com/user-attachments/assets/c4b17cb0-6ec4-41ad-a174-8973aec47296)
 
 ### Reinforced Gronckle Iron Pickaxe
 
@@ -285,11 +288,12 @@ Isle or Berk
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
 
+![Screenshot 2025-03-24 145405](https://github.com/user-attachments/assets/11571af2-1e07-463c-80e7-52d33ef25b09)
 
 
 ### Reinforced Gronckle Iron Sword
@@ -298,12 +302,12 @@ Isle or Berk
 
 **Creative Tab:**
 ```
-Isle or Berk
+Isle of Berk
 ```
 
 **Recipe:**
 
-
+![Screenshot 2025-03-24 145557](https://github.com/user-attachments/assets/27dceff2-259b-4700-b43c-82b8d5e2d206)
 
 ## Credits:
 - Base Texture: GACMD Team
