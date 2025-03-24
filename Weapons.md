@@ -30,11 +30,93 @@ Archipelago Additions
 
 ## Dragon Hunter Weapons
 
+### Dragon Hunter Axe
+
+![dragon hunter axe](https://github.com/user-attachments/assets/8a9a6a5e-da06-46d6-a60d-43e7da14acde)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
 
 
-## Credits:
-- Base Texture: GACMD Team
-- Texture: Lycan
+
+### Dragon Hunter Dagger
+
+![dragon hunter dagger](https://github.com/user-attachments/assets/596de1be-5dfd-40e9-a73c-30fd32595287)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+
+
+### Dragon Hunter Double-Axe
+
+![dragon hunter double axe](https://github.com/user-attachments/assets/1dec13a7-4e26-4fa7-8315-1694e14ade55)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+
+
+### Dragon Hunter Flail
+
+![dragon hunter flail](https://github.com/user-attachments/assets/aaf2e6ae-dd73-4d29-a77b-a204a3186256)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+
+### Dragon Hunter Mace
+
+![dragon hunter mace](https://github.com/user-attachments/assets/2fc73fa0-dab5-40c2-aed5-ea2ace11bc67)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+
+### Dragon Hunter Pickaxe
+
+![dragon hunter pickaxe](https://github.com/user-attachments/assets/de438d67-3f57-4fad-ae57-d85f0b43b97d)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+
+
+### Dragon Hunter Sword
+
+![dragon hunter sword](https://github.com/user-attachments/assets/4f1f95b5-c67f-46ef-959f-88d3149d9583)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
 
 
 ## Reinforced Dragon Hunter Weapons
@@ -125,6 +207,98 @@ Archipelago Additions
 
 **Recipe:**
 ![rdhs](https://github.com/user-attachments/assets/76d79ab6-8606-44f4-a7c3-20fd7c11d9a8)
+
+
+
+## Reinforced Dragon Hunter Weapons
+
+### Reinforced Gronckle Iron Axe
+
+![reinforced gronckle iron axe](https://github.com/user-attachments/assets/dab7c88c-c772-4e61-813d-ac8eaa7865f3)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+
+
+### Reinforced Gronckle Iron Dagger
+
+![reinforced gronckle iron dagger](https://github.com/user-attachments/assets/ef9b625a-a423-465a-8829-9d6c2124adbe)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+
+
+### Reinforced Gronckle Iron Double-Axe
+
+![reinforced gronckle iron double axe](https://github.com/user-attachments/assets/bc2aeddb-fad1-44ff-b49c-1d02511c704e)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+
+
+### Reinforced Gronckle Iron Flail
+
+![reinforced gronckle iron flail](https://github.com/user-attachments/assets/45b39ba4-4ac6-4f68-bd22-54c069f0e50b)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+### Reinforced Gronckle Iron Hammer
+
+![reinforced gronckle iron hammer](https://github.com/user-attachments/assets/266b3578-af3f-472e-a965-53c0e1a5b98a)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+
+### Reinforced Gronckle Iron Pickaxe
+
+![reinforced gronckle iron pickaxe](https://github.com/user-attachments/assets/32b918d8-9334-4583-9b8f-ef2de50d2dd2)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+
+
+### Reinforced Gronckle Iron Sword
+
+![reinforced gronckle iron sword](https://github.com/user-attachments/assets/e443c0bc-3040-4ef6-b747-0ecda9c304e8)
+
+**Creative Tab:**
+```
+Isle or Berk
+```
+
+**Recipe:**
+
+
 
 ## Credits:
 - Base Texture: GACMD Team
