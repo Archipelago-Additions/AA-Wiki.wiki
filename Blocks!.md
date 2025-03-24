@@ -65,9 +65,9 @@ Forests
 
 Red Oleander (With Shears)
 
-[Whispering Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/whispering_death)
+[Whispering Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/whispering-death)
 
-[Screaming Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/screaming_death)
+[Screaming Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/screaming-death)
 
 [Graveknapper Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/graveknapper)
 
