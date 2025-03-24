@@ -257,11 +257,11 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 ### Drago's Bullhook
 
-![bullhook](https://github.com/user-attachments/assets/8df09ba4-6921-4ac1-aa22-3e894f5bcb41)
+![dragos bullhook](https://github.com/user-attachments/assets/7f804b0a-a751-4508-83f4-598e85997a28)
 
 **Give Command:**
 ```
-/give minecraft:stick{display:{Name:'{"text":"Drago\'s Bullhook","color":"#550f0a","italic":false}',Lore:['{"text":"A cruel weapon that has subjugated many a dragon","color":"gold"}']},CustomModelData:201011,AttributeModifiers:[{AttributeName:"generic.attack_damage",Name:"generic.attack_damage",Amount:4,Operation:0,UUID:[I;717004445,-680705346,-1170384808,816247126],Slot:"mainhand"},{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:1.6,Operation:0,UUID:[I;517347360,1860387367,-1622413622,-1594529295],Slot:"mainhand"}]}
+/give 
 ```
 
 **Sold by:**
@@ -270,11 +270,11 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 ### Mildew's Staff
 
-![Mildews Staff](https://github.com/user-attachments/assets/312c6484-3722-4be8-a6f5-a5cbb2d0e3b8)
+![mildews staff](https://github.com/user-attachments/assets/173e7ddf-f75a-4dc5-ba3b-41f7a189b0be)
 
 **Give Command:**
 ```
-/give minecraft:stick{display:{Name:'{"text":"Mildew\'s Staff","color":"#1a3805","italic":false}',Lore:['{"text":"We\'ll clobber \'em on the cliffs... Bash \'em on the beaches-- Smash \'em in the surf!","color":"gold"}']},CustomModelData:201012,AttributeModifiers:[{AttributeName:"generic.attack_damage",Name:"generic.attack_damage",Amount:3,Operation:0,UUID:[I;717004445,-680705346,-1170384808,816247126],Slot:"mainhand"},{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:1.6,Operation:0,UUID:[I;517347360,1860387367,-1622413622,-1594529295],Slot:"mainhand"}]}
+/give 
 ```
 
 **Sold by:**
@@ -283,11 +283,11 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 ### Valka's Staff
 
-![valkas_staff](https://github.com/user-attachments/assets/5579a17b-4bf1-4956-823c-93d847a619c6)
+![valkas staff](https://github.com/user-attachments/assets/3861abd2-e77e-4551-8b33-3832d1d157c0)
 
 **Give Command:**
 ```
-/give minecraft:stick{display:{Name:'{"text":"Valka\'s Staff","color":"#51DBDB","italic":false}',Lore:['{"text":"I wonder who made this?","color":"gold"}']},CustomModelData:201010,AttributeModifiers:[{AttributeName:"generic.attack_damage",Name:"generic.attack_damage",Amount:3,Operation:0,UUID:[I;717004445,-680705346,-1170384808,816247126],Slot:"mainhand"},{AttributeName:"generic.attack_speed",Name:"generic.attack_speed",Amount:1.6,Operation:0,UUID:[I;517347360,1860387367,-1622413622,-1594529295],Slot:"mainhand"}]}
+/give 
 ```
 
 **Sold by:**
