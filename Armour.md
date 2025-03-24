@@ -32,7 +32,7 @@ Archipelago Additions
 
 **Sold By:**
 
-[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Vikings-&-Traders#Dragon-Hunter-Trader)
+[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
 
 **Recipe:**
 
