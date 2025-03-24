@@ -6,7 +6,7 @@
 
 [Blue Oleander (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Blue-Oleander)
 
-[Blue Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Blue-Oleander-flower)
+[Blue Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Blue-Oleander-flower)
 
 **Creative Tab:**
 ```
@@ -25,7 +25,7 @@ Jungles
 
 [Dragon Nip Grass (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Nip-Grass)
 
-[Dragon Nip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragon-Nip)
+[Dragon Nip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Nip)
 
 **Creative Tab:**
 ```
@@ -45,7 +45,7 @@ Plains
 
 [Damaged Dragon Proof Metal Block (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
 
-[Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragon-Proof-Metal-Scrap)
+[Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Proof-Metal-Scrap)
 
 **Creative Tab:**
 ```
@@ -60,7 +60,7 @@ Archipelago Additions
 
 [Dragon Proof Metal Block (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
 
-[Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragon-Proof-Metal-Scrap)
+[Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Proof-Metal-Scrap)
 
 **Creative Tab:**
 ```
@@ -100,7 +100,7 @@ y-level 0
 
 [Red Oleander (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Red-Oleander)
 
-[Red Oleander Flower](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Red-Oleander-Flower)
+[Red Oleander Flower](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Red-Oleander-Flower)
 
 **Creative Tab:**
 ```
