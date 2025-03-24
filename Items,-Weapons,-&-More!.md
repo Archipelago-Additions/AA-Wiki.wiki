@@ -1,4 +1,4 @@
-## Dragon Scale
+## Dragon Scales
 
 ![dragon scales](https://github.com/user-attachments/assets/93a7049a-2aaa-4a29-b0ab-986137848b44)
 
