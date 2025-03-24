@@ -5,4 +5,4 @@
 - [Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
 - [Items & More!](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-&-More!)
 - [Traders & Vikings](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings)
-- [Weapons!](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons!)
+- [Weapons!](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons)
