@@ -9,8 +9,8 @@
 ### Pack Download:
 AA can be downloaded from [our server](https://discord.gg/tAsbYg97Nk) or from our thread in the [NBD server](https://discord.gg/new-berks-dawn-official).
 
-### Tutorial Video:
-See the video in the #video-tutorial channel on our server.
+### Prebuilt Modpack:
+If you don't have an existing modpack you would like to add AA to, you can start from our [prebuilt modpack](https://modrinth.com/modpack/archipelago-additions-modpack) and add mods from there.
 
 ### Step-by-Step Tutorial:
 1. Create a 1.18.2 Forge instance (in a launcher of your choice, but [Modrinth](https://modrinth.com) is recommended.
