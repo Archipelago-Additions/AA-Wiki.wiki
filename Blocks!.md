@@ -111,6 +111,25 @@ Archipelago Additions
 Forests
 ```
 
+## Thor's Ore Block
+
+![Thor's Ore block](https://github.com/user-attachments/assets/c7fad398-598d-4cdb-b628-89bc2757f000)
+
+**Drops:**
+
+[Thor's Ore Block (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Thor's-Ore-Block)
+
+[Thor's Ore](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Thor's-Ore)
+
+**Creative Tab:**
+```
+Isle of Berk
+```
+**Found below:**
+```
+y-level 0
+```
+
 ## Whispering Death Nest
 
 ![whispering death nest](https://github.com/user-attachments/assets/6abb549e-a71a-4d98-832d-36588257976b)
