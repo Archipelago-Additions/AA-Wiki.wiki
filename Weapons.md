@@ -10,6 +10,8 @@ Archipelago Additions
 
 **Recipe:**
 
+![Screenshot 2025-03-24 150749](https://github.com/user-attachments/assets/0fbb6178-02e7-42ce-9810-9d4731f4683b)
+
 ### Dragon Hunter Crossbow
 
 ![dhcb1](https://github.com/user-attachments/assets/129080d0-2d01-4c9a-bb5c-0f257bc4aa7a) ![dhcb2](https://github.com/user-attachments/assets/339d3948-72e6-4153-9705-7512a23d3425)
@@ -24,6 +26,8 @@ Archipelago Additions
 ```
 
 **Recipe:**
+
+![Screenshot 2025-03-24 150812](https://github.com/user-attachments/assets/7f487663-2b89-4de2-905b-095be0037362)
 
 ## Credits:
 - Texture: Lycan
