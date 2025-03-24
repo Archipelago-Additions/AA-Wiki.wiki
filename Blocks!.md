@@ -67,6 +67,10 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Recipe:**
+
+![dpmb recipe](https://github.com/user-attachments/assets/8d15059b-58e0-460e-8d0b-0d6d3f54b2a7)
+
 ## Limestone
 
 ![limestone](https://github.com/user-attachments/assets/906b3c23-7cd8-4eac-97f5-fbd004335db5)
