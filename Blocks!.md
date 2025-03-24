@@ -37,6 +37,56 @@ Archipelago Additions
 Plains
 ```
 
+## Damaged Dragon Proof Metal Block
+
+![damaged dragon proof metal block](https://github.com/user-attachments/assets/84ff7f70-99c7-4474-9648-bb6c28b85afe)
+
+**Drops:**
+
+[Damaged Dragon Proof Metal Block (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
+
+[Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragon-Proof-Metal-Scrap)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+## Dragon Proof Metal Block
+
+![dragon proof metal block](https://github.com/user-attachments/assets/a7d089d0-6db5-4644-b57e-c5ed9e309758)
+
+**Drops:**
+
+[Dragon Proof Metal Block (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
+
+[Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragon-Proof-Metal-Scrap)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+## Limestone
+
+![limestone](https://github.com/user-attachments/assets/906b3c23-7cd8-4eac-97f5-fbd004335db5)
+
+**Drops:**
+
+[Limestone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Limestone)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+**Found above:**
+```
+y-level 0
+```
+
+## Credits:
+- Textures: Lycan
+
 
 ## Red Oleander
 
@@ -63,7 +113,7 @@ Forests
 
 **Drops:**
 
-Red Oleander (With Shears)
+[Whispering Death Nest (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Whispering-Death-Nest)
 
 [Whispering Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/whispering-death)
 
@@ -75,9 +125,9 @@ Red Oleander (With Shears)
 ```
 Archipelago Additions
 ```
-**Found in:**
+**Found below:**
 ```
-Forests
+y-level 0
 ```
 
 ## Credits:
