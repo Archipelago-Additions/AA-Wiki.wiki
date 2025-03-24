@@ -24,9 +24,9 @@ Archipelago Additions
 ## Dragonfly MK1
 ![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:elytra
+Transportation
 ```
 
 **Looted from:**
@@ -35,6 +35,8 @@ Archipelago Additions
 minecraft:end_city
 ```
 **Recipe:**
+
+![dragonfly mk1 recipe](https://github.com/user-attachments/assets/7c3b1bfc-1897-4f36-b087-10868e17ffc5)
 
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
