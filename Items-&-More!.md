@@ -49,9 +49,11 @@ Archipelago Additions
 ```
 
 **Dropped by:**
+
 [Breaking a Damaged Dragon Proof Metal Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Damaged-Dragon-Proof-Metal-Block)
 
 [Breaking a Dragon Proof Metal Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
+
 
 ## Dragonfly MK1
 ![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
