@@ -38,22 +38,6 @@ Recipe:
 - Base Textures: GACMD Team
 - Textures: Lycan
 
-
-## Dragon Proof Metal Ingot
-
-![dragon_proof_ingot](https://github.com/user-attachments/assets/091fb662-12b4-4cc2-8bbf-ab2dde169e10)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-Sold by:
-
-[Dragon Hunter Trader]()
-
-Recipe:
-
 ## Dragonfly MK1
 ![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
 
