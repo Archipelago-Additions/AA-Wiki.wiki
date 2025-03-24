@@ -11,13 +11,7 @@ Spawn Command:
 ```
 Trades:
 
-[Dragon Hunter Armor](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Armor)
-
-[Dragon Hunter Bow](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Bow)
-
-[Dragon Hunter Crossbow](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Crossbow)
-
-[Dragon Proof Ingot](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Proof-Ingot)
+[Dragon Proof Ingot](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Proof-Ingot)
 
 ### Trader Johann
 ![wandering_trader](https://github.com/user-attachments/assets/3b0f1267-6310-436c-a915-8d02283d3ab5)
@@ -30,31 +24,29 @@ Spawn Command:
 
 Trades:
 
-[Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Alvins-Axe)
+[Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Alvins-Axe)
 
-[Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Astrids-Axe)
+[Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Astrids-Axe)
 
-[Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dagurs-Axe)
+[Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Dagurs-Axe)
 
-[Drago's Bullhook](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#dragos-bullhook)
+[Drago's Bullhook](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#dragos-bullhook)
 
-[Dragonfly MK1](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Dragonfly-MK1)
+[Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Hofferson-Axe)
 
-[Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Hofferson-Axe)
+[Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Jorgenson-Ceremonial-Axe)
 
-[Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Jorgenson-Ceremonial-Axe)
+[Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Macey)
 
-[Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Macey)
+[Mildew's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Mildews-Staff)
 
-[Mildew's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Mildews-Staff)
+[Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Rykers-Sword)
 
-[Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Rykers-Sword)
+[Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Stoicks-Axe)
 
-[Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Stoicks-Axe)
+[Valka's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Valkas-Staff)
 
-[Valka's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Valkas-Staff)
-
-[Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items,-Weapons,-&-More!#Viggos-Sword)
+[Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Viggos-Sword)
 
 ## Vikings
 Reskins for the Plains, Snow & Taiga Villagers
