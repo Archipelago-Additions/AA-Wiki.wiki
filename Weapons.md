@@ -387,6 +387,19 @@ Archipelago Additions
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
+### Krogan's Axe
+
+![krogans axe](https://github.com/user-attachments/assets/fe5d4502-7374-4aef-9aff-28b1d0290b54)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
 ### Macey
 
 ![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
