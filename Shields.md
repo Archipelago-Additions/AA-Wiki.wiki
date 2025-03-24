@@ -25,6 +25,9 @@ Archipelago Additions
 
 ![Screenshot 2025-03-24 163458](https://github.com/user-attachments/assets/b1f17a59-aec9-45a9-8426-6d61692dd325)
 
+## Credits:
+- Texture: Lycan
+
 ## Viking Artifact Shields
 ### Hiccup's shield
 
@@ -51,3 +54,7 @@ Archipelago Additions
 **Sold By:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
+## Credits:
+- Textures: Lycan
+- Banner Dragon Class Patterns: MazingaZ2806
