@@ -17,7 +17,6 @@
 Archipelago Additions
 ```
 
-
 ## Dragon Proof Metal Ingot
 
 ![dragon_proof_ingot](https://github.com/user-attachments/assets/091fb662-12b4-4cc2-8bbf-ab2dde169e10)
@@ -180,3 +179,22 @@ All the items below can be used to control your dragon as if you were using a St
 **Dropped by:** 
 
 [Breaking Dragon Nip Grass](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks#Dragon-Nip-Grass)
+
+## Credits:
+- Texture: Lycan
+
+# IoB Addons Rework
+The IoB Gronckle Iron Cage has been replaced with the Gronckle Iron Horn, no more caging your dragons for trsnaport or storgage, now you dismiss and recall them!
+
+## Gronckle Iron Horn
+
+![gronckle iron horn](https://github.com/user-attachments/assets/a61df0c9-5e43-43ad-b494-60512b9845e4)
+
+**Creative Tab:**
+```
+Isle of Berk
+```
+
+**Recipe:**
+
+![Screenshot 2025-03-24 150451](https://github.com/user-attachments/assets/8ff90291-efae-48de-9cef-c6ccd96094c8)
