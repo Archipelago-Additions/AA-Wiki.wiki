@@ -1,6 +1,6 @@
 ## Dragon Scale
 
-![dragon scales](https://github.com/user-attachments/assets/8668db39-93dd-410a-be0c-d7c921c993ef)
+![dragon scales](https://github.com/user-attachments/assets/93a7049a-2aaa-4a29-b0ab-986137848b44)
 
 **Dropped by:**
 
@@ -12,27 +12,14 @@
 
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
-**Give Command:**
+**Found in:**
 ```
-/give minecraft:magma_cream
-```
-
-**Looted from:**
-
-```
-minecraft:abandoned_mineshaft
-minecraft:bastion
-minecraft:desert_pyramid
-minecraft:jungle_temple
-minecraft:pillager_outpost
-minecraft:ruined_portal
-minecraft:stronghold
-minecraft:woodland_mansion
+The Creative Menu: Archipelago Additions Tab
 ```
 
 ## Credits:
-- Original Texture: GACMD Team
-- Adjusted Texture: Lycan
+- Base Texture: GACMD Team
+- Textures: Lycan
 
 ## Dragonfly MK1
 ![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
