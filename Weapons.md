@@ -130,7 +130,7 @@ Archipelago Additions
 - Base Texture: GACMD Team
 - Texture: Lycan
 
-# Weapons
+# Viking Artifact Weapons
 ### Alvin's Axe
 
 ![Alvins Axe](https://github.com/user-attachments/assets/c2abe4f6-fd52-4b1e-a986-7c7f50a7a4d4)
