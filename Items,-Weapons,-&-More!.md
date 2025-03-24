@@ -47,22 +47,9 @@ Blaze
 
 Fireworm Queens (Stegos Dragon Addon)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:blaze_rod
-```
-
-**Looted from:**
-
-```
-minecraft:abandoned_mineshaft
-minecraft:bastion
-minecraft:desert_pyramid
-minecraft:jungle_temple
-minecraft:pillager_outpost
-minecraft:ruined_portal
-minecraft:stronghold
-minecraft:woodland_mansion
+Miscellaneous
 ```
 
 ## Firecomb Gel
@@ -72,38 +59,27 @@ minecraft:woodland_mansion
 
 Fireworms (Stegos Dragon Addon)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:blaze_powder
+Brewing
 ```
 
-## Red Oleander
+## Red Oleander Flower
 
 ![Red Oleander](https://github.com/user-attachments/assets/e83e9bc1-5e29-4d8c-a9a3-94bbc20f9a3c)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:nether_wart
-```
-
-**Looted from:**
-
-```
-minecraft:bastion_remnant
-minecraft:jungle_temple
-minecraft:nether_fortress
-minecraft:pillager_outpost
-minecraft:ruined_portal
-minecraft:woodland_mansion
+Archipelago Additions
 ```
 
 ## Sage Fruit
 
 ![Sage_Fruit](https://github.com/user-attachments/assets/33aa6a1a-6d9d-4c0a-bc51-3f8161f3796b)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:glow_berries
+Foodstuffs
 ```
 
 **Looted from:**
@@ -131,19 +107,16 @@ minecraft:shipwreck
 
 **Recipe:**
 
-
+![Sage Fruit Stew Recipe](https://github.com/user-attachments/assets/1edf835c-e441-498d-9feb-0d6974b27b3d)
 
 **Sold by:**
 
 Farmer
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
 
 **Dropped by:**
-Cave Spiders
 
 [Deathgrippers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathgripper)
 
@@ -153,21 +126,11 @@ Cave Spiders
 
 [Speed Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stryke)
 
-Spiders
-
 [Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 
-Witches
-
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:spider_eye
-```
-
-**Looted from:**
-
-```
-minecraft:desert_temple
+Archipelago Additions
 ```
 
 ## Yaknog
@@ -177,9 +140,9 @@ minecraft:desert_temple
 
 [War Yaks](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#War-Yak)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:potion{CustomModelData:201017,HideFlags:32,CustomPotionEffects:[{Id:9b,Amplifier:1b,Duration:600,ShowParticles:0b},{Id:23b,Amplifier:3b,Duration:1,ShowParticles:0b},{Id:26b,Amplifier:2b,Duration:600,ShowParticles:0b}]}
+Archipelago Additions
 ```
 
 ## Credits:
@@ -190,9 +153,9 @@ minecraft:desert_temple
 
 ![Alvins Axe](https://github.com/user-attachments/assets/c2abe4f6-fd52-4b1e-a986-7c7f50a7a4d4)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:stone_axe{display:{Name:'{"text":"Alvin\'s Hatchet","color":"#505050","italic":false}',Lore:['{"text":"An Outcast\'s weapon... From their younger years.","color":"gold"}']},Unbreakable:1b,CustomModelData:20106}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -203,9 +166,9 @@ minecraft:desert_temple
 
 ![Astrids Axe](https://github.com/user-attachments/assets/0e208479-f7c6-4b4c-93bc-161d7171866d)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give isleofberk:gronckle_iron_doubleaxe{display:{Name:'{"text":"Astrid\'s Axe","color":"#50abcf","italic":false}',Lore:['{"text":"A weapon of a great Chieftess","color":"gold"}']},Unbreakable:1b,CustomModelData:20103}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -216,9 +179,9 @@ minecraft:desert_temple
 
 ![Dagurs Axe](https://github.com/user-attachments/assets/3bb27e70-d039-448c-bdb8-b17a3f11e45f)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:iron_axe{display:{Name:'{"text":"Dagur\'s Axe","color":"#373a10","italic":false}',Lore:['{"text":"A Weapon fit for only the most Berserk Berserkers","color":"gold"}']},Unbreakable:1b,CustomModelData:201014}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -229,9 +192,9 @@ minecraft:desert_temple
 
 ![Hofferson Axe](https://github.com/user-attachments/assets/6433f00d-2288-40e1-9d87-06b9d425f6bd)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:iron_axe{display:{Name:'{"text":"Hofferson Axe","color":"#dab46e","italic":false}',Lore:['{"text":"Passed from mother to daughter... and now to you?","color":"gold"}']},Unbreakable:1b,CustomModelData:20104}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -242,9 +205,9 @@ minecraft:desert_temple
 
 ![Jorgenson Ceremonial Axe](https://github.com/user-attachments/assets/5f938f8b-d771-4d0e-8c9e-2c7a2e8649b6)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give minecraft:iron_axe{display:{Name:'{"text":"Jorgenson Ceremonial Axe","color":"#a56b20","italic":false}',Lore:['{"text":"This ceremonial axe has cut down the Betrothal Birch at every Jorgenson wedding.","color":"gold"}']},Unbreakable:1b,CustomModelData:20105}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -255,9 +218,9 @@ minecraft:desert_temple
 
 ![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give isleofberk:gronckle_iron_hammer{display:{Name:'{"text":"Macey","color":"#47703f","italic":false}',Lore:['{"text":"There will always be a mace-sized hole in my heart, where she once lived.","color":"gold"}']},Unbreakable:1b,CustomModelData:20102}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -268,9 +231,9 @@ minecraft:desert_temple
 
 ![Rykers Sword](https://github.com/user-attachments/assets/3bc5c636-3f43-47ae-8be5-37a165800bab)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give isleofberk:belzium_sword{display:{Name:'{"text":"Ryker\'s Sword","color":"#0b6449","italic":false}',Lore:['{"text":"You feel the air? That\'s fear. Soon, there\'ll be death.","color":"gold"}']},Unbreakable:1b,CustomModelData:201015}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -281,9 +244,9 @@ minecraft:desert_temple
 
 ![Stoicks Axe](https://github.com/user-attachments/assets/3e94789b-51fd-4a08-9295-01ef51ef9df8)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give isleofberk:gronckle_iron_doubleaxe{display:{Name:'{"text":"Stoick\'s Axe","color":"#632411","italic":false}',Lore:['{"text":"The axe of the great Stoick the Vast!","color":"gold"}']},Unbreakable:1b,CustomModelData:201013}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -294,9 +257,9 @@ minecraft:desert_temple
 
 ![Viggos Sword](https://github.com/user-attachments/assets/61bc9c96-0417-4e98-82ec-90455025e0a0)
 
-**Give Command:**
+**Creative Tab:**
 ```
-/give isleofberk:belzium_sword{display:{Name:'{"text":"Viggo\'s Sword","color":"#a5200e","italic":false}',Lore:['{"text":"Pieces, as with people, are expendable. No one is irreplaceable.","color":"gold"}']},Unbreakable:1b,CustomModelData:20101}
+Archipelago Additions
 ```
 
 **Sold by:**
@@ -308,7 +271,7 @@ minecraft:desert_temple
 - Textures: Lycan
 
 # Dragon Training Items
-All the items & weapons below can be used to control your dragon as if you were using a Stick! 
+All the items & weapons below can be used to control your dragon as if you were using a Dragon Whistle or Stick! 
 
 ### Dragon Nip
 
@@ -321,7 +284,7 @@ All the items & weapons below can be used to control your dragon as if you were 
 
 **Dropped by:** 
 
-Breaking Tall Grass (Dragon Nip Plant)
+Breaking Dragon Nip Grass
 
 ### Drago's Bullhook
 
