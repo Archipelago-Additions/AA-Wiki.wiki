@@ -1,4 +1,4 @@
-## Dragon Hunter Weapons
+## Ranged Dragon Hunter Weapons
 ### Dragon Hunter Bow
 
 ![dhb1](https://github.com/user-attachments/assets/a21059fa-8fc2-40be-b6ac-05600abdaca6) ![dhb2](https://github.com/user-attachments/assets/1e09b57b-3a1a-4641-a77f-d1c9bdab85b8)
@@ -27,6 +27,18 @@ Archipelago Additions
 
 ## Credits:
 - Texture: Lycan
+
+## Dragon Hunter Weapons
+
+
+
+
+## Credits:
+- Original Texture: GACMD Team
+- New Texture: Lycan
+
+
+## Reinforced Dragon Hunter Weapons
 
 ### Reinforced Dragon Hunter Axe
 
