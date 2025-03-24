@@ -36,13 +36,6 @@ minecraft:end_city
 ```
 **Recipe:**
 
-
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
-
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
