@@ -1,0 +1,110 @@
+## Dragon Hunter Weapons
+### Dragon Hunter Bow
+
+![dhb1](https://github.com/user-attachments/assets/a21059fa-8fc2-40be-b6ac-05600abdaca6) ![dhb2](https://github.com/user-attachments/assets/1e09b57b-3a1a-4641-a77f-d1c9bdab85b8)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Dragon Hunter Crossbow
+
+![dhcb1](https://github.com/user-attachments/assets/129080d0-2d01-4c9a-bb5c-0f257bc4aa7a) ![dhcb2](https://github.com/user-attachments/assets/339d3948-72e6-4153-9705-7512a23d3425)
+
+Dropped by:
+
+[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+## Credits:
+- Texture: Lycan
+
+### Reinforced Dragon Hunter Axe
+
+![dhaxe](https://github.com/user-attachments/assets/5ae424e6-e626-4c6e-999e-426bf678d055)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Reinforced Dragon Hunter Dagger
+
+![dhdagger](https://github.com/user-attachments/assets/3ba76405-60f4-49b9-a942-15fa1fd30efc)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Reinforced Dragon Hunter Double-Axe
+
+![dhdoubleaxe](https://github.com/user-attachments/assets/d60799f6-1d8d-43ea-a169-270d60bd1499)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Reinforced Dragon Hunter Flail
+
+![dhflail](https://github.com/user-attachments/assets/5a10c89b-81af-48f2-a471-9cc6508d4f9b)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Reinforced Dragon Hunter Hammer
+
+![dhhammer](https://github.com/user-attachments/assets/65aa51e9-3810-4610-a4cf-9dfc6498147b)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Reinforced Dragon Hunter Pickaxe
+
+![dhpickaxe](https://github.com/user-attachments/assets/0933a59e-9fde-4aa6-bf71-3c454a84d688)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+### Reinforced Dragon Hunter Sword
+
+![dhsword](https://github.com/user-attachments/assets/6570e275-d221-4ba1-bcfb-516dc6fbb9d8)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+## Credits:
+- Original Texture: GACMD Team
+- New Texture: Lycan
