@@ -32,6 +32,8 @@ Spawn Command:
 
 Trades:
 
+[Dragon Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
+
 [Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Alvins-Axe)
 
 [Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Astrids-Axe)
