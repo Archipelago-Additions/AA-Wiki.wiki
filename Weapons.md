@@ -51,6 +51,8 @@ Archipelago Additions
 
 **Recipe:**
 
+![rdha](https://github.com/user-attachments/assets/3e02f281-3ffa-44ba-bffe-d29594b48eca)
+
 ### Reinforced Dragon Hunter Dagger
 
 ![dhdagger](https://github.com/user-attachments/assets/3ba76405-60f4-49b9-a942-15fa1fd30efc)
@@ -62,6 +64,8 @@ Archipelago Additions
 
 **Recipe:**
 
+![rdhd](https://github.com/user-attachments/assets/a4062df9-0251-40e7-9f81-8328d2eafde5)
+
 ### Reinforced Dragon Hunter Double-Axe
 
 ![dhdoubleaxe](https://github.com/user-attachments/assets/d60799f6-1d8d-43ea-a169-270d60bd1499)
@@ -72,6 +76,8 @@ Archipelago Additions
 ```
 
 **Recipe:**
+
+![rdhda](https://github.com/user-attachments/assets/bace4963-8ce4-47bb-8662-b75351ed5a22)
 
 ### Reinforced Dragon Hunter Flail
 
@@ -95,6 +101,7 @@ Archipelago Additions
 
 **Recipe:**
 
+
 ### Reinforced Dragon Hunter Pickaxe
 
 ![dhpickaxe](https://github.com/user-attachments/assets/0933a59e-9fde-4aa6-bf71-3c454a84d688)
@@ -106,6 +113,8 @@ Archipelago Additions
 
 **Recipe:**
 
+![rdhp](https://github.com/user-attachments/assets/1cb6c2b0-0968-4355-b6a6-5ee6b7aadf60)
+
 ### Reinforced Dragon Hunter Sword
 
 ![dhsword](https://github.com/user-attachments/assets/6570e275-d221-4ba1-bcfb-516dc6fbb9d8)
@@ -116,6 +125,7 @@ Archipelago Additions
 ```
 
 **Recipe:**
+![rdhs](https://github.com/user-attachments/assets/76d79ab6-8606-44f4-a7c3-20fd7c11d9a8)
 
 ## Credits:
 - Original Texture: GACMD Team
