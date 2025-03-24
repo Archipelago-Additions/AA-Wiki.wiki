@@ -12,9 +12,9 @@
 
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
-**Found in:**
+**Creative Tab:**
 ```
-The Creative Menu: Archipelago Additions Tab
+Archipelago Additions
 ```
 
 ## Credits:
