@@ -198,3 +198,7 @@ Isle of Berk
 **Recipe:**
 
 ![Screenshot 2025-03-24 150451](https://github.com/user-attachments/assets/8ff90291-efae-48de-9cef-c6ccd96094c8)
+
+## Credits:
+- Original Item: JayZX535
+- Texture: Lycan
