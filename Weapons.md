@@ -215,7 +215,7 @@ Archipelago Additions
 - Base Texture: GACMD Team
 - Texture: Lycan
 
-## Reinforced Dragon Hunter Weapons
+## Reinforced Gronckle Iron Weapons
 
 ### Reinforced Gronckle Iron Axe
 
