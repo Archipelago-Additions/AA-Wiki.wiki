@@ -33,7 +33,6 @@ Sold by:
 Recipe:
 
 ![Screenshot 2025-03-24 152119](https://github.com/user-attachments/assets/82abd858-3060-43de-b16f-3f552a61db1f)
-
 ![Screenshot 2025-03-24 150005](https://github.com/user-attachments/assets/18066f78-583c-4435-848b-325ce61e105c)
 
 ## Credits:
