@@ -297,7 +297,7 @@ All the items below can be used to control your dragon as if you were using a St
 - Texture: Lycan
 
 # IoB Addons Rework
-The IoB Gronckle Iron Cage has been replaced with the Gronckle Iron Horn, no more caging your dragons for trsnaport or storgage, now you dismiss and recall them!
+The IoB Gronckle Iron Cage has been replaced with the Gronckle Iron Horn, no more caging your dragons for transport or storage, now you dismiss and recall them!
 
 ## Gronckle Iron Horn
 
