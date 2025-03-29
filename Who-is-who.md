@@ -3,13 +3,13 @@
 Or, in more orthodox and pedestrian terms of writing, team breakdown.
 
 ### Lycan
-Modeller, Texturer, Datapack coder, Varianter
+Modeller, Texturer, Coder, Varianter
 
 ### Mqze
 Animator, Varianter
 
 ### Sakura
-Modeller, Texturer, Datapack coder, Varianter, Bot controller
+Modeller, Texturer, Coder, Varianter, Bot controller
 
 ### Gecko
 Modeller, Varianter
