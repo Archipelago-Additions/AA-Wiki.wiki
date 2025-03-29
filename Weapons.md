@@ -142,6 +142,7 @@ Archipelago Additions
 ### Reinforced Dragon Hunter Flail
 
 ![dhflail](https://github.com/user-attachments/assets/5a10c89b-81af-48f2-a471-9cc6508d4f9b)
+
 ![Screenshot 2025-03-27 220614](https://github.com/user-attachments/assets/51b056d3-26a2-4822-ba23-68d233e91a85)
 
 **Creative Tab:**
@@ -152,6 +153,7 @@ Archipelago Additions
 ### Reinforced Dragon Hunter Hammer
 
 ![dhhammer](https://github.com/user-attachments/assets/65aa51e9-3810-4610-a4cf-9dfc6498147b)
+
 ![Screenshot 2025-03-27 220537](https://github.com/user-attachments/assets/4b6f7568-d000-4656-97ef-70e898881f32)
 
 **Creative Tab:**
