@@ -17,70 +17,77 @@ The Rumblehorn is on the Gronckle base.
 
 ## Variants
 ### Albino Rumblehorn
-![image](https://github.com/user-attachments/assets/ceae6629-0baa-4c38-ba4a-5586fcb13913)
+![albino rumblehorn](https://github.com/user-attachments/assets/053b4dd8-aea0-4ec6-992b-91d86853d1d1)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:albino_rumble}
 ```
 
 ### Bismuth
-![image](https://github.com/user-attachments/assets/6aad59fb-4800-4af1-8803-2462c0194eb7)
+![bismuth](https://github.com/user-attachments/assets/2f47059c-3518-4bfe-a2d9-a09f5ef9d634)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:bismuth}
 ```
 
+### Blood Bath
+![blood bath](https://github.com/user-attachments/assets/9f5950d1-bef4-4b11-8b30-f08050cbd16a)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:blood_bath}
+```
+
 ### Bumble Rumble
-![image](https://github.com/user-attachments/assets/11425676-d1c4-48da-ae58-49a2e6ba8b6e)
+![Rumble Bumble](https://github.com/user-attachments/assets/a2cb69bf-cea4-4c50-a199-070ccfc94aa8)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:bumble_rumble}
 ```
 
 ### Melanistic Rumblehorn
-![image](https://github.com/user-attachments/assets/d6c7f62a-166b-44ba-82a2-2d651077a838)
+![melanistic rumblehorn](https://github.com/user-attachments/assets/a6baa7b5-8c58-4f3d-bf47-2df47e29ee0a)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:melanistic_rumble}
 ```
 
 ### Painted
-![image](https://github.com/user-attachments/assets/c438b091-e4ea-4354-9ca8-b4e1186ca67d)
+![painted](https://github.com/user-attachments/assets/b6618261-d58d-40f5-9b3d-26340ab6761e)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:painted}
 ```
 
 ### Rhino
-![image](https://github.com/user-attachments/assets/792cd945-3c7d-4a20-9108-13e8c1832ff9)
+![rhino](https://github.com/user-attachments/assets/7166aaec-99c1-40c5-ace0-9eadffe6a7f0)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:rhino}
 ```
 
 ### Rumblehorn
-![image](https://github.com/user-attachments/assets/01cecd77-7d62-4573-944f-e725437f6382)
+![purplehorn](https://github.com/user-attachments/assets/4628ded8-c34b-4523-89f9-282ec5e239e9)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:purplehorn}
 ```
 
 ### Skullcrusher
-![image](https://github.com/user-attachments/assets/8f15fa90-4a97-4f67-94d6-052615c65df0)
+![skullcrusher](https://github.com/user-attachments/assets/d1bcd7b8-a31f-4da1-a8ea-6a54691ec543)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:skullcrusher}
 ```
 
 ### Snowcap
-![image](https://github.com/user-attachments/assets/bfca8d29-a9dd-479c-ae9b-2b6528873101)
+![snowcap](https://github.com/user-attachments/assets/27814b88-6651-40f3-9d59-9c3440207dd6)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:snowcap}
 ```
 
 ### Thor
-![image](https://github.com/user-attachments/assets/ccfa0be8-e0fd-4703-8d71-2921433804a8)
+![thor](https://github.com/user-attachments/assets/ff34a314-601f-43e9-8f1e-7409d5b63efc)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:thor}
