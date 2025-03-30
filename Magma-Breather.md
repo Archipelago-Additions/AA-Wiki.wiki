@@ -23,7 +23,7 @@ Spawn Command:
 ```
 
 ### Butterball
-![image](https://github.com/user-attachments/assets/af5c5f6f-31aa-4f12-8e9c-f71d32adf6e6)
+![butterball](https://github.com/user-attachments/assets/912a270a-09bf-49c5-ac44-04ff399b9e16)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:butterball}
@@ -58,7 +58,7 @@ Spawn Command:
 ```
 
 ### Toxin Breather
-![image](https://github.com/user-attachments/assets/3c3a6b34-5efa-41ac-a6a5-04b9b996e794)
+![toxic breather](https://github.com/user-attachments/assets/c2eb7ed6-89b5-4136-a534-f1d63d9efd66)
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:toxin_breather}
