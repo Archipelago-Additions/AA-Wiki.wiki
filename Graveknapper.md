@@ -1,12 +1,10 @@
 # Graveknapper
 The Graveknapper is on the Deadly Nadder base.
 
-## Spawn biomes:
-```
-    "minecraft:jagged_peaks",
-    "minecraft:stony_shore",
-    "minecraft:dripstone_caves"
-```
+## Egg only acquisition:
+- [Rare chance to be aquired by breaking a Whispering Death Nest](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Whispering-Death-Nest)
+- [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+- [Rare chance to be dropped by Dragon Hunter Berserkers & Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
 
 ## Taming:
 ### Taming food:
