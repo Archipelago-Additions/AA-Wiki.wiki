@@ -4,7 +4,7 @@ The Magma Breather is on the Gronckle base.
 ## Spawn biomes:
 ```
     "minecraft:badlands",
-    "minecraft:bamboo_jungle"
+    "minecraft:savanna"
 ```
 
 ## Taming:
