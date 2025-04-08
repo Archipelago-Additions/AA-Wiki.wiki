@@ -3,9 +3,9 @@ The Skrillknapper is on the Skrill base.
 
 ## Spawn biomes:
 ```
-    "minecraft:dripstone_caves",
-    "minecraft:eroded_badlands",
-    "minecraft:stony_shore"
+    "minecraft:frozen_peaks",
+    "minecraft:ice_spikes",
+    "minecraft:dripstone_caves"
 ```
 
 ## Taming:
