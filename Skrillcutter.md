@@ -4,8 +4,8 @@ The Skrillcutter is on the Skrill base.
 ## Spawn biomes:
 ```
     "minecraft:jagged_peaks",
-    "minecraft:stony_peaks",
-    "minecraft:stony_shore"
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean"
 ```
 
 ## Taming:
