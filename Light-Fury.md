@@ -5,8 +5,7 @@ The Light Fury is a base IoB dragon, listed here for completeness.
 ## Spawn biomes:
 ```
     "minecraft:jagged_peaks",
-    "minecraft:frozen_peaks",
-    "minecraft:windswept_forest"
+    "minecraft:snowy_slopes"
 ```
 
 ## Taming:
