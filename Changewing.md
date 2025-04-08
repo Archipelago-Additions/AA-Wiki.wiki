@@ -5,7 +5,7 @@ The Changewing is on the Light Fury base.
 ```
     "minecraft:taiga",
     "minecraft:old_growth_pine_taiga",
-    "minecraft:forest"
+    "minecraft:old_growth_spruce_taiga"
 ```
 
 ## Taming:
