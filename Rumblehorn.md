@@ -3,9 +3,9 @@ The Rumblehorn is on the Gronckle base.
 
 ## Spawn biomes:
 ```
-    "minecraft:forest",
-    "minecraft:birch_forest",
-    "minecraft:old_growth_birch_forest"
+    "minecraft:bamboo_jungle",
+    "minecraft:grove",
+    "minecraft:jagged_peaks"
 ```
 
 ## Taming:
