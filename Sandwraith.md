@@ -4,8 +4,7 @@ The Sandwraith is on the Light Fury base.
 ## Spawn biomes:
 ```
     "minecraft:beach",
-    "minecraft:desert",
-    "minecraft:badlands"
+    "minecraft:desert"
 ```
 
 ## Taming:
