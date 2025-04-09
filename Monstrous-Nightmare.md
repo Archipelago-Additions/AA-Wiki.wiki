@@ -4,9 +4,9 @@ The Nightmare is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
-    "minecraft:eroded_badlands",
-    "minecraft:badlands",
-    "minecraft:wooded_badlands"
+    "minecraft:stony_peaks",
+    "minecraft:windswept_hills",
+    "minecraft:windswept_gravelly_hills"
 ```
 
 ## Taming:
