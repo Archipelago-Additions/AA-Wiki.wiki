@@ -4,8 +4,6 @@ The Skrill is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
-    "minecraft:ice_spikes",
-    "minecraft:jagged_peaks",
     "minecraft:frozen_peaks",
     "minecraft:frozen_ocean",
     "minecraft:deep_frozen_ocean"
