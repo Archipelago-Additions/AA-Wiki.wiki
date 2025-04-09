@@ -3,8 +3,9 @@ The Hushboggle is on the Deadly Nadder base.
 
 ## Spawn biomes:
 ```
-    "minecraft:jagged_peaks",
-    "minecraft:stony_shore"
+    "minecraft:windswept_hills",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:snowy_plains"
 ```
 
 ## Taming:
