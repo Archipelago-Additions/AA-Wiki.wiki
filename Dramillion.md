@@ -52,7 +52,7 @@ Spawn Command:
 ```
 
 ### Hurleqast
-![image](https://github.com/user-attachments/assets/0167da28-651b-4b8c-aba7-f936eb2d14ad)
+![hurleqast](https://github.com/user-attachments/assets/39640282-f9fb-4e03-a295-5e68d3550998)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:hurleqast}
@@ -63,6 +63,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:melanistic_dramillion}
+```
+
+### Mimiric
+![mimiric dramillion](https://github.com/user-attachments/assets/511a78c5-f682-4cc8-99aa-1c590c8ab7dd)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:mimiric}
 ```
 
 ### Myrkva the Immoral
@@ -86,9 +93,16 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:ormsliki}
 ```
 
+### Titan Wing Dramillion
+![titanwing dramillion](https://github.com/user-attachments/assets/4f2307ed-031a-46b9-a17d-65662d8890cc)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:titan_wing_dramillion}
+```
+
 ## Credits:
 - Model base: ApprenticeNecromancer
-- Model changes: Sakura, Lycan
-- Texture: Sakura, ApprenticeNecromancer
+- Model changes: Lycan, Sakura
+- Texture: Lycan, Sakura, ApprenticeNecromancer
 - Animations: Mqze
-- Variants: Sakura
+- Variants: Sakura, gecko
