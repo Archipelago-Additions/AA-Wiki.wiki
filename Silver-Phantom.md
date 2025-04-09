@@ -3,8 +3,9 @@ The Phantom is on the Night Fury base.
 
 ## Spawn biomes:
 ```
-    "minecraft:snowy_slopes",
-    "minecraft:frozen_peaks"
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks",
+    "minecraft:snowy_slopes"
 ```
 
 ## Taming:
