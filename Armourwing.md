@@ -3,9 +3,9 @@ The Armourwing is on the Monstrous Nightmare base. Note that this page uses the 
 
 ## Spawn biomes:
 ```
-    "minecraft:sparse_jungle",
-    "minecraft:eroded_badlands",
-    "minecraft:forest"
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna",
+    "minecraft:wooded_badlands"
 ```
 
 ## Taming:
