@@ -3,9 +3,9 @@ The Storming Nightmare is on the Monstrous Nightmare base.
 
 ## Spawn biomes:
 ```
-    "minecraft:eroded_badlands",
-    "minecraft:badlands",
-    "minecraft:wooded_badlands"
+    "minecraft:grove",
+    "minecraft:snowy_slopes",
+    "minecraft:windswept_hills"
 ```
 
 ## Taming:
