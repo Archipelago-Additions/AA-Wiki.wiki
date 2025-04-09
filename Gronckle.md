@@ -4,7 +4,10 @@ The Gronckle is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
+    "minecraft:meadow",
     "minecraft:plains",
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
     "minecraft:stony_shores",
     "minecraft:stony_peaks"
 ```
