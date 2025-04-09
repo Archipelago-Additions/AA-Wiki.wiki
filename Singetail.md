@@ -3,9 +3,9 @@ The Singetail is on the Monstrous Nightmare base.
 
 ## Spawn biomes:
 ```
-    "minecraft:forest",
-    "minecraft:birch_forest",
-    "minecraft:dark_forest"
+    "minecraft:desert",
+    "minecraft:savanna",
+    "minecraft:eroded_badlands"
 ```
 
 ## Taming:
