@@ -3,9 +3,9 @@ The Razorwhip is on the Deadly Nadder base.
 
 ## Spawn biomes:
 ```
-    "minecraft:dark_forest",
     "minecraft:old_growth_pine_taiga",
-    "minecraft:old_growth_spruce_taiga"
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga"
 ```
 
 ## Taming:
