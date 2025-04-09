@@ -4,8 +4,8 @@ The Snaptrapper is on the Zippleback base.
 ## Spawn biomes:
 ```
     "minecraft:swamp",
-    "minecraft:flower_forest",
-    "minecraft:sunflower_plains"
+    "minecraft:jungle",
+    "minecraft:bamboo_jungle"
 ```
 
 ## Taming:
