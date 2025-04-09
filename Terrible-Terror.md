@@ -4,9 +4,13 @@ The Terror is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
-    "minecraft:jungle",
-    "minecraft:bamboo_jungle",
-    "minecraft:dark_forest"
+    "minecraft:beach",
+    "minecraft:birch_forest",
+    "minecraft:flower_forest",
+    "minecraft:forest",
+    "minecraft:meadow",
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
 ```
 
 ## Taming:
