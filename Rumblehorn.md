@@ -95,7 +95,7 @@ Spawn Command:
 
 ## Credits:
 - Model base: ApprenticeNecromancer
-- Model changes: SomeGuy, Lycan
-- Texture: SomeGuy
+- Model changes: Lycan, SomeGuy
+- Texture: Lycan, SomeGuy
 - Animations: Mqze
 - Variants: Gecko, SomeGuy, Lycan
