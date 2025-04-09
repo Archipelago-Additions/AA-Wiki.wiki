@@ -4,7 +4,10 @@ The Whispering Death is on the Deadly Nadder base.
 ## Spawn biomes:
 ```
     "minecraft:dripstone_caves",
-    "minecraft:lush_caves"
+    "minecraft:lush_caves",
+    "minecraft:jagged_peaks",
+    "minecraft:stony_peaks",
+    "minecraft:windswept_gravelly_hills"
 ```
 
 ## Taming:
