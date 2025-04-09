@@ -4,8 +4,8 @@ The Hotburple is on the Gronckle base.
 ## Spawn biomes:
 ```
     "minecraft:forest",
-    "minecraft:birch_forest",
-    "minecraft:old_growth_birch_forest"
+    "minecraft:flower_forest",
+    "minecraft:sunflower_plains"
 ```
 
 ## Taming:
