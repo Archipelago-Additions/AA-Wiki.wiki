@@ -3,7 +3,9 @@ The Wolf-Fang is on the Speed Stinger base.
 
 ## Spawn biomes:
 ```
-pending
+    "minecraft:dark_forest",
+    "minecraft:snowy_taiga",
+    "minecraft:taiga"
 ```
 
 ## Taming:
