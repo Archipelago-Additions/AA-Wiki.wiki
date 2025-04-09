@@ -4,7 +4,8 @@ The Boneknapper is on the Monstrous Nightmare base.
 ## Spawn biomes:
 ```
     "minecraft:dripstone_caves",
-    "minecraft:eroded_badlands",
+    "minecraft:dark_forest",
+    "minecraft:swamp",
     "minecraft:stony_shore"
 ```
 
