@@ -3,9 +3,9 @@ The Deathgripper is on the Triple Stryke base.
 
 ## Spawn biomes:
 ```
-    "minecraft:forest",
-    "minecraft:birch_forest",
-    "minecraft:dark_forest"
+    "minecraft:bamboo_jungle",
+    "minecraft:sparse_jungle",
+    "minecraft:swamp"
 ```
 
 ## Taming:
