@@ -3,8 +3,9 @@ The Galeslash is on the Deadly Nadder base.
 
 ## Spawn biomes:
 ```
-    "minecraft:sunflower_plains",
-    "minecraft:meadow"
+    "minecraft:ice_spikes",
+    "minecraft:river",
+    "minecraft:frozen_river"
 ```
 
 ## Taming:
