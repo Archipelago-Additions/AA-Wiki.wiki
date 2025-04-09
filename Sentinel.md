@@ -4,8 +4,8 @@ The Sentinel is on the Monstrous Nightmare base.
 ## Spawn biomes:
 ```
     "minecraft:lush_caves",
-    "minecraft:old_growth_pine_taiga",
-    "minecraft:old_growth_spruce_taiga"
+    "minecraft:jungle",
+    "minecraft:sparse_jungle"
 ```
 
 ## Taming:
