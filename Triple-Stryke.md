@@ -4,9 +4,9 @@ The Triple Stryke is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
-    "minecraft:wooded_badlands",
-    "minecraft:taiga",
-    "minecraft:snowy_taiga"
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:wooded_badlands"
 ```
 
 ## Taming:
