@@ -17,35 +17,35 @@ The Dramillion is on the Deadly Nadder base.
 
 ## Variants
 ### Albino Dramillion
-![image](https://github.com/user-attachments/assets/30c92058-3178-4f32-89b7-44857000a15c)
+![albino dramillion](https://github.com/user-attachments/assets/6dcb6d31-6adc-436f-a793-dcd565cc2c13)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:albino_dramillion}
 ```
 
 ### Aquamarillion
-![image](https://github.com/user-attachments/assets/add3c56d-4b6e-4705-88a2-e3eef225c04b)
+![aquadramillion](https://github.com/user-attachments/assets/2d1f3b0a-1111-4ba7-977e-80fb2f6e250b)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:aquamarillion}
 ```
 
 ### Bonnefire
-![image](https://github.com/user-attachments/assets/05fff3fd-9f00-479f-ab14-16f851cb103d)
+![bonnefire](https://github.com/user-attachments/assets/42e57a36-5b62-4a06-9431-78ca796b4b41)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:bonnefire}
 ```
 
 ### Dramillion
-![image](https://github.com/user-attachments/assets/f31ba006-ff83-43e6-b957-75446078b6a9)
+![dramillion](https://github.com/user-attachments/assets/199c9a35-1780-474f-b588-27e196e37f7c)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:dramillion}
 ```
 
 ### Elder Dramillion
-![image](https://github.com/user-attachments/assets/adb8079c-f601-46f1-bc8d-e53e9de91b87)
+![elder dramillion](https://github.com/user-attachments/assets/a9fd9994-a40a-453f-89b4-1ad1f20bb329)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:elder_dramillion}
@@ -59,28 +59,28 @@ Spawn Command:
 ```
 
 ### Melanistic Dramillion
-![image](https://github.com/user-attachments/assets/5c158ba7-14af-4b68-8c69-f227d307412a)
+![melanistic dramillion](https://github.com/user-attachments/assets/c0771640-c275-41fc-bdcb-a67ed15ad09e)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:melanistic_dramillion}
 ```
 
 ### Myrkva the Immoral
-![image](https://github.com/user-attachments/assets/44388e20-af24-4025-9850-d67b423d0cda)
+![myrkva](https://github.com/user-attachments/assets/b900bbff-e122-4cc4-b590-e8f00cac650e)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:myrkva}
 ```
 
 ### Nattvig
-![image](https://github.com/user-attachments/assets/e5696a4f-b48a-4455-b9bb-f7443032532d)
+![nattvig](https://github.com/user-attachments/assets/c24a4d86-01a9-4946-a2fc-6457817235e7)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:nattvig}
 ```
 
 ### Ormsliki
-![image](https://github.com/user-attachments/assets/ba036704-e806-4fdf-8ceb-ff71ddb275d4)
+![Ormsliki](https://github.com/user-attachments/assets/26ac5fc2-fea5-40f0-a1c4-fd9b3c5f5893)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:ormsliki}
