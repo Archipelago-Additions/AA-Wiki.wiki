@@ -3,9 +3,8 @@ The Woolly Howl is on the Night Fury base.
 
 ## Spawn biomes:
 ```
+    "minecraft:grove",
     "minecraft:snowy_plains",
-    "minecraft:ice_spikes",
-    "minecraft:frozen_ocean",
     "minecraft:snowy_taiga"
 ```
 
