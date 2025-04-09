@@ -4,9 +4,9 @@ The Zippleback is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
-    "minecraft:sparse_jungle",
-    "minecraft:snowy_plains",
-    "minecraft:ice_spikes"
+    "minecraft:flower_forest",
+    "minecraft:forest",
+    "minecraft:old_growth_birch_forest"
 ```
 
 ## Taming:
