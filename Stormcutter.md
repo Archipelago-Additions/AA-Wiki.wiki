@@ -3,8 +3,10 @@ The Stormcutter is on the Monstrous Nightmare base.
 
 ## Spawn biomes:
 ```
-    "minecraft:frozen_peaks",
-    "minecraft:windswept_hills"
+    "minecraft:frozen_ocean",
+    "minecraft:deep_frozen_ocean",
+    "minecraft:ice_spikes",
+    "minecraft:frozen_river"
 ```
 
 ## Taming:
