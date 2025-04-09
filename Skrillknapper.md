@@ -3,8 +3,9 @@ The Skrillknapper is on the Skrill base.
 
 ## Spawn biomes:
 ```
+    "minecraft:jagged_peaks",
     "minecraft:frozen_peaks",
-    "minecraft:ice_spikes",
+    "minecraft:snowy_slopes",
     "minecraft:dripstone_caves"
 ```
 
