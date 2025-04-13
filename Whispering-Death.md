@@ -10,6 +10,9 @@ The Whispering Death is on the Deadly Nadder base.
     "minecraft:windswept_gravelly_hills"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
