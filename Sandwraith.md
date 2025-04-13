@@ -8,6 +8,9 @@ The Sandwraith is on the Light Fury base.
     "minecraft:snowy_beach"
 ```
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
