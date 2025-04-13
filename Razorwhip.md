@@ -8,6 +8,9 @@ The Razorwhip is on the Deadly Nadder base.
     "minecraft:snowy_taiga"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
