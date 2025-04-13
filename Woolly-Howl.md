@@ -8,6 +8,9 @@ The Woolly Howl is on the Night Fury base.
     "minecraft:snowy_taiga"
 ```
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
