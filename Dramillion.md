@@ -8,6 +8,9 @@ The Dramillion is on the Deadly Nadder base.
     "minecraft:windswept_forest"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
