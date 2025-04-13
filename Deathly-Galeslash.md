@@ -8,6 +8,9 @@ The Galeslash is on the Deadly Nadder base.
     "minecraft:frozen_river"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
