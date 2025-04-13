@@ -8,6 +8,9 @@ The Deathgripper is on the Triple Stryke base.
     "minecraft:swamp"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
