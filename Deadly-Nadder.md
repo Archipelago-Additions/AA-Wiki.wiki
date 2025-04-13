@@ -12,6 +12,9 @@ The Nadder is a base IoB dragon, listed here for completeness.
     "minecraft:snowy_beach"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
