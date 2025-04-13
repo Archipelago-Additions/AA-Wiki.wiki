@@ -13,6 +13,9 @@ The Terror is a base IoB dragon, listed here for completeness.
     "minecraft:sunflower_plains"
 ```
 
+## Breeding food:
+Pufferfish
+
 ## Taming:
 ### Taming food:
 - Raw Salmon
