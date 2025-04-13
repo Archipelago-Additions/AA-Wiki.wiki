@@ -9,6 +9,9 @@ The Zippleback is a base IoB dragon, listed here for completeness.
     "minecraft:old_growth_birch_forest"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Cod
