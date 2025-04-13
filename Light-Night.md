@@ -5,6 +5,9 @@ The Light Night is on the Night Light base.
 ## Spawn biomes:
 **Nil.**
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
