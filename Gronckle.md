@@ -12,6 +12,9 @@ The Gronckle is a base IoB dragon, listed here for completeness.
     "minecraft:stony_peaks"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
