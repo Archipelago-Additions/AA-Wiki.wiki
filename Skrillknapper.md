@@ -9,6 +9,9 @@ The Skrillknapper is on the Skrill base.
     "minecraft:dripstone_caves"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Salmon
