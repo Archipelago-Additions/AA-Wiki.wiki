@@ -1,5 +1,5 @@
 # Armourwing
-The Armourwing is on the Monstrous Nightmare base. Note that this page uses the old base texture, as the new one is unrevealed and not all variants are yet converted.
+The Armourwing is on the Monstrous Nightmare base. Note that this page uses the old base texture, as it is out of date and not yet updated.
 
 ## Spawn biomes:
 ```
