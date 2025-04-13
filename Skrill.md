@@ -9,6 +9,9 @@ The Skrill is a base IoB dragon, listed here for completeness.
     "minecraft:deep_frozen_ocean"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Salmon
