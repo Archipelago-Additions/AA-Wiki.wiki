@@ -8,6 +8,9 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
     "minecraft:old_growth_spruce_taiga"
 ```
 
+## Breeding food:
+Pufferfish
+
 ## Taming:
 ### Taming food:
 - Raw Salmon
