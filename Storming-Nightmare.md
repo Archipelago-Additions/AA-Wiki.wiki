@@ -8,6 +8,9 @@ The Storming Nightmare is on the Monstrous Nightmare base.
     "minecraft:windswept_hills"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
