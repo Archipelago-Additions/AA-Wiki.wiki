@@ -8,6 +8,9 @@ The Rumblehorn is on the Gronckle base.
     "minecraft:windswept_forest"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
