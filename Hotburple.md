@@ -8,6 +8,9 @@ The Hotburple is on the Gronckle base.
     "minecraft:sunflower_plains"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
