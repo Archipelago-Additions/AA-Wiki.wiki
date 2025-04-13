@@ -8,6 +8,9 @@ The Sentinel is on the Monstrous Nightmare base.
     "minecraft:sparse_jungle"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
