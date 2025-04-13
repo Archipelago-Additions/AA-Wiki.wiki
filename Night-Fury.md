@@ -14,6 +14,9 @@ The Night Fury is a base IoB dragon, listed here for completeness.
     "minecraft:windswept_forest"
 ```
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
