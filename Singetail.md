@@ -8,6 +8,9 @@ The Singetail is on the Monstrous Nightmare base.
     "minecraft:eroded_badlands"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
