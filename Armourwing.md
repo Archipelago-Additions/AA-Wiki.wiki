@@ -8,6 +8,9 @@ The Armourwing is on the Monstrous Nightmare base. Note that this page uses the 
     "minecraft:wooded_badlands"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
