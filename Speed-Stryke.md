@@ -6,6 +6,9 @@ The Speed Stryke is on the Speed Stinger base, and the Alpha Speed Stryke is on 
 pending
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming (Alpha):
 ### Taming food:
 - Raw Beef
