@@ -8,6 +8,9 @@ The Changewing is on the Light Fury base.
     "minecraft:old_growth_spruce_taiga"
 ```
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
