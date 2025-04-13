@@ -127,7 +127,7 @@ Spawn Command:
 
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:owlhoot}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:red_dragon}
 ```
 
 ### Serene Stormcutter
