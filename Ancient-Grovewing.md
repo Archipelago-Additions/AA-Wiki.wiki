@@ -4,6 +4,9 @@ The Grovewing is on the Monstrous Nightmare base.
 ## Spawn biomes:
 The Grovewing does not spawn. It can be found, however. Details will be revealed presently.
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
