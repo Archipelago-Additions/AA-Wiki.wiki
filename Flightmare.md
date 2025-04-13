@@ -7,6 +7,9 @@ The Flightmare is on the Light Fury base.
     "minecraft:frozen_river"
 ```
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
