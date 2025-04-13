@@ -8,6 +8,9 @@ The Hushboggle is on the Deadly Nadder base.
     "minecraft:snowy_plains"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
