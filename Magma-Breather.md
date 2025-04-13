@@ -8,6 +8,9 @@ The Magma Breather is on the Gronckle base.
     "minecraft:eroded_badlands"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
