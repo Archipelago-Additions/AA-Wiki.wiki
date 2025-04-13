@@ -9,6 +9,9 @@ The Stormcutter is on the Monstrous Nightmare base.
     "minecraft:frozen_river"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
