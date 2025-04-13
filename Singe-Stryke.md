@@ -10,6 +10,9 @@ The Singe Stryke is on the Triple Stryke base.
     "minecraft:savanna"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
