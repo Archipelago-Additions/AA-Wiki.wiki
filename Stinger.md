@@ -11,6 +11,9 @@ The Stinger is a base IoB dragon, listed here for completeness.
     "minecraft:windswept_savanna"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Mutton
