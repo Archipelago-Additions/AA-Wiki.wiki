@@ -8,6 +8,9 @@ The Phantom is on the Night Fury base.
     "minecraft:snowy_slopes"
 ```
 
+## Breeding food:
+Honeycomb
+
 ## Taming:
 ### Taming food:
 - Raw Cod
