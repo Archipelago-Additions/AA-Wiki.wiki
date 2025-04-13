@@ -8,6 +8,9 @@ The Snaptrapper is on the Zippleback base.
     "minecraft:bamboo_jungle"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Cod
