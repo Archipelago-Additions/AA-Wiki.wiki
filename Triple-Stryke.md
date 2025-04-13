@@ -9,6 +9,9 @@ The Triple Stryke is a base IoB dragon, listed here for completeness.
     "minecraft:wooded_badlands"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Beef
