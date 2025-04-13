@@ -8,6 +8,9 @@ The Skrillcutter is on the Skrill base.
     "minecraft:ice_spikes"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Salmon
