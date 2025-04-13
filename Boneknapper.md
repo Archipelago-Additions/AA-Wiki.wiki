@@ -9,6 +9,9 @@ The Boneknapper is on the Monstrous Nightmare base.
     "minecraft:stony_shore"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Pork
