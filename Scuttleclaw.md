@@ -8,6 +8,9 @@ The Scuttleclaw is on the Deadly Nadder base.
     "minecraft:bamboo_jungle"
 ```
 
+## Breeding food:
+Suspicious Stew
+
 ## Taming:
 ### Taming food:
 - Raw Chicken
