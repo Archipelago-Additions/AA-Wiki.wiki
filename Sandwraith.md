@@ -30,6 +30,7 @@ Spawn Command:
 ```
 
 ### Amber
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/522dd088-d5a1-4c3e-b713-abe1ce33cc5b)
 
 Spawn Command:
@@ -38,6 +39,7 @@ Spawn Command:
 ```
 
 ### Cynder
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/6dfb99cf-e25a-4248-a005-989aa1e21ec3)
 
 Spawn Command:
@@ -94,6 +96,7 @@ Spawn Command:
 ```
 
 ### Sandwraith
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/4f579f62-9008-493d-9542-1ba6f1ddbdf3)
 
 Spawn Command:
