@@ -97,3 +97,4 @@ Spawn Command:
 - Texture: Immersed
 - Animations: Mqze
 - Variants: Gecko, Lycan, Mqze
+- Variant Designs: AmiEpyk
