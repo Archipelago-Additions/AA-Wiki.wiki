@@ -51,6 +51,7 @@ Spawn Command:
 ```
 
 ### Maple
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/8de16ef0-e116-4f18-97ea-6b8e1636a45f)
 Spawn Command:
 ```
@@ -65,6 +66,7 @@ Spawn Command:
 ```
 
 ### Orchids
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/a1a62bca-6b4f-45fd-b20e-0f198042050c)
 Spawn Command:
 ```
