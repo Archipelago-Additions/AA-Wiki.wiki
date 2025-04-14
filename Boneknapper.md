@@ -44,6 +44,7 @@ Spawn Command:
 ```
 
 ### Dune
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/ac5c7629-ede5-4537-8c26-8878b47b4e60)
 Spawn Command:
 ```
