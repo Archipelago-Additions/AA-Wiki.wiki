@@ -85,6 +85,7 @@ Spawn Command:
 ```
 
 ### Twister
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/3c2fa29b-80f4-4068-9af1-680f6b39999d)
 Spawn Command:
 ```
