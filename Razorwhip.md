@@ -102,3 +102,4 @@ Spawn Command:
 - Texture: SomeGuy
 - Animations: Mqze
 - Variants: Gecko, Someguy
+- Variant Designs: AmiEpyk
