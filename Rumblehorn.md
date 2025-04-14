@@ -27,6 +27,7 @@ Spawn Command:
 ```
 
 ### Bismuth
+**This variant was designed by AmiEpyk.**
 ![bismuth](https://github.com/user-attachments/assets/2f47059c-3518-4bfe-a2d9-a09f5ef9d634)
 Spawn Command:
 ```
@@ -55,6 +56,7 @@ Spawn Command:
 ```
 
 ### Painted
+**This variant was designed by AmiEpyk.**
 ![painted](https://github.com/user-attachments/assets/b6618261-d58d-40f5-9b3d-26340ab6761e)
 Spawn Command:
 ```
