@@ -69,6 +69,7 @@ Spawn Command:
 ```
 
 ### Netherwhip
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/fa7ea3e5-b705-44b2-9f4f-ad2fb458ae7e)
 Spawn Command:
 ```
