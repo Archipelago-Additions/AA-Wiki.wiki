@@ -50,6 +50,7 @@ Spawn Command:
 ```
 
 ### Icewing
+**This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/6bb26aaa-7d61-4517-b726-34dea3a7fa35)
 Spawn Command:
 ```
