@@ -7,12 +7,46 @@
 - [Isle of Berk Variant Loader](https://modrinth.com/mod/isle-of-berk-variant-loader)
 
 ### Pack Download:
-AA can be downloaded from [our server](https://discord.gg/tAsbYg97Nk) or from our thread in the [NBD server](https://discord.gg/new-berks-dawn-official).
+AA can be downloaded from [our modrinth](https://modrinth.com/datapack/archipelago-additions) or from [our curseforge] (link to follow).
 
 ### Prebuilt Modpack:
 If you don't have an existing modpack you would like to add AA to, you can start from our [prebuilt modpack](https://modrinth.com/modpack/archipelago-additions-modpack) and add mods from there.
 
+### Support:
+Support can be got in [our server](https://discord.gg/tAsbYg97Nk) or our thread in the [NBD server](https://discord.gg/new-berks-dawn-official).
+
 ### Step-by-Step Tutorial:
+#### 2.0:
+1. Create a 1.18.2 Forge instance (in a launcher of your choice, but [Modrinth](https://modrinth.com) is recommended.
+![image](https://github.com/user-attachments/assets/d28cfa20-1a78-44fa-9af9-d01907cc0028)
+2. Download the following mods: Isle of Berk, Isle of Berk Addons, Isle of Berk Variant Loader, Geckolib, Archipelago Additions (not pictured)
+![image](https://github.com/user-attachments/assets/f0606c01-e275-47c5-9e1f-007f64ec5b69)
+2a. Recommended but not required mods:
+- Rubidium, Entity Culling, and Ferritecore: Optimisation (Note: Do not add both Embeddium and Rubidium. They are both ports of the same mod, and will cause your game to crash if they are added together)
+- Oculus: Shaders (**not** optimisation, despite what a lot of people have tried to tell me)
+- Inferno's IoB Addon: HTTYD odds and ends
+- Just Enough Items (JEI): AA changes recipes, you may find this useful
+![image](https://github.com/user-attachments/assets/8e07940a-3300-4662-a5f4-54939012a2a0)
+3. Download the config files for AA, and extract them from the zip.
+![image](https://github.com/user-attachments/assets/75adf537-0b00-47a9-9839-8e970e691440)
+![image](https://github.com/user-attachments/assets/7c1d51eb-3fe4-431c-bc0f-9a0b5649d65b)
+4. Launch your instance to the main menu.
+![image](https://github.com/user-attachments/assets/be793b65-9d37-4408-92d7-0f21dc9c539f)
+5. Open the options menu (bottom left button on the main menu).
+![image](https://github.com/user-attachments/assets/6be99e0e-f32c-4fd0-9ff5-9c38ad5212ca)
+6. Open the resource packs menu (bottom-most button in the left column).
+![image](https://github.com/user-attachments/assets/a6839d9d-f371-449e-8c7f-bdc2b01d2fc0)
+7. Click the "Open Pack Folder" button, then close Minecraft. Not minimised, actually closed. Otherwise these next changes will revert.
+![image](https://github.com/user-attachments/assets/cd1ac0c4-c85e-4347-aafd-2c3c6d361f5c)
+8. Go back one folder to the root folder of the instance.
+![image](https://github.com/user-attachments/assets/e877ebf6-cca6-496b-9cfb-25d0e1fa707e)
+9. Open the config folder at the top.
+![image](https://github.com/user-attachments/assets/537bdb00-2ccd-4ad9-9bbb-8eefb6b9fd9f)
+10. Import the three TOML files and the JSON file from Step 3. Confirm to replace the files when prompted.
+![image](https://github.com/user-attachments/assets/618e7b1a-9f77-4213-af67-9a09a32d3eb0)
+11. Relaunch the instance and play.
+
+#### 1.0 or AA-lite:
 1. Create a 1.18.2 Forge instance (in a launcher of your choice, but [Modrinth](https://modrinth.com) is recommended.
 ![image](https://github.com/user-attachments/assets/d28cfa20-1a78-44fa-9af9-d01907cc0028)
 2. Download the following mods: Isle of Berk, Isle of Berk Addons, Isle of Berk Variant Loader, Geckolib
