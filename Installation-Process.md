@@ -15,8 +15,8 @@ If you don't have an existing modpack you would like to add AA to, you can start
 ### Support:
 Support can be got in [our server](https://discord.gg/tAsbYg97Nk) or our thread in the [NBD server](https://discord.gg/new-berks-dawn-official).
 
-### Step-by-Step Tutorial:
-#### 2.0:
+## Step-by-Step Tutorial:
+### 2.0:
 1. Create a 1.18.2 Forge instance (in a launcher of your choice, but [Modrinth](https://modrinth.com) is recommended.
 ![image](https://github.com/user-attachments/assets/d28cfa20-1a78-44fa-9af9-d01907cc0028)
 2. Download the following mods: Isle of Berk, Isle of Berk Addons, Isle of Berk Variant Loader, Geckolib, Archipelago Additions (not pictured)
@@ -46,7 +46,7 @@ Support can be got in [our server](https://discord.gg/tAsbYg97Nk) or our thread 
 ![image](https://github.com/user-attachments/assets/618e7b1a-9f77-4213-af67-9a09a32d3eb0)
 11. Relaunch the instance and play.
 
-#### 1.0 or AA-lite:
+### 1.0 or AA-lite:
 1. Create a 1.18.2 Forge instance (in a launcher of your choice, but [Modrinth](https://modrinth.com) is recommended.
 ![image](https://github.com/user-attachments/assets/d28cfa20-1a78-44fa-9af9-d01907cc0028)
 2. Download the following mods: Isle of Berk, Isle of Berk Addons, Isle of Berk Variant Loader, Geckolib
