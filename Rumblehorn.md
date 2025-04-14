@@ -102,3 +102,4 @@ Spawn Command:
 - Texture: Lycan, SomeGuy
 - Animations: Mqze
 - Variants: Gecko, SomeGuy, Lycan
+- Variant Designs: AmiEpyk
