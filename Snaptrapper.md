@@ -98,3 +98,4 @@ Spawn Command:
 - Texture: Lycan
 - Animations: Mqze
 - Variants: Gecko, Sakura
+- Variant Designs: AmiEpyk
