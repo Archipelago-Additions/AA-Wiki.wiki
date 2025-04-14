@@ -115,3 +115,4 @@ Spawn Command:
 - Texture: Mqze
 - Animations: Mqze
 - Variants: Mqze, Gecko
+- Variant Designs: AmiEpyk
