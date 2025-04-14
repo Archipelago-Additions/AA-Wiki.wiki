@@ -105,3 +105,4 @@ Spawn Command:
 - Texture: Lycan, ApprenticeNecromancer
 - Animations: Mqze
 - Variants: Gecko
+- Variant Designs: AmiEpyk
