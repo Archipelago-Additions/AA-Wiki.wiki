@@ -18,32 +18,44 @@ Archipelago Additions
 ```
 
 **Brewing:**
-```
-**Long Fire Resistance:** Magma Breather, Monstrous Nightmare, Singe Stryke, Singetail, Silver Phantom, or Storming Nightmare Scales
 
-**Fire Resistance:** Terrible Terror Scales
+**Long Fire Resistance:** 
+> Magma Breather, Monstrous Nightmare, Singe Stryke, Singetail, Silver Phantom, or Storming Nightmare Scales
 
-**Long Invisibility:** Changewing, Dramillion, or Light Fury Scales
+**Fire Resistance:**
+> Terrible Terror Scales
 
-**Long Water Breathing:** Sandwraith Scales
+**Long Invisibility:**
+> Changewing, Dramillion, or Light Fury Scales
 
-**Long Swiftness:** Speed Stryke, or Wolf Fang Scales
+**Long Water Breathing:**
+> Sandwraith Scales
 
-**Strong Swiftness:** Nightfury, or Speed Stinger Scales
+**Long Swiftness:**
+> Speed Stryke, or Wolf Fang Scales
 
-**Strong Leaping:** Stinger Scales
+**Strong Swiftness:**
+> Nightfury, or Speed Stinger Scales
 
-**Long Turtle Master:** Rumblehorn, Razorwhip, or Sentinel Scales
+**Strong Leaping:**
+> Stinger Scales
 
-**Strong Turtle Master:** Graveknapper, or Screaming Death Scales
+**Long Turtle Master:**
+> Rumblehorn, Razorwhip, or Sentinel Scales
 
-**Long Strength:** Armorwing, or Grovewing Scales
+**Strong Turtle Master:**
+> Graveknapper, or Screaming Death Scales
 
-**Strong Strength:** Boneknapper, or Stormcutter Scales
+**Long Strength:**
+> Armorwing, or Grovewing Scales
 
-**Long Regeneration:** Snaptrapper Scales
+**Strong Strength:**
+> Boneknapper, or Stormcutter Scales
 
-```
+**Long Regeneration:**
+> Snaptrapper Scales
+
+
 
 ## Dragon Proof Metal Ingot
 
