@@ -90,9 +90,8 @@ Archipelago Additions
 ```
 
 **Brewing:**
-```
-Long Poison
-```
+> Long Poison
+
 
 ## Dragon Proof Metal Scrap
 
@@ -153,6 +152,9 @@ Fireworms (Stegos Dragon Addon)
 Brewing
 ```
 
+**Brewing:**
+> Fuel
+
 ## Fireproof Adhesive
 
 ![fireproof adhesive](https://github.com/user-attachments/assets/eff68ef5-0cc3-45a0-9177-63be22fe9295)
@@ -168,9 +170,8 @@ Place Monstrous Nightmare Gel in a Campfire
 ```
 
 **Brewing:**
-```
-Long Fire Resistance
-```
+> Long Fire Resistance
+
 
 ## Flight Suit Fin
 
@@ -241,9 +242,7 @@ Archipelago Additions
 ```
 
 **Brewing:**
-```
-Awkward Poison
-```
+> Awkward Poison
 
 ## Sage Fruit
 
@@ -319,9 +318,7 @@ Archipelago Additions
 ```
 
 **Brewing:**
-```
-Strong Poison
-```
+> Strong Poison
 
 ## Yaknog
 ![Yaknog](https://github.com/user-attachments/assets/4c9b9225-69df-44c7-b9e3-dc3153c5dca1)
