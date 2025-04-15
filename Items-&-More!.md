@@ -89,6 +89,11 @@ Recipe:
 Archipelago Additions
 ```
 
+**Brewing:**
+```
+Long Poison
+```
+
 ## Dragon Proof Metal Scrap
 
 ![dragon proof metal scrap](https://github.com/user-attachments/assets/41a16238-c031-49f6-b1f0-4c5286739989)
@@ -162,6 +167,11 @@ Archipelago Additions
 Place Monstrous Nightmare Gel in a Campfire
 ```
 
+**Brewing:**
+```
+Long Fire Resistance
+```
+
 ## Flight Suit Fin
 
 ![flight suit fin](https://github.com/user-attachments/assets/7f3513c6-6b59-4701-bb1d-41963a124742)
@@ -228,6 +238,11 @@ Archipelago Additions
 **Creative Tab:**
 ```
 Archipelago Additions
+```
+
+**Brewing:**
+```
+Awkward Poison
 ```
 
 ## Sage Fruit
@@ -301,6 +316,11 @@ Isle of Berk
 **Creative Tab:**
 ```
 Archipelago Additions
+```
+
+**Brewing:**
+```
+Strong Poison
 ```
 
 ## Yaknog
