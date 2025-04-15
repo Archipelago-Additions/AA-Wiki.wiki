@@ -210,7 +210,7 @@ Archipelago Additions
 
 **Dropped By:**
 
-[Monstrous Nightmares](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous_Nightmare)
+[Monstrous Nightmares](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous-Nightmare)
 
 [Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
 
