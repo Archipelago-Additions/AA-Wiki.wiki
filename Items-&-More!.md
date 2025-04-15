@@ -210,6 +210,15 @@ Archipelago Additions
 
 **Dropped By:**
 
+[Monstrous Nightmares](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous_Nightmare)
+
+[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
+
+[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
+
+[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
+
+
 ## Monstrous Nightmare Gel Pot
 
 ![nightmare gel pot](https://github.com/user-attachments/assets/6f6963ba-c4f5-4406-aa2b-8e40f9af5708)
