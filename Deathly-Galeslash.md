@@ -87,7 +87,7 @@ Spawn Command:
 ![image](https://github.com/user-attachments/assets/fbb87a95-3a1f-45e6-8b91-8483a1e6969b)
 Spawn Command:
 ```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:mint_choco}
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:melanistic_galeslash}
 ```
 
 ### Mint Chocolate Chip
