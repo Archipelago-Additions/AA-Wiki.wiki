@@ -420,7 +420,7 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 **Give Command:**
 ```
-/give 
+/loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
 **Sold by:**
@@ -433,7 +433,7 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 **Give Command:**
 ```
-/give 
+/loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
 **Sold by:**
@@ -446,7 +446,7 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 **Give Command:**
 ```
-/give 
+/loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
 **Sold by:**
