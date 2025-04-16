@@ -353,7 +353,7 @@ All the items below can be used to control your dragon as if you were using a St
 
 **Give Command:**
 ```
-/give minecraft:stick{display:{Name:'{"text":"Dragon Nip","italic":false}',Lore:['{"text":"Dragons can't seem to get enough of the stuff!","color":"gold"}']},CustomModelData:201016}
+/loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
 **Dropped by:** 
