@@ -143,7 +143,7 @@ Spawn Command:
 ```
 
 ### Gold Glimmer
-**This variant was designed by DeenersaurMarey.**
+**This variant was designed by DragoFRN.**
 ![image](https://github.com/user-attachments/assets/b6fc833f-5fc0-4fb6-8996-df5c9d9cfc71)
 Spawn Command:
 ```
