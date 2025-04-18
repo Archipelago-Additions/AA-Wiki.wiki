@@ -51,12 +51,12 @@ Spawn Command:
 /summon isleofberk:skrill ~ ~ ~ {VariantName:crimson}
 ```
 
-### Fryir
+### Fryrir
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/56ced1c0-4edc-472c-b766-87a500f1b659)
 Spawn Command:
 ```
-/summon isleofberk:skrill ~ ~ ~ {VariantName:fryir}
+/summon isleofberk:skrill ~ ~ ~ {VariantName:fryrir}
 ```
 
 ### Icebane
