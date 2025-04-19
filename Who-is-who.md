@@ -15,7 +15,7 @@ Modeller, Texturer, Coder, Varianter, Bot controller
 Modeller, Varianter
 
 ### DragonTamer
-Varianter
+Varianter, Conceptualiser
 
 ### Blue
 Varianter
