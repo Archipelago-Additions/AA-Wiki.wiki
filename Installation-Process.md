@@ -16,8 +16,7 @@ If you don't have an existing modpack you would like to add AA to, you can start
 Support can be got in [our server](https://discord.gg/tAsbYg97Nk) or our thread in the [NBD server](https://discord.gg/new-berks-dawn-official).
 
 ## Step-by-Step Tutorial (Video):
-RaiderLabs has kindly allowed us to link this video as an installation tutorial. **Note that it applies only for versions above 2.0.0**
-https://youtu.be/ZlKPKXZkph4
+RaiderLabs has kindly allowed us to link [this video](https://youtu.be/ZlKPKXZkph4) as an installation tutorial. **Note that it applies only to versions above 2.0.0**
 
 ## Step-by-Step Tutorial (Written):
 ### 2.0.0+:
