@@ -38,7 +38,7 @@ Spawn Command:
 ```
 
 ### Dragonfruit
-**This variant was designed by AmiEpyk.**
+**This variant was designed by LIA.**
 ![image](https://github.com/user-attachments/assets/85b492cd-805d-448f-914c-8465bb42a0ce)
 
 Spawn Command:
