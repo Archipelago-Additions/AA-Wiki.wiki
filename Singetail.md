@@ -124,3 +124,4 @@ Spawn Command:
 - Texture: Lycan
 - Animations: Mqze
 - Variants: Gecko, Lycan
+- Variant Designs: LIA
