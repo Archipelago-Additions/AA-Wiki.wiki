@@ -270,7 +270,7 @@ Spawn Command:
 ![image](https://github.com/user-attachments/assets/2e1d2475-8604-4e36-a647-656e3482e006)
 Spawn Command:
 ```
-/summon isleofberk:stinger ~ ~ ~ {VariantName:titan_stinger}
+/summon isleofberk:stinger ~ ~ ~ {VariantName:titanstinger}
 ```
 
 ### Toro
