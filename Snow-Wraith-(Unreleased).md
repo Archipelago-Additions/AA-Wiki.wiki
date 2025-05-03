@@ -9,8 +9,8 @@ The Snow Wraith is on the Night Fury base.
 ```
 
 ## Breeding food:
--Honeycomb
--Sagefruit
+- Honeycomb
+- Sagefruit
 
 ## Taming:
 ### Taming food:
