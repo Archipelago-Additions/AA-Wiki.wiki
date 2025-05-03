@@ -253,45 +253,22 @@ Archipelago Additions
 **Brewing:**
 > Awkward Poison
 
-## Sage Fruit
+## Sagefruit
 
 ![Sage_Fruit](https://github.com/user-attachments/assets/33aa6a1a-6d9d-4c0a-bc51-3f8161f3796b)
 
 **Creative Tab:**
 ```
-Foodstuffs
+Archipelago Additions
 ```
 
-**Looted from:**
+**Dropped By:**
 
 ```
-minecraft:lush_caves
+minecraft:jungle_leaves
 
-minecraft:mineshaft
+minecraft:spruce_leaves
 ```
-
-## Sage Fruit Stew
-
-![Sage_Fruit_Stew](https://github.com/user-attachments/assets/d8419aa6-e83a-4d7e-85fe-e453bc5878c7)
-
-**Give Command:**
-```
-/give minecraft:suspicious_stew
-```
-
-**Looted from:**
-
-```
-minecraft:shipwreck
-```
-
-**Recipe:**
-
-![Sage Fruit Stew Recipe](https://github.com/user-attachments/assets/1edf835c-e441-498d-9feb-0d6974b27b3d)
-
-**Sold by:**
-
-Farmer
 
 ## Thor's Ore
 
