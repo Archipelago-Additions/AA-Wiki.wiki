@@ -129,5 +129,29 @@ minecraft:rhombus_banner_pattern
 minecraft:circle_banner_pattern
 ```
 
+## Dragon Hunter Crest Banner Pattern
+![dragon hunter crest](https://github.com/user-attachments/assets/e95f6320-5eed-46fd-b04f-29ee45bea2a4)
+
+**Replaces at the Loom:**
+```
+minecraft:square_top_left_banner_pattern
+```
+
+## Grimborn Crest Banner Pattern
+![Grimborn Crest](https://github.com/user-attachments/assets/1d2983af-5ba2-476d-8ee1-8cd80dd14f23)
+
+**Replaces at the Loom:**
+```
+minecraft:square_top_right_banner_pattern
+```
+
+## Hooligan Crest Banner Pattern
+![Hooligan Crest](https://github.com/user-attachments/assets/e9e1bfd6-cf86-4210-9de3-a76627519583)
+
+**Replaces at the Loom:**
+```
+minecraft:gradiant_up_banner_pattern
+```
+
 ## Credit
-Texture: MazingaZ2806, Lycan
+Texture: MazingaZ2806, Lycan, Sakura
