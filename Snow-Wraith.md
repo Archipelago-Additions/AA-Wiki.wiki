@@ -20,6 +20,7 @@ Sagefruit
 
 ## Variants
 ### Snow Wraith
+![Snow Wraith](https://github.com/user-attachments/assets/5d24c7e5-b63f-4304-a5ff-55222d01620d)
 
 Spawn Command:
 ```
@@ -27,6 +28,7 @@ Spawn Command:
 ```
 
 ### Albino Snow Wraith
+![Albino Snow Wraith](https://github.com/user-attachments/assets/414e35f2-eb3e-469e-90c3-25e4e64ab6e0)
 
 Spawn Command:
 ```
@@ -34,6 +36,7 @@ Spawn Command:
 ```
 
 ### Aurora
+![Aurora](https://github.com/user-attachments/assets/46d7bf43-54e8-4377-a00c-eb0bffd142be)
 
 Spawn Command:
 ```
@@ -41,6 +44,7 @@ Spawn Command:
 ```
 
 ### BBQ Wraith
+![bbq wraith](https://github.com/user-attachments/assets/42e4b3ab-0ee5-43b2-9356-ab8a414fa64d)
 
 Spawn Command:
 ```
@@ -48,6 +52,7 @@ Spawn Command:
 ```
 
 ### Berger
+![berger](https://github.com/user-attachments/assets/358cbf1a-87a9-4803-910e-727fe9d06c01)
 
 Spawn Command:
 ```
@@ -55,6 +60,7 @@ Spawn Command:
 ```
 
 ### Blue Ice
+![blue ice](https://github.com/user-attachments/assets/04ae9a69-7158-411f-8fc5-43a543522b53)
 
 Spawn Command:
 ```
@@ -62,6 +68,7 @@ Spawn Command:
 ```
 
 ### Frostfright's Big Bro
+![frostfrights big bro](https://github.com/user-attachments/assets/c65ad56d-036f-4b78-8b30-959b1bb7d82f)
 
 Spawn Command:
 ```
@@ -69,6 +76,7 @@ Spawn Command:
 ```
 
 ### Frostfright's Lil Sis
+![frostfrights lil sis](https://github.com/user-attachments/assets/85745fdb-1092-48b0-b499-9ca7ba6ff50f)
 
 Spawn Command:
 ```
@@ -76,6 +84,7 @@ Spawn Command:
 ```
 
 ### Glazier
+![glazier](https://github.com/user-attachments/assets/24b22b91-2968-45df-82c4-a81c84b911d7)
 
 Spawn Command:
 ```
@@ -83,6 +92,7 @@ Spawn Command:
 ```
 
 ### Icicle
+![icicle](https://github.com/user-attachments/assets/cc639f06-3140-47b7-838a-f9c3c22228f6)
 
 Spawn Command:
 ```
@@ -90,6 +100,7 @@ Spawn Command:
 ```
 
 ### Melanistic Snow Wraith
+![melanistic snow wraith](https://github.com/user-attachments/assets/657d48ef-641f-4d3e-8078-7794f8d57b6b)
 
 Spawn Command:
 ```
@@ -97,6 +108,7 @@ Spawn Command:
 ```
 
 ### Mist Stalker
+![mist stalker](https://github.com/user-attachments/assets/0e27c127-0354-4091-82ed-ff439cf1be1c)
 
 Spawn Command:
 ```
@@ -104,6 +116,7 @@ Spawn Command:
 ```
 
 ### Rise of Berk Snow Wraith
+![rob snow wraith](https://github.com/user-attachments/assets/dee0c20d-a438-4fc9-a682-b796ced5bf67)
 
 Spawn Command:
 ```
@@ -111,6 +124,7 @@ Spawn Command:
 ```
 
 ### Spruce
+![spruce](https://github.com/user-attachments/assets/78f07b58-87e4-44cf-95c5-fba14bea0d38)
 
 Spawn Command:
 ```
@@ -118,6 +132,7 @@ Spawn Command:
 ```
 
 ### Titan Snow Wraith
+![titan snow wraith](https://github.com/user-attachments/assets/7103809a-6211-4bfd-9183-80606b8da0d7)
 
 Spawn Command:
 ```
