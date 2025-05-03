@@ -48,6 +48,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Skrill](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrill)
 - [Skrillcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillcutter)
 - [Skrillknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillknapper)
+- [Snow Wraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snow-Wraith)
 - [Triple Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 - [Woolly Howl](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Woolly-Howl)
 
