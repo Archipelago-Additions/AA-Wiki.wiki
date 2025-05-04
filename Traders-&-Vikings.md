@@ -32,7 +32,7 @@ Spawn Command:
 
 Trades:
 
-[Dragon Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
+[Dragon Class Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 
 [Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Alvins-Axe)
 
@@ -40,21 +40,19 @@ Trades:
 
 [Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Dagurs-Axe)
 
-[Drago's Bullhook](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#dragos-bullhook)
-
 [Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Hofferson-Axe)
+
+[Inferno](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Inferno)
 
 [Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Jorgenson-Ceremonial-Axe)
 
-[Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Macey)
+[Krogans Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Krogans-Axe)
 
-[Mildew's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Mildews-Staff)
+[Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Macey)
 
 [Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Rykers-Sword)
 
 [Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Stoicks-Axe)
-
-[Valka's Staff](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Valkas-Staff)
 
 [Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Viggos-Sword)
 
