@@ -29,70 +29,28 @@ Archipelago Additions
 - Texture: Lycan
 
 ## Dragon Hunter Weapons
+![dragon hunter weapons](https://github.com/user-attachments/assets/7d36eb59-faf8-4822-94fc-f3719f1773c1)
+
 
 ### Dragon Hunter Axe
-
-![dragon hunter axe](https://github.com/user-attachments/assets/8a9a6a5e-da06-46d6-a60d-43e7da14acde)
 ![Screenshot 2025-03-24 150127](https://github.com/user-attachments/assets/6f5f027e-8d8e-4428-ba9c-1473fa552614)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Dragon Hunter Dagger
-
-![dragon hunter dagger](https://github.com/user-attachments/assets/596de1be-5dfd-40e9-a73c-30fd32595287)
 ![Screenshot 2025-03-24 150034](https://github.com/user-attachments/assets/aac68ae6-1a35-412b-b575-214a52f34642)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Dragon Hunter Double-Axe
-
-![dragon hunter double axe](https://github.com/user-attachments/assets/1dec13a7-4e26-4fa7-8315-1694e14ade55)
 ![Screenshot 2025-03-24 150148](https://github.com/user-attachments/assets/0ede04e8-9572-480a-b19e-4789372f7264)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Dragon Hunter Flail
-
-![dragon hunter flail](https://github.com/user-attachments/assets/aaf2e6ae-dd73-4d29-a77b-a204a3186256)
 ![Screenshot 2025-03-27 220712](https://github.com/user-attachments/assets/93d0170f-e2d9-427e-b8e3-d10c527a18c6)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Dragon Hunter Mace
-
-![dragon hunter mace](https://github.com/user-attachments/assets/2fc73fa0-dab5-40c2-aed5-ea2ace11bc67)
 ![Screenshot 2025-03-27 220640](https://github.com/user-attachments/assets/6bbd62b1-4e70-412d-9d12-f62a53a8090e)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Dragon Hunter Pickaxe
-
-![dragon hunter pickaxe](https://github.com/user-attachments/assets/de438d67-3f57-4fad-ae57-d85f0b43b97d)
 ![Screenshot 2025-03-24 150217](https://github.com/user-attachments/assets/29975d35-b8b4-4735-8261-def0b14ac786)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Dragon Hunter Sword
-
-![dragon hunter sword](https://github.com/user-attachments/assets/4f1f95b5-c67f-46ef-959f-88d3149d9583)
 ![Screenshot 2025-03-24 150058](https://github.com/user-attachments/assets/7ac0fa29-65d1-4b6d-9f02-6e1325f28baa)
 
 **Creative Tab:**
