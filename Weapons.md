@@ -1,24 +1,11 @@
 ## Ranged Dragon Hunter Weapons
-### Dragon Hunter Bow
+### Dragon Hunter Bow & Dragon Hunter Crossbow
 
 ![dragon hunter bow](https://github.com/user-attachments/assets/880af49e-e0b9-4922-8439-e5ca56161507)
-
-![Screenshot 2025-03-24 150749](https://github.com/user-attachments/assets/0fbb6178-02e7-42ce-9810-9d4731f4683b)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Dragon Hunter Crossbow
-
 ![dragon hunter crossbow](https://github.com/user-attachments/assets/746ba5c9-c342-4c0a-86f9-15952dbfe3ec)
 
+![Screenshot 2025-03-24 150749](https://github.com/user-attachments/assets/0fbb6178-02e7-42ce-9810-9d4731f4683b)
 ![Screenshot 2025-03-24 150812](https://github.com/user-attachments/assets/7f487663-2b89-4de2-905b-095be0037362)
-
-Dropped by:
-
-[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
 
 **Creative Tab:**
 ```
