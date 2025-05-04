@@ -1,3 +1,19 @@
+## Dragon Spine Spears
+### Graveknapper Spine Spear
+![graveknapper spine spear](https://github.com/user-attachments/assets/df25aef7-dc13-4c24-b42a-3657c032f5c8)
+
+### Deadly Nadder Spine Spear
+![nadder spine spear](https://github.com/user-attachments/assets/28ea1db9-b120-4a56-8920-6e8e2f44a6eb)
+
+### Razorwhip Spine Spear
+![razorwhip spine spear](https://github.com/user-attachments/assets/08af6596-5497-463f-bc07-83744bed3436)
+
+### Screaming Death Spine Spear
+![screaming death spine spear](https://github.com/user-attachments/assets/25606864-c4a6-4ade-ad11-77516160d012)
+
+### Whispering Death Spine Spear
+![whispering death spine spear](https://github.com/user-attachments/assets/1d108d29-6db8-417b-855a-5320bddb0203)
+
 ## Ranged Dragon Hunter Weapons
 ### Dragon Hunter Bow & Dragon Hunter Crossbow
 
