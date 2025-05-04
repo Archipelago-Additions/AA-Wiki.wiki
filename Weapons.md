@@ -1,3 +1,16 @@
+## Dragon Blade
+![dragon blade](https://github.com/user-attachments/assets/1c25008d-5b19-4601-8440-9f80afe04610)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
+## Credits:
+- Texture: Lycan
+
 ## Dragon Spine Spears
 ![spine spears](https://github.com/user-attachments/assets/ebe3a792-dd33-49d5-b591-890a6b9bac3d)
 
@@ -5,6 +18,8 @@
 ```
 Archipelago Additions
 ```
+
+**Recipes:**
 
 ## Credits:
 - Texture: Lycan
