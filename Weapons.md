@@ -1,6 +1,13 @@
 ## Dragon Spine Spears
 ![spine spears](https://github.com/user-attachments/assets/ebe3a792-dd33-49d5-b591-890a6b9bac3d)
 
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+## Credits:
+- Texture: Lycan
 
 ## Ranged Dragon Hunter Weapons
 ### Dragon Hunter Bow & Dragon Hunter Crossbow
