@@ -32,29 +32,29 @@ Spawn Command:
 
 Trades:
 
-[Dragon Class Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
+[Sells Dragon Class Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 
-[Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Alvins-Axe)
+[Sells Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Alvins-Axe)
 
-[Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Astrids-Axe)
+[Sells Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Astrids-Axe)
 
-[Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Dagurs-Axe)
+[Sells Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Dagurs-Axe)
 
-[Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Hofferson-Axe)
+[Sells Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Hofferson-Axe)
 
-[Inferno](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Inferno)
+[Sells Inferno](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Inferno)
 
-[Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Jorgenson-Ceremonial-Axe)
+[Sells Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Jorgenson-Ceremonial-Axe)
 
-[Krogans Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Krogans-Axe)
+[Sells Krogans Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Krogans-Axe)
 
-[Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Macey)
+[Sells Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Macey)
 
-[Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Rykers-Sword)
+[Sells Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Rykers-Sword)
 
-[Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Stoicks-Axe)
+[Sells Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Stoicks-Axe)
 
-[Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Viggos-Sword)
+[Sells Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Viggos-Sword)
 
 ## Vikings
 Reskins for the Plains, Snow & Taiga Villagers
