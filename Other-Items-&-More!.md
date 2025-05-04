@@ -33,6 +33,17 @@ Archipelago Additions
 **Brewing:**
 > Long Poison
 
+## Changewing Acid Pot
+
+![changewing acid pot](https://github.com/user-attachments/assets/f0021d34-f0aa-4a0c-973a-2727038e42d6)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipe:**
+
 
 ## Dragon Proof Metal Scrap
 
