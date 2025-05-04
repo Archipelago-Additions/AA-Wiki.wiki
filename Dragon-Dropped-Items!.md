@@ -63,7 +63,7 @@ Bought by:
 - Base Textures: GACMD Team
 - Textures: Lycan
 
-## Changewing ACid
+## Changewing Acid
 
 ![changewing acid](https://github.com/user-attachments/assets/0ebc0f5a-88d3-4bc5-a925-7814bfc433cb)
 
