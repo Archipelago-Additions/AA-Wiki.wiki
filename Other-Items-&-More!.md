@@ -1,62 +1,3 @@
-## Dragon Scales
-
-![dragon scales](https://github.com/user-attachments/assets/93a7049a-2aaa-4a29-b0ab-986137848b44)
-
-**Dropped by:**
-
-[Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
-
-[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
-
-[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
-
-[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Brewing:**
-
-**Long Fire Resistance:** 
-> Magma Breather, Monstrous Nightmare, Singe Stryke, Singetail, Silver Phantom, or Storming Nightmare Scales
-
-**Fire Resistance:**
-> Terrible Terror Scales
-
-**Long Invisibility:**
-> Changewing, Dramillion, or Light Fury Scales
-
-**Long Water Breathing:**
-> Sandwraith Scales
-
-**Long Swiftness:**
-> Speed Stryke, or Wolf Fang Scales
-
-**Strong Swiftness:**
-> Nightfury, or Speed Stinger Scales
-
-**Strong Leaping:**
-> Stinger Scales
-
-**Long Turtle Master:**
-> Rumblehorn, Razorwhip, or Sentinel Scales
-
-**Strong Turtle Master:**
-> Graveknapper, or Screaming Death Scales
-
-**Long Strength:**
-> Armorwing, or Grovewing Scales
-
-**Strong Strength:**
-> Boneknapper, or Stormcutter Scales
-
-**Long Regeneration:**
-> Snaptrapper Scales
-
-
-
 
 ## Dragon Proof Metal Ingot
 
@@ -126,35 +67,6 @@ minecraft:end_city
 
 ![dragonfly mk1 recipe](https://github.com/user-attachments/assets/7c3b1bfc-1897-4f36-b087-10868e17ffc5)
 
-## Firecomb
-![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
-
-**Dropped by:**
-
-Blaze
-
-Fireworm Queens (Stegos Dragon Addon)
-
-**Creative Tab:**
-```
-Miscellaneous
-```
-
-## Firecomb Gel
-![firecombgel](https://github.com/user-attachments/assets/32f54f0b-1c3e-4f1f-aa52-fb64903ed50c)
-
-**Dropped by:**
-
-Fireworms (Stegos Dragon Addon)
-
-**Creative Tab:**
-```
-Brewing
-```
-
-**Brewing:**
-> Fuel
-
 ## Fireproof Adhesive
 
 ![fireproof adhesive](https://github.com/user-attachments/assets/eff68ef5-0cc3-45a0-9177-63be22fe9295)
@@ -198,26 +110,6 @@ Archipelago Additions
 **Recipe:**
 
 ![Screenshot 2025-03-24 154859](https://github.com/user-attachments/assets/788484ca-0a09-40c8-9787-acdc7b92893a)
-
-## Monstrous Nightmare Gel
-
-![nightmare gel](https://github.com/user-attachments/assets/fb34e953-59c9-4ce1-8bf8-739b21374d19)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Dropped By:**
-
-[Monstrous Nightmares](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous-Nightmare)
-
-[Dragon Hunters](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter)
-
-[Dragon Hunter Berserkers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Hunter-Berserker)
-
-[Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
-
 
 ## Monstrous Nightmare Gel Pot
 
@@ -282,29 +174,6 @@ Isle of Berk
 **Dropped By:**
 
 [Thor's Ore Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Thor's-Ore-Block)
-
-## Venom Gland
-![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
-
-**Dropped by:**
-
-[Deathgrippers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathgripper)
-
-[Singe Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singe-Stryke)
-
-[Speed Stingers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
-
-[Speed Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stryke)
-
-[Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Brewing:**
-> Strong Poison
 
 ## Yaknog
 ![Yaknog](https://github.com/user-attachments/assets/4c9b9225-69df-44c7-b9e3-dc3153c5dca1)
