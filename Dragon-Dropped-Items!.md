@@ -63,6 +63,19 @@ Bought by:
 - Base Textures: GACMD Team
 - Textures: Lycan
 
+## Changewing ACid
+
+![changewing acid](https://github.com/user-attachments/assets/0ebc0f5a-88d3-4bc5-a925-7814bfc433cb)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Changewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Changewing)
+
 ## Deadly Nadder Spine
 
 ![nadder spine](https://github.com/user-attachments/assets/25669166-f0b7-42f2-926f-eeb9d6a604a3)
@@ -165,6 +178,19 @@ Archipelago Additions
 **Dropped By:**
 
 [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
+
+## Snow Wraith Tooth
+
+![snow wraith tooth](https://github.com/user-attachments/assets/7d64f77b-4fa3-4b2b-88f5-3f6f62b7576d)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Snow Wraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snow-Wraith)
 
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
