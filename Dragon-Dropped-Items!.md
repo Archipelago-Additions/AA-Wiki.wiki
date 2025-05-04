@@ -63,6 +63,21 @@ Bought by:
 - Base Textures: GACMD Team
 - Textures: Lycan
 
+## Deadly Nadder Spine
+
+![nadder spine](https://github.com/user-attachments/assets/25669166-f0b7-42f2-926f-eeb9d6a604a3)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
+
+[Deathly Galeslash](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathly-Galeslash)
+
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
@@ -92,6 +107,19 @@ Brewing
 **Brewing:**
 > Fuel
 
+## Graveknapper Spine
+
+![graveknapper spine](https://github.com/user-attachments/assets/b1d66744-6d61-4738-8f62-bb3ab26b8bc8)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Graveknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Graveknapper)
+
 ## Monstrous Nightmare Gel
 
 ![nightmare gel](https://github.com/user-attachments/assets/fb34e953-59c9-4ce1-8bf8-739b21374d19)
@@ -111,6 +139,33 @@ Archipelago Additions
 
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
+## Razorwhip Spine
+
+![razorwhip spine](https://github.com/user-attachments/assets/a01c875e-1fef-4db5-863f-80262d66673a)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Razorwhip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Razorwhip)
+
+
+## Screaming Death Spine
+
+![screaming death spine](https://github.com/user-attachments/assets/b92605c0-1f0d-4d47-b653-37bbf0c41afd)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
+
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
 
@@ -119,6 +174,8 @@ Archipelago Additions
 [Deathgrippers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathgripper)
 
 [Singe Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singe-Stryke)
+
+[Snaptrapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snaptrapper)
 
 [Speed Stingers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Speed-Stinger)
 
@@ -133,6 +190,21 @@ Archipelago Additions
 
 **Brewing:**
 > Strong Poison
+
+## Whispering Death Spine
+
+![whispering death spine](https://github.com/user-attachments/assets/46a3e91e-24af-482c-8a5d-5dd57392d42f)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
+
+[Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle)
 
 ## Credits:
 - Texture: Lycan
