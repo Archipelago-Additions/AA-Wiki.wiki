@@ -156,9 +156,9 @@ Archipelago Additions
 
 Bought & Sold by:
 
-[Dragon Hunter Trader]()
+[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
 
-[Trader Johann]()
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ## Sagefruit
 
