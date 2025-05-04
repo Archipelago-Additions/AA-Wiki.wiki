@@ -145,6 +145,21 @@ Archipelago Additions
 **Brewing:**
 > Awkward Poison
 
+## Rune
+
+![rune](https://github.com/user-attachments/assets/fcf9e2dc-1522-465b-b972-fe7d12582e17)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+Bought & Sold by:
+
+[Dragon Hunter Trader]()
+
+[Trader Johann]()
+
 ## Sagefruit
 
 ![Sage_Fruit](https://github.com/user-attachments/assets/33aa6a1a-6d9d-4c0a-bc51-3f8161f3796b)
@@ -160,6 +175,21 @@ Archipelago Additions
 minecraft:jungle_leaves
 
 minecraft:spruce_leaves
+```
+
+## Sea Slug
+
+![sea slug](https://github.com/user-attachments/assets/be583a62-e578-45d6-b4ca-814d04bdbbbd)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+```
+
 ```
 
 ## Thor's Ore
