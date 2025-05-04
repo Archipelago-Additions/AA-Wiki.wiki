@@ -32,10 +32,10 @@ Archipelago Additions
 > Sandwraith Scales
 
 **Long Swiftness:**
-> Speed Stryke, or Wolf Fang Scales
+> Hushboggle, Speed Stryke, or Wolf Fang Scales
 
 **Strong Swiftness:**
-> Nightfury, or Speed Stinger Scales
+> Nightfury, Snow Wraith, or Speed Stinger Scales
 
 **Strong Leaping:**
 > Stinger Scales
