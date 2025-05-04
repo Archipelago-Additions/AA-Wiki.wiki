@@ -57,7 +57,7 @@ Archipelago Additions
 
 Bought by:
 
-[Dragon Hunter Trader]()
+[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
 
 ## Credits:
 - Base Textures: GACMD Team
