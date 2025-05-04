@@ -32,25 +32,13 @@ Archipelago Additions
 ![dragon hunter weapons](https://github.com/user-attachments/assets/7d36eb59-faf8-4822-94fc-f3719f1773c1)
 
 
-### Dragon Hunter Axe
+### Recipes
 ![Screenshot 2025-03-24 150127](https://github.com/user-attachments/assets/6f5f027e-8d8e-4428-ba9c-1473fa552614)
-
-### Dragon Hunter Dagger
 ![Screenshot 2025-03-24 150034](https://github.com/user-attachments/assets/aac68ae6-1a35-412b-b575-214a52f34642)
-
-### Dragon Hunter Double-Axe
 ![Screenshot 2025-03-24 150148](https://github.com/user-attachments/assets/0ede04e8-9572-480a-b19e-4789372f7264)
-
-### Dragon Hunter Flail
 ![Screenshot 2025-03-27 220712](https://github.com/user-attachments/assets/93d0170f-e2d9-427e-b8e3-d10c527a18c6)
-
-### Dragon Hunter Mace
 ![Screenshot 2025-03-27 220640](https://github.com/user-attachments/assets/6bbd62b1-4e70-412d-9d12-f62a53a8090e)
-
-### Dragon Hunter Pickaxe
 ![Screenshot 2025-03-24 150217](https://github.com/user-attachments/assets/29975d35-b8b4-4735-8261-def0b14ac786)
-
-### Dragon Hunter Sword
 ![Screenshot 2025-03-24 150058](https://github.com/user-attachments/assets/7ac0fa29-65d1-4b6d-9f02-6e1325f28baa)
 
 **Creative Tab:**
