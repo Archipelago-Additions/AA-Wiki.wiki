@@ -1,7 +1,8 @@
 ## Ranged Dragon Hunter Weapons
 ### Dragon Hunter Bow
 
-![dhb1](https://github.com/user-attachments/assets/a21059fa-8fc2-40be-b6ac-05600abdaca6) ![dhb2](https://github.com/user-attachments/assets/1e09b57b-3a1a-4641-a77f-d1c9bdab85b8)
+![dragon hunter bow](https://github.com/user-attachments/assets/880af49e-e0b9-4922-8439-e5ca56161507)
+
 ![Screenshot 2025-03-24 150749](https://github.com/user-attachments/assets/0fbb6178-02e7-42ce-9810-9d4731f4683b)
 
 **Creative Tab:**
@@ -11,7 +12,8 @@ Archipelago Additions
 
 ### Dragon Hunter Crossbow
 
-![dhcb1](https://github.com/user-attachments/assets/129080d0-2d01-4c9a-bb5c-0f257bc4aa7a) ![dhcb2](https://github.com/user-attachments/assets/339d3948-72e6-4153-9705-7512a23d3425)
+![dragon hunter crossbow](https://github.com/user-attachments/assets/746ba5c9-c342-4c0a-86f9-15952dbfe3ec)
+
 ![Screenshot 2025-03-24 150812](https://github.com/user-attachments/assets/7f487663-2b89-4de2-905b-095be0037362)
 
 Dropped by:
@@ -323,6 +325,19 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+### Inferno
+
+![Inferno](https://github.com/user-attachments/assets/63728bdf-7774-4ad2-b763-8a612eb990ae)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
 **Sold by:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
@@ -423,10 +438,6 @@ All the weapons below can be used to control your dragon as if you were using a 
 /loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ### Mildew's Staff
 
 ![mildews staff](https://github.com/user-attachments/assets/173e7ddf-f75a-4dc5-ba3b-41f7a189b0be)
@@ -436,10 +447,6 @@ All the weapons below can be used to control your dragon as if you were using a 
 /loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ### Valka's Staff
 
 ![valkas staff](https://github.com/user-attachments/assets/3861abd2-e77e-4551-8b33-3832d1d157c0)
@@ -448,10 +455,6 @@ All the weapons below can be used to control your dragon as if you were using a 
 ```
 /loot give @p loot archipelagoadditions:dragon_command_items
 ```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ## Credits:
 - Textures: Lycan
