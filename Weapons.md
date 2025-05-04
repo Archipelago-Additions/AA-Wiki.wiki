@@ -29,8 +29,8 @@ Archipelago Additions
 - Texture: Lycan
 
 ## Dragon Hunter Weapons
-![dragon hunter weapons](https://github.com/user-attachments/assets/7d36eb59-faf8-4822-94fc-f3719f1773c1)
 
+![dragon hunter weapons](https://github.com/user-attachments/assets/7d36eb59-faf8-4822-94fc-f3719f1773c1)
 
 ### Recipes
 ![Screenshot 2025-03-24 150127](https://github.com/user-attachments/assets/6f5f027e-8d8e-4428-ba9c-1473fa552614)
@@ -54,76 +54,16 @@ Archipelago Additions
 
 ## Reinforced Dragon Hunter Weapons
 
-### Reinforced Dragon Hunter Axe
+![thors dragon hunter weapons](https://github.com/user-attachments/assets/b59ed3bf-49e9-439f-a4d9-a88e33422c33)
 
-![dhaxe](https://github.com/user-attachments/assets/5ae424e6-e626-4c6e-999e-426bf678d055)
+### Recipes
 
 ![rdha](https://github.com/user-attachments/assets/3e02f281-3ffa-44ba-bffe-d29594b48eca)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Reinforced Dragon Hunter Dagger
-
-![dhdagger](https://github.com/user-attachments/assets/3ba76405-60f4-49b9-a942-15fa1fd30efc)
-
 ![rdhd](https://github.com/user-attachments/assets/a4062df9-0251-40e7-9f81-8328d2eafde5)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Reinforced Dragon Hunter Double-Axe
-
-![dhdoubleaxe](https://github.com/user-attachments/assets/d60799f6-1d8d-43ea-a169-270d60bd1499)
-
 ![rdhda](https://github.com/user-attachments/assets/bace4963-8ce4-47bb-8662-b75351ed5a22)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Reinforced Dragon Hunter Flail
-
-![dhflail](https://github.com/user-attachments/assets/5a10c89b-81af-48f2-a471-9cc6508d4f9b)
-
 ![Screenshot 2025-03-27 220614](https://github.com/user-attachments/assets/51b056d3-26a2-4822-ba23-68d233e91a85)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Reinforced Dragon Hunter Hammer
-
-![dhhammer](https://github.com/user-attachments/assets/65aa51e9-3810-4610-a4cf-9dfc6498147b)
-
 ![Screenshot 2025-03-27 220537](https://github.com/user-attachments/assets/4b6f7568-d000-4656-97ef-70e898881f32)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Reinforced Dragon Hunter Pickaxe
-
-![dhpickaxe](https://github.com/user-attachments/assets/0933a59e-9fde-4aa6-bf71-3c454a84d688)
-
 ![rdhp](https://github.com/user-attachments/assets/1cb6c2b0-0968-4355-b6a6-5ee6b7aadf60)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-### Reinforced Dragon Hunter Sword
-
-![dhsword](https://github.com/user-attachments/assets/6570e275-d221-4ba1-bcfb-516dc6fbb9d8)
-
 ![rdhs](https://github.com/user-attachments/assets/76d79ab6-8606-44f4-a7c3-20fd7c11d9a8)
 
 **Creative Tab:**
