@@ -32,7 +32,7 @@ Spawn Command:
 ![image](https://github.com/user-attachments/assets/6700fd9f-f2d2-41bf-ba15-ff774f943161)
 Spawn Command:
 ```
-/summon isleofberk:skrill ~ ~ ~ {VariantName:boneknapper}
+/summon isleofberk:skrill ~ ~ ~ {VariantName:bubblebone}
 ```
 
 ### Fafnir
