@@ -91,13 +91,6 @@ Spawn Command:
 /summon isleofberk:skrill ~ ~ ~ {VariantName:soulknapper}
 ```
 
-### Hellbone
-![image](https://github.com/user-attachments/assets/7dbca7b9-9eef-416d-87fb-7254d099f419)
-Spawn Command:
-```
-/summon isleofberk:skrill ~ ~ ~ {VariantName:hellbone}
-```
-
 ## Credits:
 - Model base: ApprenticeNecromancer
 - Model changes: Lycan
