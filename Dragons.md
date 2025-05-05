@@ -4,7 +4,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Graveknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Graveknapper)
 - [Gronckle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Gronckle)
 - [Hotburple](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hotburple)
-- [Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle)
+- [Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle) Unreleased
 - [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
 - [Sentinel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Sentinel)
 - [Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
@@ -48,7 +48,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Skrill](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrill)
 - [Skrillcutter](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillcutter)
 - [Skrillknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skrillknapper)
-- [Snow Wraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snow-Wraith)
+- [Snow Wraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snow-Wraith) Unreleased
 - [Triple Stryke](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 - [Woolly Howl](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Woolly-Howl)
 
