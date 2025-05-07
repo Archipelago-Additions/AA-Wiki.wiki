@@ -12,10 +12,13 @@ Animator, Varianter
 Modeller, Texturer, Coder, Varianter, Bot controller
 
 ### Gecko
-Modeller, Varianter
+Modeller, Texturer, Varianter
 
 ### DragonTamer
 Varianter, Conceptualiser
 
 ### Blue
 Varianter
+
+### Mako
+Texturer, Varianter
