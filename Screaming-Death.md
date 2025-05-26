@@ -26,6 +26,13 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:black_mamba}
 ```
 
+### Blue Diamond
+![blue_diamond](https://github.com/user-attachments/assets/e2b830b3-6df9-4bcc-b6f4-81cf140f84c7)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:blue_diamond}
+```
+
 ### Deadly Death
 ![image](https://github.com/user-attachments/assets/713f0f9e-5aa3-4d65-a0eb-10d03e34aec2)
 Spawn Command:
@@ -89,11 +96,25 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:talking_death}
 ```
 
+### White Diamond
+![white_diamond](https://github.com/user-attachments/assets/34045ae7-fd09-4548-a781-f15421c4770d)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:white_diamond}
+```
+
 ### World Serpent
 ![image](https://github.com/user-attachments/assets/9e5b35e5-ca95-4a3b-b88c-9c9857025a2a)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:world_serpent}
+```
+
+### Yellow Diamond
+![yellow_diamond](https://github.com/user-attachments/assets/5a87d7db-59fd-46d5-bccf-a794d5bbc273)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:yellow_diamond}
 ```
 
 ## Credits:
