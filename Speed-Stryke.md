@@ -7,7 +7,8 @@ pending
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming (Alpha):
 ### Taming food:
