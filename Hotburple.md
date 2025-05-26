@@ -20,6 +20,13 @@ The Hotburple is on the Gronckle base.
 - No weapons or tools held
 
 ## Variants
+### Hotburple
+![image](https://github.com/user-attachments/assets/f8d87472-337d-4987-a2f5-f550c4855e42)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:hotburple}
+```
+
 ### Albino Hotburple
 ![image](https://github.com/user-attachments/assets/9f429a65-8df2-4c71-beaa-a8555bbdeddf)
 Spawn Command:
@@ -53,13 +60,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:grump}
-```
-
-### Hotburple
-![image](https://github.com/user-attachments/assets/f8d87472-337d-4987-a2f5-f550c4855e42)
-Spawn Command:
-```
-/summon isleofberk:gronckle ~ ~ ~ {VariantName:hotburple}
 ```
 
 ### Melanistic Hotburple
