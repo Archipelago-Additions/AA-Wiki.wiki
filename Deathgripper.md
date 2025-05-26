@@ -9,7 +9,8 @@ The Deathgripper is on the Triple Stryke base.
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
