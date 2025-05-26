@@ -13,8 +13,8 @@ The Nadder is a base IoB dragon, listed here for completeness.
 ```
 
 ## Breeding food:
-Sagefuit
-Suspicious Stew
+- Sagefuit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
