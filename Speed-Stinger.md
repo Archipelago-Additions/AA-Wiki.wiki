@@ -6,7 +6,8 @@ The Speed Stinger is a base IoB dragon, listed here for completeness.
 Nil. Structure spawning only.
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
