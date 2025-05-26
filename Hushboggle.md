@@ -1,4 +1,4 @@
-# Hushboggle (Unreleased)
+# Hushboggle
 The Hushboggle is on the Deadly Nadder base.
 
 ## Spawn biomes:
