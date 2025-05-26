@@ -5,7 +5,8 @@ The Grovewing is on the Monstrous Nightmare base.
 The Grovewing does not spawn. It can be found, however. Grovewing eggs can be found in Grovewing Temples, which generate at y=0 in lush cave biomes.
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
