@@ -14,7 +14,8 @@ The Terror is a base IoB dragon, listed here for completeness.
 ```
 
 ## Breeding food:
-Pufferfish
+- Pufferfish
+- Sagefruit
 
 ## Taming:
 ### Taming food:
