@@ -20,35 +20,63 @@ The Deathgripper is on the Triple Stryke base.
 
 ## Variants
 ### Albino Deathgripper
-![image](https://github.com/user-attachments/assets/7c7a3fd9-7094-4900-83bc-e76a7979f0ea)
+![albino](https://github.com/user-attachments/assets/eeb1c40c-d378-4829-a00c-8dd2c8299a44)
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:dg_albino}
 ```
 
+### Aloidurix
+![aloidurix](https://github.com/user-attachments/assets/c9d0418c-5e10-4e97-97ed-7303e86d270b)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:aloidurix}
+```
+
 ### Banan
-![image](https://github.com/user-attachments/assets/9bb35832-65eb-4eae-9c15-c697035423a1)
+![banan](https://github.com/user-attachments/assets/604f5ae3-8631-4974-9f5a-c6ea094380c3)
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:banan}
 ```
 
+### Barkgripper
+![barkgripper](https://github.com/user-attachments/assets/3b0ae4b3-7989-4c2c-8375-8c78bd4291bc)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:barkgripper}
+```
+
 ### Blood
-![image](https://github.com/user-attachments/assets/5423ed6c-6364-48dd-a23c-0b6fc6ac6601)
+![blood](https://github.com/user-attachments/assets/a4fe4aac-680c-4918-a3b8-bb66a36c1ff6)
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:blood}
 ```
 
 ### Deathgripper
-![image](https://github.com/user-attachments/assets/b3efb742-4619-4cf3-9429-6f917e8c3980)
+![deathgripper](https://github.com/user-attachments/assets/fb4ed82a-cf41-4d31-a025-8dc86efbd7f7)
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:deathgripper}
 ```
 
+### Deathknight
+![deathknight](https://github.com/user-attachments/assets/045a20ad-8591-42f3-bf89-60096253e114)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:deathknight}
+```
+
+### Deserter
+![deserter](https://github.com/user-attachments/assets/7bd43dba-daa7-4d2d-b5dd-4b21ba45b39e)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:deserter}
+```
+
 ### Ender
-![image](https://github.com/user-attachments/assets/dad7546a-a22c-4ebd-bb80-64512dfaffe7)
+![ender](https://github.com/user-attachments/assets/78374c98-4870-442b-a82d-dfb87e7a77b8)
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:ender}
