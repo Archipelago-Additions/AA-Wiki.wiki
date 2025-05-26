@@ -9,7 +9,8 @@ The Woolly Howl is on the Night Fury base.
 ```
 
 ## Breeding food:
-Honeycomb
+- Honeycomb
+- Sagefruit
 
 ## Taming:
 ### Taming food:
