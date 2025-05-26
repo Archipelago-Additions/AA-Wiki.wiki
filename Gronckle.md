@@ -24,6 +24,14 @@ The Gronckle is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Gronckle
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/025a8f76-a218-4778-859a-d18a871d5412)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:gronckle}
+```
+
 ### Albino Gronckle
 ![image](https://github.com/user-attachments/assets/4ed62e5f-11f1-4283-9652-32f83cba2d13)
 Spawn Command:
@@ -110,14 +118,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:gold}
-```
-
-### Gronckle
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/025a8f76-a218-4778-859a-d18a871d5412)
-Spawn Command:
-```
-/summon isleofberk:gronckle ~ ~ ~ {VariantName:gronckle}
 ```
 
 ### Gronkoh
