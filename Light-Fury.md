@@ -9,7 +9,8 @@ The Light Fury is a base IoB dragon, listed here for completeness.
 ```
 
 ## Breeding food:
-Honeycomb
+- Honeycomb
+- Sagefruit
 
 ## Taming:
 ### Taming food:
