@@ -23,6 +23,14 @@ The Whispering Death is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
+### Whispering Death
+**This variant was made by Will.**
+![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:whispering_death}
+```
+
 ### Albino Whispering Death
 **This variant was designed and made by Will.**
 ![image](https://github.com/user-attachments/assets/0bb0c49c-e000-47ca-bb88-e3a012bee03e)
@@ -70,6 +78,22 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:melanistic_whisper}
 ```
 
+### Pink Diamond
+**This variant was made by Will.**
+![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:pink_diamond}
+```
+
+### Setekh
+**This variant was made by Will.**
+![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:setekh}
+```
+
 ### Toothless's Rival
 **This variant was made by Will.**
 ![image](https://github.com/user-attachments/assets/c732e376-77ff-4467-85b1-c621789c0bec)
@@ -84,14 +108,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:tuffnutdeath}
-```
-
-### Whispering Death
-**This variant was made by Will.**
-![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
-Spawn Command:
-```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:whispering_death}
 ```
 
 ### Yelling Death
