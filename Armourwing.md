@@ -9,7 +9,8 @@ The Armourwing is on the Monstrous Nightmare base. Note that this page uses the 
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
