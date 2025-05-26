@@ -12,7 +12,8 @@ The Stinger is a base IoB dragon, listed here for completeness.
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
