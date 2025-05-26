@@ -9,7 +9,8 @@ The Skrillcutter is on the Skrill base.
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
