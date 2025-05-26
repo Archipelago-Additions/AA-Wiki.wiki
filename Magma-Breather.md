@@ -9,7 +9,8 @@ The Magma Breather is on the Gronckle base.
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
