@@ -8,7 +8,8 @@ The Flightmare is on the Light Fury base.
 ```
 
 ## Breeding food:
-Honeycomb
+- Honeycomb
+- Sagefruit
 
 ## Taming:
 ### Taming food:
