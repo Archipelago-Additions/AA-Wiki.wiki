@@ -7,11 +7,13 @@ The Graveknapper is on the Deadly Nadder base.
 - [Rare chance to be dropped by Dragon Hunter Berserkers & Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
 - Raw Chicken
+- Sea Slugs
 ### Additional taming requirements:
 - No armour worn
 - No weapons or tools held
