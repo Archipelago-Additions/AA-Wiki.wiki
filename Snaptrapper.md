@@ -9,7 +9,8 @@ The Snaptrapper is on the Zippleback base.
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
