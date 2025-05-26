@@ -1,4 +1,4 @@
-# Snow Wraith (Unreleased)
+# Snow Wraith
 The Snow Wraith is on the Night Fury base.
 
 ## Spawn biomes:
