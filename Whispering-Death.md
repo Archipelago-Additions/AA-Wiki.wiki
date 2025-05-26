@@ -34,6 +34,7 @@ Spawn Command:
 
 ### Albino Whispering Death
 **This variant was designed and made by Will.**
+
 ![image](https://github.com/user-attachments/assets/0bb0c49c-e000-47ca-bb88-e3a012bee03e)
 
 Spawn Command:
