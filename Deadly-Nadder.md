@@ -13,11 +13,13 @@ The Nadder is a base IoB dragon, listed here for completeness.
 ```
 
 ## Breeding food:
+Sagefuit
 Suspicious Stew
 
 ## Taming:
 ### Taming food:
 - Raw Chicken
+- Sea Slugs
 ### Additional taming requirements:
 - No armour worn
 - No weapons or tools held
