@@ -9,7 +9,8 @@ The Phantom is on the Night Fury base.
 ```
 
 ## Breeding food:
-Honeycomb
+- Honeycomb
+- Sagefruit
 
 ## Taming:
 ### Taming food:
