@@ -19,6 +19,13 @@ The Screaming Death is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
+### Screaming Death
+![image](https://github.com/user-attachments/assets/3575b1f5-4c17-446d-8eea-bd9ae1fc698d)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:screaming_death}
+```
+
 ### Black Mamba
 ![image](https://github.com/user-attachments/assets/79c8796c-8109-4bb7-9c69-4782ba483875)
 Spawn Command:
@@ -54,13 +61,6 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:screaming_ball}
 ```
 
-### Screaming Death
-![image](https://github.com/user-attachments/assets/3575b1f5-4c17-446d-8eea-bd9ae1fc698d)
-Spawn Command:
-```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:screaming_death}
-```
-
 ### Screaming Desert
 ![image](https://github.com/user-attachments/assets/1fd8eea2-6194-433c-84e5-137020414254)
 Spawn Command:
@@ -75,18 +75,18 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:sinmara}
 ```
 
-### Surtr
-![image](https://github.com/user-attachments/assets/bea437db-e995-451b-9d1c-6788201b1401)
-Spawn Command:
-```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:surtr}
-```
-
 ### Soul Screamer
 ![image](https://github.com/user-attachments/assets/36828be4-f980-4284-98e3-b74747ab02e5)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:soul_screamer}
+```
+
+### Surtr
+![image](https://github.com/user-attachments/assets/bea437db-e995-451b-9d1c-6788201b1401)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:surtr}
 ```
 
 ### Talking Death
