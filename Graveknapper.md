@@ -19,6 +19,13 @@ The Graveknapper is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
+### Graveknapper
+![image](https://github.com/user-attachments/assets/3f949249-ca3a-44f2-98ed-34e1ed3aa0ce)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:graveknapper}
+```
+
 ### Bone Mamba
 ![image](https://github.com/user-attachments/assets/a9fc8100-423b-461c-a1be-e39acd7ba4c6)
 Spawn Command:
@@ -38,13 +45,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:bushviper}
-```
-
-### Graveknapper
-![image](https://github.com/user-attachments/assets/3f949249-ca3a-44f2-98ed-34e1ed3aa0ce)
-Spawn Command:
-```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:graveknapper}
 ```
 
 ### Hell's Grave
