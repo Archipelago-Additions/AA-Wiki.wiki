@@ -22,6 +22,14 @@ The Sentinel is on the Monstrous Nightmare base.
 - No weapons or tools held
 
 ## Variants
+### Sentinel
+![image](https://github.com/user-attachments/assets/3c407878-2032-4a87-a2ec-e577398a3aaf)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mossy_cobble}
+```
+
 ### Albino Sentinel
 ![image](https://github.com/user-attachments/assets/4adafaca-5a93-4dbf-a289-97e1847de563)
 
@@ -52,6 +60,20 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:aquamarine}
+```
+
+### Azhdaha
+![azhdaha](https://github.com/user-attachments/assets/224fc5ee-91fb-4601-b736-a1ff2f365bc3)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:azhdaha}
+```
+
+### Bizzaregoyle
+![bizzaregoyle](https://github.com/user-attachments/assets/39dcbf41-8921-4598-a6c5-9dd851f8b001)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:bizzaregoyle}
 ```
 
 ### Diamond Sentinel
@@ -174,12 +196,18 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:sandstone}
 ```
 
-### Sentinel
-![image](https://github.com/user-attachments/assets/3c407878-2032-4a87-a2ec-e577398a3aaf)
-
+### Skulkinel
+![skulkinel](https://github.com/user-attachments/assets/41e28780-6b52-4162-ab60-747e3610a187)
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mossy_cobble}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:skulkinel}
+```
+
+### Stiltonel
+![stiltonel](https://github.com/user-attachments/assets/7c8547b0-5b2c-4de0-a610-a1cbb4252199)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:stiltonel}
 ```
 
 ## Credits:
