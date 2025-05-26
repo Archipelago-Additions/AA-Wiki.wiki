@@ -25,6 +25,7 @@ The Whispering Death is on the Deadly Nadder base.
 ## Variants
 ### Whispering Death
 **This variant was made by Will.**
+
 ![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
 
 Spawn Command:
@@ -34,6 +35,7 @@ Spawn Command:
 
 ### Albino Whispering Death
 **This variant was designed and made by Will.**
+
 ![image](https://github.com/user-attachments/assets/0bb0c49c-e000-47ca-bb88-e3a012bee03e)
 
 Spawn Command:
@@ -43,6 +45,7 @@ Spawn Command:
 
 ### Bombwelter
 **This variant was made by Will.**
+
 ![image](https://github.com/user-attachments/assets/5a123727-9786-4615-9f85-4355bba5e262)
 
 Spawn Command:
@@ -52,6 +55,7 @@ Spawn Command:
 
 ### Dripping Death
 **This variant was designed and made by Will.**
+
 ![image](https://github.com/user-attachments/assets/1c6a8cae-b776-4f9d-9fb1-ffedad8f8a1b)
 
 Spawn Command:
@@ -61,6 +65,7 @@ Spawn Command:
 
 ### Gravedigger
 **This variant was made by Will.**
+
 ![image](https://github.com/user-attachments/assets/04ff0c5d-5a42-4c37-b35b-4e5c89bbe806)
 
 Spawn Command:
@@ -78,6 +83,7 @@ Spawn Command:
 
 ### Melanistic Whispering Death
 **This variant was designed and made by Will.**
+
 ![image](https://github.com/user-attachments/assets/88d9aedc-095f-4362-bbdf-c6804126754b)
 
 Spawn Command:
@@ -86,18 +92,14 @@ Spawn Command:
 ```
 
 ### Pink Diamond
-**This variant was made by Will.**
-![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
-
+![pink_diamond](https://github.com/user-attachments/assets/199c8187-2bea-4d21-9365-58a43aeb3b43)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:pink_diamond}
 ```
 
 ### Setekh
-**This variant was made by Will.**
-![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
-
+![setekh](https://github.com/user-attachments/assets/ebd85714-8c22-4954-a31a-4aa31379cf50)
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:setekh}
@@ -105,6 +107,7 @@ Spawn Command:
 
 ### Toothless's Rival
 **This variant was made by Will.**
+
 ![image](https://github.com/user-attachments/assets/c732e376-77ff-4467-85b1-c621789c0bec)
 
 Spawn Command:
@@ -114,6 +117,7 @@ Spawn Command:
 
 ### Tuffnut's Death Ride
 **This variant was made by Will.**
+
 ![image](https://github.com/user-attachments/assets/e4e1f612-a571-4f11-9afb-1309fd38422c)
 
 Spawn Command:
