@@ -9,7 +9,8 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 ```
 
 ## Breeding food:
-Pufferfish
+- Pufferfish
+- Sagefruit
 
 ## Taming:
 ### Taming food:
