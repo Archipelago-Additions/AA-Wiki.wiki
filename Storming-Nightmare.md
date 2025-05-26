@@ -9,7 +9,8 @@ The Storming Nightmare is on the Monstrous Nightmare base.
 ```
 
 ## Breeding food:
-Suspicious Stew
+- Sagefruit
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
