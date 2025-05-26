@@ -6,7 +6,8 @@ The Light Night is on the Night Light base.
 **Nil.**
 
 ## Breeding food:
-Honeycomb
+- Honeycomb
+- Sagefruit
 
 ## Taming:
 ### Taming food:
