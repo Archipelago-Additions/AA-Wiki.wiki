@@ -61,6 +61,13 @@ Spawn Command:
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:bumpy}
 ```
 
+### Candydrop
+![candydrop](https://github.com/user-attachments/assets/5fbe427a-98af-49dd-a599-2dac2f2d50d3)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:candydrop}
+```
+
 ### Cheesemonger
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/d68534ce-df8e-48f1-89f2-f504f738a90c)
@@ -207,6 +214,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:yawnckle}
+```
+
+### Y-Wing
+![y_wing](https://github.com/user-attachments/assets/a77bd1e1-63f5-4d38-8e6e-649fdb86eaea)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:y_wing}
 ```
 
 ## Credits:
