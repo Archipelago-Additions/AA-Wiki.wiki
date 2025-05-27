@@ -6,11 +6,11 @@ The Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
     "archipelagoadditions:dragon_hunter_flag_ship"
 ```
 
-## Taming:
-### Taming food:
+## Befriending:
+### Befriending food:
 - Raw Pork
 - Raw Mutton
-### Additional taming requirements:
+### Additional befriending requirements:
 - Fire Resistance effect
 - No armour worn
 - No weapons or tools held
