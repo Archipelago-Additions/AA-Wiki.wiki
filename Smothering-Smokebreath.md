@@ -21,6 +21,13 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 - No weapons or tools held
 
 ## Variants
+### Smokebreath
+![image](https://github.com/user-attachments/assets/cfd10a85-83da-4423-bc8d-2706b8023980)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:smokebreath}
+```
+
 ### Albino Smokebreath
 ![image](https://github.com/user-attachments/assets/098331d9-a3f0-42b7-abb3-0830011efe2b)
 Spawn Command:
@@ -103,13 +110,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:muninn}
-```
-
-### Smokebreath
-![image](https://github.com/user-attachments/assets/cfd10a85-83da-4423-bc8d-2706b8023980)
-Spawn Command:
-```
-/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:smokebreath}
 ```
 
 ### Smoked BBQ
