@@ -22,6 +22,14 @@ The Phantom is on the Night Fury base.
 - No weapons or tools held
 
 ## Variants
+### Rise of Berk Phantom
+![image](https://github.com/user-attachments/assets/69773ac9-58d2-4823-b23e-8df32e7f2387)
+
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:rob_phantom}
+```
+
 ### Albino Phantom
 ![image](https://github.com/user-attachments/assets/8403e03b-aa92-4223-bdc9-f26ffdc83737)
 
@@ -130,14 +138,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:platinum_phantom}
-```
-
-### Rise of Berk Phantom
-![image](https://github.com/user-attachments/assets/69773ac9-58d2-4823-b23e-8df32e7f2387)
-
-Spawn Command:
-```
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:rob_phantom}
 ```
 
 ### Starshard
