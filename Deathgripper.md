@@ -19,6 +19,13 @@ The Deathgripper is on the Triple Stryke base.
 - Violence
 
 ## Variants
+### Deathgripper
+![deathgripper](https://github.com/user-attachments/assets/fb4ed82a-cf41-4d31-a025-8dc86efbd7f7)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:deathgripper}
+```
+
 ### Albino Deathgripper
 ![albino](https://github.com/user-attachments/assets/eeb1c40c-d378-4829-a00c-8dd2c8299a44)
 Spawn Command:
@@ -52,13 +59,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:blood}
-```
-
-### Deathgripper
-![deathgripper](https://github.com/user-attachments/assets/fb4ed82a-cf41-4d31-a025-8dc86efbd7f7)
-Spawn Command:
-```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:deathgripper}
 ```
 
 ### Deathknight
