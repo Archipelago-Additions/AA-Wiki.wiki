@@ -22,6 +22,13 @@ The Changewing is on the Light Fury base.
 - No weapons or tools held
 
 ## Variants
+### Changewing
+![image](https://github.com/user-attachments/assets/9b63cf10-3457-4103-ba40-99b110b302de)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:changewing}
+```
+
 ### Albino Changewing
 ![image](https://github.com/user-attachments/assets/32900e2d-6c47-41e2-a6a7-6f878a8d4ded)
 Spawn Command:
@@ -34,13 +41,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:bushstalker}
-```
-
-### Changewing
-![image](https://github.com/user-attachments/assets/9b63cf10-3457-4103-ba40-99b110b302de)
-Spawn Command:
-```
-/summon isleofberk:light_fury ~ ~ ~ {VariantName:changewing}
 ```
 
 ### Dawn
