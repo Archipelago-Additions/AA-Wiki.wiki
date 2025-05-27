@@ -35,6 +35,13 @@ Spawn Commands:
 /summon isleofberk:night_light ~ ~ ~ {VariantName:ashwing_alpha}
 ```
 
+### Color
+![color](https://github.com/user-attachments/assets/8f7c2da9-a1f9-4f1f-9a3f-96803b5fe1e1)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:color}
+```
+
 ### Dart
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/14a82ab6-715c-476b-8dc1-9a73bb345c99)
@@ -89,6 +96,21 @@ Spawn Commands:
 /summon isleofberk:night_light ~ ~ ~ {VariantName:nightdancer_alpha}
 ```
 
+### Occasus
+![occasus](https://github.com/user-attachments/assets/dc91fa5f-608e-4206-94a2-f67cd8f40066)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:occasus}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:occasus_alpha}
+```
+
+### Orca
+![orca](https://github.com/user-attachments/assets/0328d7d4-815b-47ff-abf8-89306d8d35ca)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:orca}
+```
+
 ### Pouncer
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/fdde0956-bb0a-4c85-8a55-fa58b3841fb4)
@@ -116,6 +138,13 @@ Spawn Commands:
 /summon isleofberk:night_light ~ ~ ~ {VariantName:skydancer_alpha}
 ```
 
+### Smores
+![smores](https://github.com/user-attachments/assets/a40db394-bed6-4404-8d8f-431f91b589d6)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:smores}
+```
+
 ### Snow Owl
 **This variant was designed and made by Ness.**
 ![image](https://github.com/user-attachments/assets/59c67306-ad16-4f80-a7be-96d9c89aa5e0)
@@ -131,6 +160,13 @@ Spawn Commands:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:tiger}
 /summon isleofberk:night_light ~ ~ ~ {VariantName:tiger_alpha}
+```
+
+### Tigress
+![tigress](https://github.com/user-attachments/assets/808624df-d410-4358-92a4-c79d1f75b8a6)
+Spawn Commands:
+```
+/summon isleofberk:night_light ~ ~ ~ {VariantName:tigress}
 ```
 
 ## Credits:
