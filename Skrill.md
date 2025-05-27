@@ -37,6 +37,13 @@ Spawn Command:
 /summon isleofberk:skrill ~ ~ ~ {VariantName:blue_dragon}
 ```
 
+### Bowpin
+![bowpain](https://github.com/user-attachments/assets/acc9f4d5-e546-42d0-ae79-d25c19126246)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:bowpin}
+```
+
 ### Butter
 ![image](https://github.com/user-attachments/assets/c27756a6-4c2a-4e7d-97c4-e9fa34d1ea37)
 Spawn Command:
@@ -50,6 +57,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:skrill ~ ~ ~ {VariantName:crimson}
+```
+
+### Electrostatic
+![electrostatic](https://github.com/user-attachments/assets/db0d1b65-4f5a-4359-b93a-48615abe0dcc)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:electrostatic}
 ```
 
 ### Fryrir
@@ -153,6 +167,13 @@ Spawn Command:
 /summon isleofberk:skrill ~ ~ ~ {VariantName:tempest}
 ```
 
+### Thunder Manifestation
+![thunder_manifestation](https://github.com/user-attachments/assets/8100288b-625f-4c9d-bca7-73debf540a5d)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:thunder_manifestation}
+```
+
 ### Zen
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/3702248e-86ba-4eec-9ef3-01cf594eee26)
@@ -165,4 +186,4 @@ Spawn Command:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Gecko, Mqze
+- Variants: ApprenticeNecromancer, Gecko, Mqze, Mako
