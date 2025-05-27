@@ -1,6 +1,11 @@
 # Skadi, Nestbarer & Smokebreaths
 Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
 
+## Stats
+- **Health:** 140 (70 Hearts)
+- **Armor:** 14 (7 icons)
+- **Damage:** 14 (7 Hearts)
+
 ## Where to Find:
 ```
     "archipelagoadditions:dragon_hunter_flag_ship"
