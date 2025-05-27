@@ -22,6 +22,14 @@ The Singetail is on the Monstrous Nightmare base.
 - No weapons or tools held
 
 ## Variants
+### Singetail
+![image](https://github.com/user-attachments/assets/7d2be237-fe9b-45ad-a409-b733a75215bf)
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:singetail}
+```
+
 ### Albino Singetail
 ![image](https://github.com/user-attachments/assets/e3360498-9880-43e1-aa91-116a60e29f86)
 
@@ -47,6 +55,13 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dragonfruit}
 ```
 
+### Finis
+![finis](https://github.com/user-attachments/assets/b98f9e44-4ca0-4efa-bee7-d86f59c88ede)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:finis}
+```
+
 ### Green
 ![image](https://github.com/user-attachments/assets/954db808-70ec-404b-83fc-d9ff0c9795f6)
 
@@ -61,6 +76,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:infernier}
+```
+
+### Juniper
+![juniper](https://github.com/user-attachments/assets/13aee8df-ddfe-4137-a433-f37ad3f7c312)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:juniper}
 ```
 
 ### Melanistic Singetail
@@ -95,20 +117,19 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:red}
 ```
 
-### Singetail
-![image](https://github.com/user-attachments/assets/7d2be237-fe9b-45ad-a409-b733a75215bf)
-
-Spawn Command:
-```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:singetail}
-```
-
 ### Spotless
 ![image](https://github.com/user-attachments/assets/d09c63eb-0da2-40a7-a624-c16547e79aab)
 
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:spotless}
+```
+
+### Terrestris
+![terrestris](https://github.com/user-attachments/assets/b8e8dcca-76a9-464c-9b51-d659e4a88610)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:terrestris}
 ```
 
 ### Yellow
