@@ -23,11 +23,25 @@ The Nightmare is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Hookfang
+![hookfang](https://github.com/user-attachments/assets/57c4b8f6-7b4f-46e7-81eb-60f8eab09aeb)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hookfang}
+```
+
 ### Albino Nightmare
 ![image](https://github.com/user-attachments/assets/4c9276fa-aed5-4e4f-b458-abbc9ebb2eb2)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_nightmare}
+```
+
+### Aurorae
+![aurorae](https://github.com/user-attachments/assets/fff68d35-8c9e-4cf2-9e78-f0e1f6097ecb)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:aurorae}
 ```
 
 ### Batman
@@ -166,12 +180,11 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:high_honour}
 ```
 
-### Hookfang
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/e4690f4d-1ef1-4014-8b7b-2e5f194b9b2a)
+### Kruziikrel
+![kruziikrel](https://github.com/user-attachments/assets/841a9c74-a57c-415a-b1b1-5b8b0df7a0d1)
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hookfang}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:kruziikrel}
 ```
 
 ### Low Honour
@@ -188,11 +201,25 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_nightmare}
 ```
 
+### Meshi
+![meshi](https://github.com/user-attachments/assets/fce8d014-ca21-4e35-93a3-251cfc2dd22d)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:meshi}
+```
+
 ### Mint
 ![image](https://github.com/user-attachments/assets/a19dbb06-5ae0-4935-a620-ffe83ba11621)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mint}
+```
+
+### Mirmulnir
+![mirmulnir](https://github.com/user-attachments/assets/db00c415-10b0-49ec-b1c5-bf3e7647e7a8)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mirmulnir}
 ```
 
 ### Mountain
@@ -203,12 +230,26 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mountain}
 ```
 
+### Nahagliiv
+![nahagliiv](https://github.com/user-attachments/assets/a007c640-3c1d-42d9-8753-d4731d22a4f9)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:nahagliiv}
+```
+
 ### Rainbow
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/cb0b98af-3501-421f-824e-f2e4e0351a1f)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:rainbow}
+```
+
+### Relonikiv
+![relonikiv](https://github.com/user-attachments/assets/d7999a71-8f09-40f4-83ba-44f1b93cc19b)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:relonikiv}
 ```
 
 ### Roseblaze
@@ -237,6 +278,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:smokey}
+```
+
+### Spectra
+![spectra](https://github.com/user-attachments/assets/5994fda2-109c-48c9-a8af-9fc68393d984)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:spectra}
 ```
 
 ### Sunfyre
