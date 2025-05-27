@@ -28,6 +28,17 @@ The Night Fury is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Night Fury
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/761c6844-6e02-4b2e-b8d0-e4ad9ec89214)
+
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_alpha}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_tail}
+```
+
 ### Albino Night Fury
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/205c508c-d0ea-4cfd-9b89-274e6683c479)
@@ -76,17 +87,6 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_night_fury}
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_alpha_night_fury}
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:melanistic_tail_night_fury}
-```
-
-### Night Fury
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/761c6844-6e02-4b2e-b8d0-e4ad9ec89214)
-
-Spawn Commands:
-```
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury}
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_alpha}
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:night_fury_tail}
 ```
 
 ### Pink
