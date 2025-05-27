@@ -71,6 +71,13 @@ Spawn Commands:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common_alpha}
 ```
 
+### Deepsky
+![deepsky](https://github.com/user-attachments/assets/ad670248-10a8-4f2f-a9ed-f54356e55983)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:deepsky}
+```
+
 ### DG
 ![image](https://github.com/user-attachments/assets/7a06e107-541e-492b-98c1-61438c1ad694)
 Spawn Command:
@@ -118,6 +125,13 @@ Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:nikora_triple_stryke}
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:nikora_triple_stryke_alpha}
+```
+
+### Regnbue
+![regnbue](https://github.com/user-attachments/assets/1b95873f-602b-4a11-bad8-e8ffeab0c41e)
+Spawn Commands:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:regnbue}
 ```
 
 ### Rosethorn
