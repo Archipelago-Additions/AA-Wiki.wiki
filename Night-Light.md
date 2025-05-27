@@ -172,4 +172,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Mqze, Gecko, Ness, Dragontamer
+- Variants: ApprenticeNecromancer, Mqze, Ness, Dragontamer
