@@ -161,4 +161,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Mqze, Mako
+- Variants: ApprenticeNecromancer, Mqze, Mako, Dragontamer
