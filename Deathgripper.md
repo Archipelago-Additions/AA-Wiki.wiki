@@ -96,11 +96,11 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:eyeball}
 ```
 
-### Fenris Eviscereaper
+### Fenrir's Eviscereaper
 ![fenris eviscereaper](https://github.com/user-attachments/assets/546ca795-4dfe-4bc2-9305-019498d87d20)
 Spawn Command:
 ```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:fenris_eviscereaper}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:fenrirs_eviscereaper}
 ```
 
 ### Flamin' Hot
@@ -138,7 +138,7 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:inexorable_end}
 ```
 
-### leucistic Deathgripper
+### Leucistic Deathgripper
 ![Leu](https://github.com/user-attachments/assets/7010e549-c8d7-460a-b741-28625b8bee99)
 Spawn Command:
 ```
@@ -184,7 +184,7 @@ Spawn Command:
 ![sappheral](https://github.com/user-attachments/assets/1c313af2-266e-4a02-a526-8e43f0896503)
 Spawn Command:
 ```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:sapperal}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:sappheral}
 ```
 
 ### Scorch
@@ -194,11 +194,11 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:scorch}
 ```
 
-### Shepards Delight
-![shepards delight](https://github.com/user-attachments/assets/7b6f38bd-385c-47f4-9c51-bdeb591bad3b)
+### Shepherds Delight
+![shepherds delight](https://github.com/user-attachments/assets/7b6f38bd-385c-47f4-9c51-bdeb591bad3b)
 Spawn Command:
 ```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:shepards_delight}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:shepherds_delight}
 ```
 
 ### Snowy
