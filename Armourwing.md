@@ -65,7 +65,7 @@ Spawn Command:
 ```
 
 ### Dragonproof Dragon
-
+![dragonproof dragon](https://github.com/user-attachments/assets/7c7dfa6c-6377-447c-bba6-cfdb8dd66fc2)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dragonproof_dragon}
