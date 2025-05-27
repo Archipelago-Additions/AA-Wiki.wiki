@@ -21,6 +21,13 @@ The Scuttleclaw is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
+### Scuttleclaw
+![image](https://github.com/user-attachments/assets/53fd33e4-0bf3-472d-94aa-60236a71e9b3)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:scuttleclaw}
+```
+
 ### Albino Scuttleclaw
 ![image](https://github.com/user-attachments/assets/01d06f64-3d81-49a5-b884-59294863ed13)
 Spawn Command:
@@ -68,13 +75,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:orange}
-```
-
-### Scuttleclaw
-![image](https://github.com/user-attachments/assets/53fd33e4-0bf3-472d-94aa-60236a71e9b3)
-Spawn Command:
-```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:scuttleclaw}
 ```
 
 ### Skyfly
