@@ -153,5 +153,5 @@ Spawn Command:
 - Model changes: Mqze, Lycan
 - Texture: Mqze
 - Animations: Mqze
-- Variants: Mqze, Gecko
+- Variants: Mqze, Gecko, Mako
 - Variant Designs: AmiEpyk
