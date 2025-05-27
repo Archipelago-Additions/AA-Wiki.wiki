@@ -22,18 +22,18 @@ The Armourwing is on the Monstrous Nightmare base. Note that this page uses the 
 - No weapons or tools held
 
 ## Variants
-### Albino Armourwing
-![image](https://github.com/user-attachments/assets/467c5c18-2743-46b7-82ba-ddfc55052b2d)
-Spawn Command:
-```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_armorwing}
-```
-
 ### Armourwing
 ![image](https://github.com/user-attachments/assets/41c20dfb-8a31-4f32-9200-98b1dd2ed137)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:armorwing}
+```
+
+### Albino Armourwing
+![image](https://github.com/user-attachments/assets/467c5c18-2743-46b7-82ba-ddfc55052b2d)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_armorwing}
 ```
 
 ### Battlenaenae
@@ -64,6 +64,13 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:diamondback}
 ```
 
+### Dragonproof Dragon
+
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dragonproof_dragon}
+```
+
 ### Emerald Guardian
 ![image](https://github.com/user-attachments/assets/36aa88e1-970d-4c1f-8e43-307882fc778a)
 Spawn Command:
@@ -78,18 +85,18 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:goldrush}
 ```
 
-### Netherwing
-![image](https://github.com/user-attachments/assets/96720709-fe40-482d-99b3-810ba896e48d)
-Spawn Command:
-```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:netherwing}
-```
-
 ### Melanistic Armourwing
 ![image](https://github.com/user-attachments/assets/d2405686-09a0-450a-9f73-43a5e849d3e2)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_armorwing}
+```
+
+### Netherwing
+![image](https://github.com/user-attachments/assets/96720709-fe40-482d-99b3-810ba896e48d)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:netherwing}
 ```
 
 ## Credits:
