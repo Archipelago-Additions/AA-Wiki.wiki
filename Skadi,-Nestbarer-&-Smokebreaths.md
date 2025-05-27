@@ -1,5 +1,5 @@
 # Skadi, Nestbarer & Smokebreaths
-The Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
+Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
 
 ## Where to Find:
 ```
@@ -21,3 +21,4 @@ Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:skadi_and_dragons}
 ```
+_**NOTE: When summoned with the command, Skadi, Nestbarer & Smokebreaths will NOT have their boosted stats.**_
