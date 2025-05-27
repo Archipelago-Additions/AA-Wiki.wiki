@@ -61,6 +61,6 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Wolf-Fang](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Wolf%E2%80%90Fang)
 
 ### Dragon Rider Companions
--
--
+- [Hiccup & Toothless](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hiccup-&-Toothless)
+- [Skadi, Nestbarer & Smokebreaths](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skadi,-Nestbarer-&-Smokebreaths)
 
