@@ -71,6 +71,20 @@ Spawn Command:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:blue_ice}
 ```
 
+### Blue-Throat Wraith
+![bluethroatwraith](https://github.com/user-attachments/assets/710d8a33-fe1a-45e2-b092-7436ce05f4eb)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:bluethroat_wraith}
+```
+
+### Cari Wraith
+![cari_wraith](https://github.com/user-attachments/assets/5941716e-9056-4bac-8706-baf70154f55a)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:cari_wraith}
+```
+
 ### Frostfright's Big Bro
 ![frostfrights big bro](https://github.com/user-attachments/assets/c65ad56d-036f-4b78-8b30-959b1bb7d82f)
 
@@ -103,6 +117,13 @@ Spawn Command:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:icicle}
 ```
 
+### Jelloz
+![jelloz](https://github.com/user-attachments/assets/23d97cdf-9416-405d-ae07-0c8b0aed3099)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:jelloz}
+```
+
 ### Melanistic Snow Wraith
 ![melanistic snow wraith](https://github.com/user-attachments/assets/657d48ef-641f-4d3e-8078-7794f8d57b6b)
 
@@ -117,6 +138,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:mist_stalker}
+```
+
+### Puffin
+![puffin](https://github.com/user-attachments/assets/628881cc-834e-4a25-9e55-ef7ae56b4a43)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:puffin}
 ```
 
 ### Rise of Berk Snow Wraith
@@ -143,8 +171,15 @@ Spawn Command:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:titan_snow_wraith}
 ```
 
+### Wood Wraith
+![woodwraith](https://github.com/user-attachments/assets/cf6de0ed-b317-4571-a265-f4ac09898a92)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:wood_wraith}
+```
+
 ## Credits:
 - Model: Lycanwing
 - Texture: Lycanwing
 - Animations: Mqze
-- Variants: Gecko, MQZE
+- Variants: Gecko, MQZE, Mako
