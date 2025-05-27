@@ -2,8 +2,6 @@
 
 The Night Light is a base IoB dragon, listed here for completeness.
 
-## Spawn biomes: **Nil.**
-
 ## Breeding food:
 - Honeycomb
 - Sagefruit
