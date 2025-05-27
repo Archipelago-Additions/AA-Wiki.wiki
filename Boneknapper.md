@@ -23,18 +23,18 @@ The Boneknapper is on the Monstrous Nightmare base.
 - No weapons or tools held
 
 ## Variants
-### Albino Boneknapper
-![image](https://github.com/user-attachments/assets/6a089aec-e8b5-437b-8bd3-3e1e31f9bc9a)
-Spawn Command:
-```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_boneknapper}
-```
-
 ### Boneknapper
 ![image](https://github.com/user-attachments/assets/5c8c4529-1599-46d8-85ed-3fe1dd068712)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:boneknapper}
+```
+
+### Albino Boneknapper
+![image](https://github.com/user-attachments/assets/6a089aec-e8b5-437b-8bd3-3e1e31f9bc9a)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_boneknapper}
 ```
 
 ### Cryptbone
