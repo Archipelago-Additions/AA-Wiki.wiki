@@ -167,6 +167,7 @@ Spawn Commands:
 Spawn Commands:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:tigress}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:tigress_alpha}
 ```
 
 ## Credits:
