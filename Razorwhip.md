@@ -167,5 +167,5 @@ Spawn Command:
 - Model Changes: Gecko, Lycan
 - Texture: SomeGuy
 - Animations: Mqze
-- Variants: Gecko, Someguy
+- Variants: Gecko, Someguy, Sakura
 - Variant Designs: AmiEpyk
