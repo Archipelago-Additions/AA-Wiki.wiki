@@ -21,6 +21,13 @@ The Galeslash is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Variants
+### Deathly Galeslash
+![image](https://github.com/user-attachments/assets/6b2109fb-54e8-42b8-8036-8c28e1f3165e)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:deathly_galeslash}
+```
+
 ### Albino Galeslash
 ![image](https://github.com/user-attachments/assets/c3b4c3a8-61bd-4c34-8048-837e6177eb92)
 Spawn Command:
@@ -54,13 +61,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:copsekeep}
-```
-
-### Deathly Galeslash
-![image](https://github.com/user-attachments/assets/6b2109fb-54e8-42b8-8036-8c28e1f3165e)
-Spawn Command:
-```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:deathly_galeslash}
 ```
 
 ### Fog Stalker
