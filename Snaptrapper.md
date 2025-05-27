@@ -51,6 +51,13 @@ Spawn Command:
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:cocotrapper}
 ```
 
+### Grand Maw
+![grand_maw](https://github.com/user-attachments/assets/08a5ab53-1456-4b42-90f4-eefac3d324b8)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:grand_maw}
+```
+
 ### Kalanchoe
 ![image](https://github.com/user-attachments/assets/91f016a8-44c0-40e8-a7c9-5759957d6299)
 Spawn Command:
