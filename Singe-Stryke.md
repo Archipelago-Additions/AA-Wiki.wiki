@@ -21,6 +21,13 @@ The Singe Stryke is on the Triple Stryke base.
 - Violence
 
 ## Variants
+### Singe Stryke
+![image](https://github.com/user-attachments/assets/9c5c35bd-15db-47f3-8694-6b38b06d4386)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:singe_stryke}
+```
+
 ### Albino Singe Stryke
 ![image](https://github.com/user-attachments/assets/189aa1a3-5500-4904-a6cd-4d39757da432)
 Spawn Command:
@@ -75,13 +82,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:nochroma}
-```
-
-### Singe Stryke
-![image](https://github.com/user-attachments/assets/9c5c35bd-15db-47f3-8694-6b38b06d4386)
-Spawn Command:
-```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:singe_stryke}
 ```
 
 ### Snowcap Stryke
