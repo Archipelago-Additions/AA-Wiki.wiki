@@ -337,4 +337,4 @@ Spawn Command:
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
 - Variants: ApprenticeNecromancer, Gecko, Sakura
-- Variant Designs: DragoFRN, GrayDoesntExist
+- Variant Designs: DragoFRN, GrayDoesntExist, Dragontamer
