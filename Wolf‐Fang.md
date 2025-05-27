@@ -47,6 +47,13 @@ Spawn Command:
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:browntan_wolf_fang}
 ```
 
+### Bolteater
+![bolteater](https://github.com/user-attachments/assets/87128528-07f0-4d14-914b-8956f0b5286e)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:bolteater}
+```
+
 ### Chesnut Wolf-Fang
 ![image](https://github.com/user-attachments/assets/e8bfca15-089b-4c80-a12e-b8ada79e1d44)
 Spawn Command:
@@ -68,6 +75,13 @@ Spawn Command:
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:desert_wolf_fang}
 ```
 
+### Golden Wolflord
+![golden_wolflord](https://github.com/user-attachments/assets/5cf85be0-ec20-4562-8704-4c3d6b31c32b)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:golden_wolflord}
+```
+
 ### Green-Brown Wolf-Fang
 ![image](https://github.com/user-attachments/assets/17da753d-08e3-43c7-817f-98064ffee230)
 Spawn Command:
@@ -80,6 +94,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:grey_wolf_fang}
+```
+
+### Lupus Boreas
+![lupus_boreas](https://github.com/user-attachments/assets/5c5fdec2-03de-4b0a-a437-465cf74da0a8)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:lupus_boreas}
 ```
 
 ### Melanistic Wolf-Fang
@@ -103,11 +124,32 @@ Spawn Command:
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:purplered_wolf_fang}
 ```
 
+### Rimebiter
+![rimebiter](https://github.com/user-attachments/assets/8ba92eb1-ee11-477d-a4cc-7b79d6b1b6a4)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:rimebiter}
+```
+
+### Rockfond Rifthound
+![rockfond_rifthound](https://github.com/user-attachments/assets/7ce26f83-8ea9-4f68-b12b-f3750b49e18d)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:rockfond_rifthound}
+```
+
 ### Rusty Wolf-Fang
 ![image](https://github.com/user-attachments/assets/49bdc93d-0283-4989-9cd7-c6a8ad54e8a9)
 Spawn Command:
 ```
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:rusty_wolf_fang}
+```
+
+### Thundercraven Rifthound
+![thundercraven_rifthound](https://github.com/user-attachments/assets/af6a0def-3bd6-4d6c-96ec-b4fd682f329d)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:thundercraven_rifthound}
 ```
 
 ### Turquoise Wolf-Fang
