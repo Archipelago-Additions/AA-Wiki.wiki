@@ -24,6 +24,13 @@ The Zippleback is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Barf & Belch
+![barf_n_belch](https://github.com/user-attachments/assets/e0dce5df-024f-4ebb-8cf4-cb5c99e00323)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:barf_n_belch}
+```
+
 ### Albino Zippleback
 ![image](https://github.com/user-attachments/assets/a653ffc1-eb0c-40e5-b750-f4dc14fe27e4)
 Spawn Command:
@@ -59,6 +66,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:gilded_zippleback}
+```
+
+### Glitter & Light
+![glitter_n_light](https://github.com/user-attachments/assets/d69b5bba-ec56-44f8-93f2-5923ab82894d)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:glitter_n_light}
 ```
 
 ### Hamfeist
