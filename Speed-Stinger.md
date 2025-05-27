@@ -18,6 +18,22 @@ Nil. Structure spawning only.
 - Must be a baby
 
 ## Variants
+### Speed Stinger
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/12997621-9734-43bb-8a87-e10acc3f1559)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:speed_stinger}
+```
+
+### Speed Stinger Leader
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/cb27af86-2277-4bfe-b98c-c6bc3235a166)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:speed_stinger_leader}
+```
+
 ### Albino Speed Stinger
 ![image](https://github.com/user-attachments/assets/b8f5aad5-3eee-41a2-93b6-c34d723ee0fa)
 Spawn Command:
@@ -83,6 +99,13 @@ Spawn Command:
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:ghost}
 ```
 
+### Hallucination
+![hallucination](https://github.com/user-attachments/assets/1bec1ff8-ff7b-4f09-beb2-0e1a1bbc9c5b)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:hallucination}
+```
+
 ### Ice Breaker
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/cce0f94e-6087-4bc3-9302-92422a5827c2)
@@ -132,22 +155,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:red}
-```
-
-### Speed Stinger
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/12997621-9734-43bb-8a87-e10acc3f1559)
-Spawn Command:
-```
-/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:speed_stinger}
-```
-
-### Speed Stinger Leader
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/cb27af86-2277-4bfe-b98c-c6bc3235a166)
-Spawn Command:
-```
-/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:speed_stinger_leader}
 ```
 
 ### Sweet Sting
