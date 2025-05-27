@@ -22,6 +22,22 @@ The Sandwraith is on the Light Fury base.
 - No weapons or tools held
 
 ## Variants
+### Sandwraith
+**This variant was designed by AmiEpyk.**
+![image](https://github.com/user-attachments/assets/4f579f62-9008-493d-9542-1ba6f1ddbdf3)
+
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:sandwraith}
+```
+
+### Alberto
+![alberto](https://github.com/user-attachments/assets/51062109-5fbb-43cb-8efc-3e7c08e3c3ec)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:alberto}
+```
+
 ### Albino Sandwraith
 ![image](https://github.com/user-attachments/assets/859480f0-4a8a-4975-9882-cd3b8871bb4e)
 
@@ -39,6 +55,13 @@ Spawn Command:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:amber}
 ```
 
+### Chroma
+![chroma](https://github.com/user-attachments/assets/d30fe2d4-a9fa-4513-a3c2-995b520ac6b6)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:chroma}
+```
+
 ### Cynder
 **This variant was designed by AmiEpyk.**
 ![image](https://github.com/user-attachments/assets/6dfb99cf-e25a-4248-a005-989aa1e21ec3)
@@ -46,6 +69,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:cynder}
+```
+
+### Desert
+![desert](https://github.com/user-attachments/assets/ac4a48c9-4ef3-49e5-ab72-f7cffd6d5a63)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:desert}
 ```
 
 ### Dune
@@ -62,6 +92,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:haili}
+```
+
+### Luca
+![luca](https://github.com/user-attachments/assets/e79bc262-290a-4dbc-90c5-0ca5a7c7d5fb)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:luca}
 ```
 
 ### Melanistic Sandwraith
@@ -96,13 +133,11 @@ Spawn Command:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:pie}
 ```
 
-### Sandwraith
-**This variant was designed by AmiEpyk.**
-![image](https://github.com/user-attachments/assets/4f579f62-9008-493d-9542-1ba6f1ddbdf3)
-
+### Rhodeia
+![rhodeia](https://github.com/user-attachments/assets/fd58478b-86a7-499d-a189-119733babbfd)
 Spawn Command:
 ```
-/summon isleofberk:light_fury ~ ~ ~ {VariantName:sandwraith}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:rhodeia}
 ```
 
 ### Seafoam
