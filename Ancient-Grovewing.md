@@ -123,4 +123,4 @@ Spawn Command:
 - Rigging: Sakura
 - Texture: Chrys
 - Animations: Sakura
-- Variants: Mako
+- Variants: Mako, Gecko
