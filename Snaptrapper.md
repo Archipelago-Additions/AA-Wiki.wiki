@@ -107,5 +107,5 @@ Spawn Command:
 - Model Edits: Immersed, Lycan
 - Texture: Lycan
 - Animations: Mqze
-- Variants: Gecko, Sakura
+- Variants: Gecko, Sakura, Mako
 - Variant Designs: AmiEpyk
