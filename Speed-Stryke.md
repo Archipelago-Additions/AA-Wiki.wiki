@@ -115,6 +115,15 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:oceanus}
 ```
 
+### Scorpian
+![scorpian](https://github.com/user-attachments/assets/ebe150a7-2309-4951-a23a-6e2735911426)
+![alpha_scorpian](https://github.com/user-attachments/assets/8f4d6f88-df02-4fbb-b9de-a18e36c94028)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:scorpian}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:alpha_scorpian}
+```
+
 ### Soulrunner
 ![image](https://github.com/user-attachments/assets/b75edcdd-b063-44f1-a4c0-bbe73a661c72)
 ![image](https://github.com/user-attachments/assets/c7d8c224-4e06-4f75-ab51-884a3528d7b8)
