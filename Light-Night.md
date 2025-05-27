@@ -31,6 +31,7 @@ Spawn Commands:
 Spawn Command:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:curls}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:curls_alpha}
 ```
 
 ### Dawn
