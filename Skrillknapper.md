@@ -22,6 +22,13 @@ The Skrillknapper is on the Skrill base.
 - Violence
 
 ## Variants
+### Skrillknapper
+![image](https://github.com/user-attachments/assets/f86feeb5-6925-4670-9c5a-4339e6b9bfcd)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:skrillknapper}
+```
+
 ### Albino Skrillknapper
 ![image](https://github.com/user-attachments/assets/b1efa7d0-0c2b-4af4-a011-e30f22641fe6)
 Spawn Command:
@@ -76,13 +83,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:skrill ~ ~ ~ {VariantName:prismatic}
-```
-
-### Skrillknapper
-![image](https://github.com/user-attachments/assets/f86feeb5-6925-4670-9c5a-4339e6b9bfcd)
-Spawn Command:
-```
-/summon isleofberk:skrill ~ ~ ~ {VariantName:skrillknapper}
 ```
 
 ### Soulknapper
