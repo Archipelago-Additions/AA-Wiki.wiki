@@ -20,6 +20,13 @@ The Magma Breather is on the Gronckle base.
 - No weapons or tools held
 
 ## Variants
+### Magma Breather
+![image](https://github.com/user-attachments/assets/204e918f-78fd-4875-a44d-2c7d2709c5df)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:magma_breather}
+```
+
 ### Albino Magma Breather
 ![image](https://github.com/user-attachments/assets/2ab29392-b995-4b2a-998e-05f6de9869e6)
 Spawn Command:
@@ -32,13 +39,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:butterball}
-```
-
-### Magma Breather
-![image](https://github.com/user-attachments/assets/204e918f-78fd-4875-a44d-2c7d2709c5df)
-Spawn Command:
-```
-/summon isleofberk:gronckle ~ ~ ~ {VariantName:magma_breather}
 ```
 
 ### Melanistic Magma Breather
