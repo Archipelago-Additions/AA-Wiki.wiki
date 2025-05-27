@@ -138,4 +138,4 @@ Spawn Command:
 - Rigging: Lycan
 - Texture: Will
 - Animations: Mqze
-- Variants: Gecko, Will
+- Variants: Gecko, Will, Sakura
