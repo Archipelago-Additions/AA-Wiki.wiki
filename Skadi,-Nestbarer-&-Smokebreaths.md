@@ -1,5 +1,5 @@
-# Armourwing
-The Armourwing is on the Monstrous Nightmare base. Note that this page uses the old base texture, as it is out of date and not yet updated.
+# Skadi, Nestbarer & Smokebreaths
+The Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
 
 ## Where to Find:
 ```
