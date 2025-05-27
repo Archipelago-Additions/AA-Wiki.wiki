@@ -22,6 +22,14 @@ The Skrill is a base IoB dragon, listed here for completeness.
 - Violence
 
 ## Variants
+### Skrill
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/5fc1ad01-684e-4aba-a9c0-9ba6aa90859b)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:skrill}
+```
+
 ### Albino Skrill
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/5b6e1e84-8071-4a1c-9c20-4637897ae756)
@@ -118,14 +126,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:skrill ~ ~ ~ {VariantName:pickle}
-```
-
-### Skrill
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/5fc1ad01-684e-4aba-a9c0-9ba6aa90859b)
-Spawn Command:
-```
-/summon isleofberk:skrill ~ ~ ~ {VariantName:skrill}
 ```
 
 ### Spark
