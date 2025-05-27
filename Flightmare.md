@@ -21,6 +21,13 @@ The Flightmare is on the Light Fury base.
 - No weapons or tools held
 
 ## Variants
+### Flightmare
+![image](https://github.com/user-attachments/assets/7ef97aad-9f0c-4af4-bd7e-ea4409af5770)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:flightmare}
+```
+
 ### Albino Flightmare
 ![image](https://github.com/user-attachments/assets/fcc129d3-963e-4e74-ae77-35d399b81bb5)
 Spawn Command:
@@ -47,13 +54,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:flaredawn}
-```
-
-### Flightmare
-![image](https://github.com/user-attachments/assets/7ef97aad-9f0c-4af4-bd7e-ea4409af5770)
-Spawn Command:
-```
-/summon isleofberk:light_fury ~ ~ ~ {VariantName:flightmare}
 ```
 
 ### Jewel
