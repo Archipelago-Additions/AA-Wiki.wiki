@@ -182,4 +182,4 @@ Spawn Command:
 - Model: Lycanwing
 - Texture: Lycanwing
 - Animations: Mqze
-- Variants: Gecko, MQZE, Mako
+- Variants: Gecko, MQZE, Mako, Dragontamer
