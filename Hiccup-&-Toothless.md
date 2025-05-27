@@ -1,6 +1,11 @@
 # Hiccup & Toothless
 Hiccup & Toothless is on the Night Fury base.
 
+## Stats
+- **Health:** 100 (50 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 8 (4 Hearts)
+
 ## Where to Find:
 ```
     "archipelagoadditions:dragon_hunter_flag_ship"
