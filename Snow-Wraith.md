@@ -17,6 +17,10 @@ The Snow Wraith is on the Night Fury base.
 - Raw Salmon
 - Raw Cod
 - Tropical Fish
+### Additional taming requirements:
+- Night Vision effect
+- No armour worn
+- No weapons or tools held
 
 ## Variants
 ### Snow Wraith
