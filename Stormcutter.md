@@ -60,6 +60,7 @@ Spawn Command:
 
 ### Black Barn Owl
 ![image](https://github.com/user-attachments/assets/bdc76677-90d2-4c42-9a1c-92575accdd33)
+
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:black_barn_owl}
