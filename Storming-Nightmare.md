@@ -22,6 +22,13 @@ The Storming Nightmare is on the Monstrous Nightmare base.
 - No weapons or tools held
 
 ## Variants
+### Storming Hookfang
+![image](https://github.com/user-attachments/assets/253f251c-813c-4931-83f8-ebf3d39aef27)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:storming_hookfang}
+```
+
 ### Albino Storming Nightmare
 ![image](https://github.com/user-attachments/assets/b7d5bfca-93de-4d61-bae6-d105cf5cc4ac)
 Spawn Command:
@@ -34,6 +41,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:atlantic}
+```
+
+### Bad Weather
+![bad_weather](https://github.com/user-attachments/assets/fb558e25-387e-4bf6-a530-02d6f893b14f)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:bad_weather}
 ```
 
 ### Greenwind Storm
@@ -62,13 +76,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:pixel}
-```
-
-### Storming Hookfang
-![image](https://github.com/user-attachments/assets/253f251c-813c-4931-83f8-ebf3d39aef27)
-Spawn Command:
-```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:storming_hookfang}
 ```
 
 ### Tempest
