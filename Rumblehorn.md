@@ -20,6 +20,13 @@ The Rumblehorn is on the Gronckle base.
 - No weapons or tools held
 
 ## Variants
+### Skullcrusher
+![skullcrusher](https://github.com/user-attachments/assets/d1bcd7b8-a31f-4da1-a8ea-6a54691ec543)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:skullcrusher}
+```
+
 ### Albino Rumblehorn
 ![albino rumblehorn](https://github.com/user-attachments/assets/053b4dd8-aea0-4ec6-992b-91d86853d1d1)
 Spawn Command:
@@ -76,13 +83,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:purplehorn}
-```
-
-### Skullcrusher
-![skullcrusher](https://github.com/user-attachments/assets/d1bcd7b8-a31f-4da1-a8ea-6a54691ec543)
-Spawn Command:
-```
-/summon isleofberk:gronckle ~ ~ ~ {VariantName:skullcrusher}
 ```
 
 ### Snowcap
