@@ -139,6 +139,7 @@ Spawn Commands:
 Spawn Command:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:spot_belly}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:spot_belly_alpha}
 ```
 
 ### Star-Runner
