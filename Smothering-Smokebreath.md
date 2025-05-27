@@ -22,98 +22,105 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 
 ## Variants
 ### Smokebreath
-![image](https://github.com/user-attachments/assets/cfd10a85-83da-4423-bc8d-2706b8023980)
+![smokebreath](https://github.com/user-attachments/assets/bbd0c556-1a41-4418-abd3-891470963995)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:smokebreath}
 ```
 
 ### Albino Smokebreath
-![image](https://github.com/user-attachments/assets/098331d9-a3f0-42b7-abb3-0830011efe2b)
+![albino](https://github.com/user-attachments/assets/3070a987-4288-4240-9ab9-bbf8aec02e25)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:albino_smokebreath}
 ```
 
 ### Bushsmoker
-![image](https://github.com/user-attachments/assets/a6f0ac2f-d411-44dd-915e-029e2d9f6514)
+![bushsmoker](https://github.com/user-attachments/assets/18def045-8c44-4a03-9afd-f299ed693614)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:bushsmoker}
 ```
 
+### Creamberry
+![creamberry](https://github.com/user-attachments/assets/ec66b81c-6f09-45a0-b585-07adfc449455)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:creamberry}
+```
+
 ### Glittersmoke
-![image](https://github.com/user-attachments/assets/afd54a9b-f1ae-4bb9-b60c-fc1499bad33d)
+![glittersmoke](https://github.com/user-attachments/assets/f35d5f78-fe1a-4f6a-b4d3-434633087442)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:glittersmoke}
 ```
 
 ### Goldrush
-![image](https://github.com/user-attachments/assets/6333c559-cde1-45ea-8379-5de415c7fd3c)
+![goldrush](https://github.com/user-attachments/assets/d4eed6a5-2472-482a-ab26-087217488c12)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:goldrush}
 ```
 
 ### Huginn
-![image](https://github.com/user-attachments/assets/95837b3a-9645-4436-ad40-713a3ff162b0)
+![huginn](https://github.com/user-attachments/assets/78550b16-693e-45c7-b6b9-bbd6dc8b6a92)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:huginn}
 ```
 
 ### Hullchewer
-![image](https://github.com/user-attachments/assets/4b8aa7ee-89b9-481e-85e0-ce91ebbebb33)
+![hullchewer](https://github.com/user-attachments/assets/e27d7038-d4fa-4150-bc51-2a5982bca742)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:hullchewer}
 ```
 
 ### Juletre
-![image](https://github.com/user-attachments/assets/b45cb364-5a17-4316-8c72-190956b2b195)
+![juletre](https://github.com/user-attachments/assets/09b22241-a6f2-4a15-9bf5-79139e4c748d)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:juletre}
 ```
 
 ### Lady Glamourwing
-![image](https://github.com/user-attachments/assets/86becb7f-3ce1-43d3-924a-9f73858fa97e)
+![glamourwing](https://github.com/user-attachments/assets/0a31fa74-5c3c-42db-885f-bbc1cc7bc554)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:glamourwing}
 ```
 
 ### Magmabreath
-![image](https://github.com/user-attachments/assets/ca50ea70-5335-4d80-8943-fae4d6478833)
+![magma](https://github.com/user-attachments/assets/d3236f13-912d-4b6a-965f-94f6c50fa673)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:magmabreath}
 ```
 
 ### Melanistic Smokebreath
-![image](https://github.com/user-attachments/assets/b6e5b1a7-de7e-4fe2-8485-898df918c236)
+![melan](https://github.com/user-attachments/assets/f2365520-c59b-4b7c-8001-355b8ae2240c)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:melanistic_smoke}
 ```
 
 ### Metal Meddler
-![image](https://github.com/user-attachments/assets/4d51f7ba-28a9-408c-8d4c-d6a8fd21e8d2)
+![metal_meddler](https://github.com/user-attachments/assets/c80bf7f8-044b-4939-aad6-f887f7cdf3ce)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:metal_meddler}
 ```
 
 ### Muninn
-![image](https://github.com/user-attachments/assets/10e1c74f-26fa-4d75-ae5f-1c768f644eb5)
+![muninn](https://github.com/user-attachments/assets/9cd79070-10ae-437f-9f91-07ddc092c451)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:muninn}
 ```
 
 ### Smoked BBQ
-![image](https://github.com/user-attachments/assets/78a2898a-7b13-4a62-aaf7-4109f25c6f66)
+![smokedbbq](https://github.com/user-attachments/assets/cc12bf06-b47e-44b7-8654-87d3bb01f793)
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:smokedbbq}
