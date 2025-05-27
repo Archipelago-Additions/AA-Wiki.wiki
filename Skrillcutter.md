@@ -21,11 +21,32 @@ The Skrillcutter is on the Skrill base.
 - Violence
 
 ## Variants
+### Skrillcutter
+![image](https://github.com/user-attachments/assets/f73efb83-3e60-45d8-9a6a-112ad571a181)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:skrillcutter}
+```
+
 ### Albino Skrillcutter
 ![image](https://github.com/user-attachments/assets/01f3f0db-03ed-431c-a3f6-958dad867b4c)
 Spawn Command:
 ```
 /summon isleofberk:skrill ~ ~ ~ {VariantName:albino_skrillcutter}
+```
+
+### Avocado
+![avocado](https://github.com/user-attachments/assets/a6208c38-5e94-457f-933d-f3117bef59e5)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:avocado}
+```
+
+### Citrea
+![citrea](https://github.com/user-attachments/assets/dc24a0cf-273f-492a-b3bc-6c884e5d491d)
+Spawn Command:
+```
+/summon isleofberk:skrill ~ ~ ~ {VariantName:citrea}
 ```
 
 ### Lavender
@@ -63,11 +84,11 @@ Spawn Command:
 /summon isleofberk:skrill ~ ~ ~ {VariantName:sharkcutter}
 ```
 
-### Skrillcutter
-![image](https://github.com/user-attachments/assets/f73efb83-3e60-45d8-9a6a-112ad571a181)
+### Stormbow
+![stormbow](https://github.com/user-attachments/assets/0038e3d3-cdc8-4b08-a372-b2c24d4131c1)
 Spawn Command:
 ```
-/summon isleofberk:skrill ~ ~ ~ {VariantName:skrillcutter}
+/summon isleofberk:skrill ~ ~ ~ {VariantName:stormbow}
 ```
 
 ### Stormskriller
