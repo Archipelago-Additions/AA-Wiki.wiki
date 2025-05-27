@@ -61,6 +61,13 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:karma_tail}
 ```
 
+### Lumora
+![lumora](https://github.com/user-attachments/assets/f3ab38d9-6d1f-4eb6-b31a-ecea37e1fead)
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:lumora}
+```
+
 ### Melanistic Night Fury
 ![image](https://github.com/user-attachments/assets/297db9f0-e6bd-4b8c-8b68-40ff26f0c52b)
 
@@ -101,6 +108,20 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:sentinel_tail}
 ```
 
+### Starchaser
+![starchaser](https://github.com/user-attachments/assets/59bee82a-3512-4508-b2a3-9c603e72ac11)
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:starchaser}
+```
+
+### Starlit
+![starlit](https://github.com/user-attachments/assets/1a4d3f89-fc7e-45a4-8547-9d8c3c7952bc)
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:starlit}
+```
+
 ### Svartr
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/ea2e4581-1427-4372-a66e-0c154539b050)
@@ -122,8 +143,22 @@ Spawn Commands:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:toothless_alpha}
 ```
 
+### Venus
+![venus](https://github.com/user-attachments/assets/3a80bfcf-5842-4cf7-8f62-b2e5755ec8b0)
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:venus}
+```
+
+### Xiao
+![xiao](https://github.com/user-attachments/assets/064250fb-2e94-48b0-a783-a8104ae65a17)
+Spawn Commands:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:xiao}
+```
+
 ## Credits:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Mqze
+- Variants: ApprenticeNecromancer, Mqze, Mako
