@@ -56,6 +56,20 @@ Spawn Command:
 /summon isleofberk:gronckle ~ ~ ~ {VariantName:bumble_rumble}
 ```
 
+### Emerald
+![emerald](https://github.com/user-attachments/assets/8c8d5614-44e4-4691-992b-ce7d5c483fc5)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:emerald}
+```
+
+### Junebug
+![junebug](https://github.com/user-attachments/assets/d8da3b9c-48ff-456b-820e-0c0c327525d5)
+Spawn Command:
+```
+/summon isleofberk:gronckle ~ ~ ~ {VariantName:junebug}
+```
+
 ### Melanistic Rumblehorn
 ![melanistic rumblehorn](https://github.com/user-attachments/assets/a6baa7b5-8c58-4f3d-bf47-2df47e29ee0a)
 Spawn Command:
