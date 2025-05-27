@@ -100,6 +100,7 @@ Spawn Commands:
 Spawn Command:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:sentingaldr}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:sentingaldr_alpha}
 ```
 
 ### Shimmer
