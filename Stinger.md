@@ -116,6 +116,13 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:frog}
 ```
 
+### Furnace Shell Mountain Weasel
+![furnace_shell_mountain_weasel](https://github.com/user-attachments/assets/b7f6074a-3c2c-4e7d-ac26-b96a7ef7fcc3)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:furnace_shell_mountain_weasel}
+```
+
 ### Giga
 ![image](https://github.com/user-attachments/assets/e011e6cd-092a-4fda-9487-82d9aa719712)
 Spawn Command:
@@ -202,6 +209,13 @@ Spawn Command:
 /summon isleofberk:stinger ~ ~ ~ {VariantName:melanistic_stinger}
 ```
 
+### Old Belle
+![old_belle](https://github.com/user-attachments/assets/14cc6b8e-4fb3-4683-bbc7-add86b588a56)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:old_belle}
+```
+
 ### Qianblue
 ![image](https://github.com/user-attachments/assets/c8e37dd6-92a7-402b-a7b9-5405d7be503e)
 Spawn Command:
@@ -221,6 +235,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:stinger ~ ~ ~ {VariantName:rexy}
+```
+
+### RGB
+![rgb](https://github.com/user-attachments/assets/4ffae4e7-2c4c-4406-84bb-91803784c19c)
+Spawn Command:
+```
+/summon isleofberk:stinger ~ ~ ~ {VariantName:rgb}
 ```
 
 ### Sandscorcher
