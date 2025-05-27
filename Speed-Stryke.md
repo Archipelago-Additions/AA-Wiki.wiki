@@ -25,6 +25,15 @@ pending
 - Must be a baby
 
 ## Variants
+### Speed Stryke
+![image](https://github.com/user-attachments/assets/e596eb6f-152c-48fb-b9ec-76300fc68c5b)
+![image](https://github.com/user-attachments/assets/43777ee8-8d15-4500-bbfb-63f7b7f0eefc)
+Spawn Command:
+```
+/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:speed_stryke}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:alpha_speed_stryke}
+```
+
 ### Albino Speed Stryke
 ![image](https://github.com/user-attachments/assets/94d8434a-4793-4604-9acd-b60301eefa9c)
 ![image](https://github.com/user-attachments/assets/587117d2-76e8-4ef6-99fc-24ab440448d4)
@@ -113,15 +122,6 @@ Spawn Command:
 ```
 /summon isleofberk:speed_stinger ~ ~ ~ {VariantName:soulrunner}
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:alpha_soulrunner}
-```
-
-### Speed Stryke
-![image](https://github.com/user-attachments/assets/e596eb6f-152c-48fb-b9ec-76300fc68c5b)
-![image](https://github.com/user-attachments/assets/43777ee8-8d15-4500-bbfb-63f7b7f0eefc)
-Spawn Command:
-```
-/summon isleofberk:speed_stinger ~ ~ ~ {VariantName:speed_stryke}
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:alpha_speed_stryke}
 ```
 
 ### White Stripes
