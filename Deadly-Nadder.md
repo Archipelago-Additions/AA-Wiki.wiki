@@ -25,6 +25,14 @@ The Nadder is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Deadly Nadder
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/caed3b87-cb24-45b4-b46c-18253e2c39ab)
+Spawn Command:
+```
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:deadly_nadder}
+```
+
 ### Albino Nadder
 ![image](https://github.com/user-attachments/assets/8a8de118-a3be-41c4-90a2-7365ae57619b)
 Spawn Command:
@@ -55,12 +63,11 @@ Spawn Command:
 /summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:cane}
 ```
 
-### Deadly Nadder
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/caed3b87-cb24-45b4-b46c-18253e2c39ab)
+### Dippedberry
+![dippedberry](https://github.com/user-attachments/assets/e7689a77-1cdd-41bb-8b56-f34af00111b8)
 Spawn Command:
 ```
-/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:deadly_nadder}
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:dippedberry}
 ```
 
 ### Flystorm
