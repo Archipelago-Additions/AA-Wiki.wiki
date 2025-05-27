@@ -23,11 +23,32 @@ The Stormcutter is on the Monstrous Nightmare base.
 - No weapons or tools held
 
 ## Variants
+### Stormcutter
+![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:stormcutter}
+```
+
 ### Albino Stormcutter
 ![image](https://github.com/user-attachments/assets/aa50fb04-8e4a-43f3-8379-dee23a0039de)
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_stormcutter}
+```
+
+### Aurora
+![aurora](https://github.com/user-attachments/assets/9413fc03-28b2-4296-a0e1-98a37b6b877f)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:aurora}
+```
+
+### Bananastorm
+![bananastorm](https://github.com/user-attachments/assets/8df9b74f-f0d6-4411-919e-a250b52ea553)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:bananastorm}
 ```
 
 ### Barn Owl
@@ -84,6 +105,13 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dimflight}
 ```
 
+### Dvalin
+![dvalin](https://github.com/user-attachments/assets/c4ee811e-809e-45c7-952f-08e2ec69a733)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:dvalin}
+```
+
 ### Gloomleer
 ![image](https://github.com/user-attachments/assets/01a0ea74-517b-4bb0-a742-f7ca29a4f2db)
 
@@ -109,6 +137,13 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:hurribane}
 ```
 
+### Icestorm
+![icestorm](https://github.com/user-attachments/assets/80a01939-f1fe-408e-bf25-06b41d2e4446)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:icestorm}
+```
+
 ### Melanistic Stormcutter
 ![image](https://github.com/user-attachments/assets/c503a7c5-bb44-4600-ad5e-df97f8ae8bee)
 
@@ -126,12 +161,33 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:owlhoot}
 ```
 
+### Rebel
+![rebel](https://github.com/user-attachments/assets/07d1ebff-a589-4836-ba31-38077c19d0c3)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:rebel}
+```
+
 ### Red Dragon
 ![image](https://github.com/user-attachments/assets/39dba616-d70f-40cc-8b9a-d7ae82886d8c)
 
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:red_dragon}
+```
+
+### Resistance
+![resistance](https://github.com/user-attachments/assets/4f73c26c-77ef-42d4-967c-32abe25ab25f)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:resistance}
+```
+
+### Rogue
+![rogue](https://github.com/user-attachments/assets/e7cc40fa-e55d-49aa-92da-9b0e810b453c)
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:rogue}
 ```
 
 ### Serene Stormcutter
@@ -148,14 +204,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:snowy_owl}
-```
-
-### Stormcutter
-![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
-
-Spawn Command:
-```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:stormcutter}
 ```
 
 ### Tempestuous Scalestrom
