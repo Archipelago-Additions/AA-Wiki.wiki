@@ -95,4 +95,4 @@ Spawn Command:
 - Model changes: Lycan
 - Texture: Will
 - Animations: Mqze
-- Variants: Gecko, Lycan
+- Variants: Gecko, Lycan, Sakura
