@@ -70,6 +70,13 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:melanistic_singe_stryke}
 ```
 
+### Nochroma
+![nochroma](https://github.com/user-attachments/assets/b6ef5ab8-dfbf-4616-86b9-16d602338d19)
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:nochroma}
+```
+
 ### Singe Stryke
 ![image](https://github.com/user-attachments/assets/9c5c35bd-15db-47f3-8694-6b38b06d4386)
 Spawn Command:
