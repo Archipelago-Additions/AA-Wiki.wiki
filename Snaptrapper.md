@@ -23,6 +23,13 @@ The Snaptrapper is on the Zippleback base.
 - No weapons or tools held
 
 ## Variants
+### Snaptrapper
+![image](https://github.com/user-attachments/assets/dba226f4-6c6c-4b5e-a1d6-aae3ae709e05)
+Spawn Command:
+```
+/summon isleofberk:zippleback ~ ~ ~ {VariantName:snaptrapper}
+```
+
 ### Albino Snaptrapper
 ![image](https://github.com/user-attachments/assets/5984d39a-3b01-47fd-b408-05fcca934c91)
 Spawn Command:
@@ -86,13 +93,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:zippleback ~ ~ ~ {VariantName:palm}
-```
-
-### Snaptrapper
-![image](https://github.com/user-attachments/assets/dba226f4-6c6c-4b5e-a1d6-aae3ae709e05)
-Spawn Command:
-```
-/summon isleofberk:zippleback ~ ~ ~ {VariantName:snaptrapper}
 ```
 
 ## Credits:
