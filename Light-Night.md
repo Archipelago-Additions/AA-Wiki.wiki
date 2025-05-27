@@ -156,6 +156,7 @@ Spawn Commands:
 Spawn Command:
 ```
 /summon isleofberk:night_light ~ ~ ~ {VariantName:valentine}
+/summon isleofberk:night_light ~ ~ ~ {VariantName:valentine_alpha}
 ```
 
 ### Wink
