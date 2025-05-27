@@ -22,6 +22,23 @@ The Light Fury is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Light Fury
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
+
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury}
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury_alpha}
+```
+
+### Aether
+![aether](https://github.com/user-attachments/assets/c90f8a40-be13-4b54-b3e6-2a269f7e30d7)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:aether}
+```
+
 ### Albino Light Fury
 ![image](https://github.com/user-attachments/assets/8713b4b6-e854-4185-accf-5a362b86a634)
 
@@ -29,6 +46,27 @@ Spawn Commands:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:albino_light_fury}
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:albino_alpha_light_fury}
+```
+
+### Bandit
+![bandit](https://github.com/user-attachments/assets/67c81361-58ea-4ffc-b8ee-b7315d4fd59d)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:bandit}
+```
+
+### Bubbly
+![bubbly](https://github.com/user-attachments/assets/410067bd-3c92-449e-8f07-c0cd251f0c66)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:bubbly}
+```
+
+### Concept
+![concept](https://github.com/user-attachments/assets/13f9dac7-917e-490e-ae52-4bb96f190af8)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:concept}
 ```
 
 ### Drottinn
@@ -51,6 +89,13 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:drottinn_grogaldr_alpha}
 ```
 
+### Faerie
+![faerie](https://github.com/user-attachments/assets/d9076550-83c6-440d-baca-b43176b9e296)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:faerie}
+```
+
 ### Grogaldr
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/f30ced7b-f91b-4a68-a870-ee60219d8619)
@@ -61,16 +106,6 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:grogaldr_alpha}
 ```
 
-### Light Fury
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
-
-Spawn Commands:
-```
-/summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury}
-/summon isleofberk:light_fury ~ ~ ~ {VariantName:light_fury_alpha}
-```
-
 ### Melanistic Light Fury
 ![image](https://github.com/user-attachments/assets/0c56b5d9-9456-4bf5-9422-a59c8371994d)
 
@@ -78,6 +113,27 @@ Spawn Commands:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:melanistic_light_fury}
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:melanistic_alpha_light_fury}
+```
+
+### Moondust
+![moondust](https://github.com/user-attachments/assets/258685c8-c0bd-4481-b6e4-ea4f46e806b2)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:moondust}
+```
+
+### Moonlit
+![moonlit](https://github.com/user-attachments/assets/58d9344f-7dc3-49d2-b78b-abf69f3e01fe)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:moonlit}
+```
+
+### Refraction
+![refraction](https://github.com/user-attachments/assets/1edc7b91-2498-4400-bf46-9c5b0f3cf867)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:refraction}
 ```
 
 ### Stella
@@ -109,6 +165,13 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:sveinn_grogaldr_alpha}
 ```
 
+### Vampiric Lust
+![vampiric_lust](https://github.com/user-attachments/assets/1555cb88-1bb7-4c43-92ab-524743fb3c98)
+Spawn Commands:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:vampiric_lust}
+```
+
 ### Violet
 ![image](https://github.com/user-attachments/assets/c9cbede1-8a26-4c0a-aee2-910903956920)
 
@@ -122,4 +185,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Sakura, Mqze
+- Variants: ApprenticeNecromancer, Sakura, Mqze, Mako
