@@ -22,6 +22,13 @@ The Woolly Howl is on the Night Fury base.
 - No weapons or tools held
 
 ## Variants
+### Woolly Howl
+![image](https://github.com/user-attachments/assets/798ba65c-bdd1-4307-9212-dfa9d7cb1447)
+Spawn Command:
+```
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:woolly_howl}
+```
+
 ### Albino Woolly Howl
 ![image](https://github.com/user-attachments/assets/b7b58814-d7a7-4622-9582-ae7621e1b4bd)
 Spawn Command:
@@ -86,11 +93,11 @@ Spawn Command:
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:woodwind}
 ```
 
-### Woolly Howl
-![image](https://github.com/user-attachments/assets/798ba65c-bdd1-4307-9212-dfa9d7cb1447)
+### Wulf
+![wulf](https://github.com/user-attachments/assets/8350b05a-4fad-4203-85a7-a7aba4059adf)
 Spawn Command:
 ```
-/summon isleofberk:night_fury ~ ~ ~ {VariantName:woolly_howl}
+/summon isleofberk:night_fury ~ ~ ~ {VariantName:wulf}
 ```
 
 ## Credits:
