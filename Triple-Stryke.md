@@ -20,6 +20,15 @@ The Triple Stryke is a base IoB dragon, listed here for completeness.
 - Violence
 
 ## Variants
+### Triple Stryke
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/2f7686d4-28e8-42e4-b049-0200ae683cf1)
+Spawn Commands:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:triple_stryke}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:triple_stryke_alpha}
+```
+
 ### Albino Triple Stryke
 ![image](https://github.com/user-attachments/assets/286a0a2f-fbe3-4d5b-b75f-b608aed87a85)
 Spawn Commands:
@@ -45,14 +54,6 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:boreas}
 ```
 
-### Common
-![image](https://github.com/user-attachments/assets/0d6560b9-e7d7-43c0-a01f-b88e2e5dcb53)
-Spawn Commands:
-```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common}
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common_alpha}
-```
-
 ### Champion
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/60963494-1b56-4698-9dc7-4e7c457b5f9d)
@@ -60,6 +61,14 @@ Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:champion}
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:champion_alpha}
+```
+
+### Common
+![image](https://github.com/user-attachments/assets/0d6560b9-e7d7-43c0-a01f-b88e2e5dcb53)
+Spawn Commands:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:common_alpha}
 ```
 
 ### DG
@@ -161,15 +170,6 @@ Spawn Commands:
 ```
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:stone_mother}
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:stone_mother_alpha}
-```
-
-### Triple Stryke
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/2f7686d4-28e8-42e4-b049-0200ae683cf1)
-Spawn Commands:
-```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:triple_stryke}
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:triple_stryke_alpha}
 ```
 
 ## Credits:
