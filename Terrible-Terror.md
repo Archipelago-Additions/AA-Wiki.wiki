@@ -26,6 +26,14 @@ The Terror is a base IoB dragon, listed here for completeness.
 - No weapons or tools held
 
 ## Variants
+### Terrible Terror
+**Base IoB variant.**
+![image](https://github.com/user-attachments/assets/7c0ddbdb-80d9-4eb1-8727-16bb6e9426dd)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:terrible_terror}
+```
+
 ### Albino Terror
 ![image](https://github.com/user-attachments/assets/128eb503-b03f-4257-a4d4-9869a5c64202)
 Spawn Command:
@@ -54,6 +62,20 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:blue_frog}
+```
+
+### Bork Jr
+![bork_jr](https://github.com/user-attachments/assets/1bf13154-0d67-4580-9a57-7566e98cc528)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:bork_jr}
+```
+
+### Bread
+![bread](https://github.com/user-attachments/assets/ba255549-84dc-4b96-a51b-0247a70bb085)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:bread}
 ```
 
 ### Chomp
@@ -85,6 +107,20 @@ Spawn Command:
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:cottoncandy}
 ```
 
+### Ender
+![ender](https://github.com/user-attachments/assets/aaa0ae16-8ff9-4841-8728-1446191bdb15)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:ender}
+```
+
+### Ender Blue
+![ender_blue](https://github.com/user-attachments/assets/61f38539-066d-437d-990c-cc72b2e8aae1)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:ender_blue}
+```
+
 ### Head
 **Base IoB variant.**
 ![image](https://github.com/user-attachments/assets/b13ab7b9-e695-4974-a112-efd0b537e4ec)
@@ -99,6 +135,13 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:iggy}
+```
+
+### Jellybean
+![jellybean](https://github.com/user-attachments/assets/df6f5cee-3226-4f01-955c-dc3178470c7e)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:jellybean}
 ```
 
 ### Love
@@ -159,6 +202,20 @@ Spawn Command:
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:pain}
 ```
 
+### RG-Bread
+![rg_bread](https://github.com/user-attachments/assets/a42b03a1-a87e-409d-a669-5dd284f6e843)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:rg_bread}
+```
+
+### Ripley
+![ripley](https://github.com/user-attachments/assets/303f9990-8fc1-4068-b4ec-56173bf23366)
+Spawn Command:
+```
+/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:ripley}
+```
+
 ### Seaglass
 ![image](https://github.com/user-attachments/assets/5198f00a-4830-4bd9-8d3f-b58abd195d50)
 Spawn Command:
@@ -180,14 +237,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:terrible_terror ~ ~ ~ {VariantName:sneaky}
-```
-
-### Terrible Terror
-**Base IoB variant.**
-![image](https://github.com/user-attachments/assets/7c0ddbdb-80d9-4eb1-8727-16bb6e9426dd)
-Spawn Command:
-```
-/summon isleofberk:terrible_terror ~ ~ ~ {VariantName:terrible_terror}
 ```
 
 ### Terror
