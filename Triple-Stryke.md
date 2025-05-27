@@ -190,4 +190,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Gecko, Sakura
+- Variants: ApprenticeNecromancer, Gecko, Sakura, Dragontamer, MQZE
