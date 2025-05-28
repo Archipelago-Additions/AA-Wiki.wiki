@@ -20,6 +20,11 @@ The Galeslash is on the Deadly Nadder base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Deathly Galeslash Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Deadly Nadder Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#deadly-nadder-spine)
+
 ## Variants
 ### Deathly Galeslash
 ![image](https://github.com/user-attachments/assets/6b2109fb-54e8-42b8-8036-8c28e1f3165e)
