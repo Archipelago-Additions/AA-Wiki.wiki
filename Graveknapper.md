@@ -18,6 +18,10 @@ The Graveknapper is on the Deadly Nadder base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Graveknapper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Graveknapper Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-spines)
+
 ## Variants
 ### Graveknapper
 ![image](https://github.com/user-attachments/assets/3f949249-ca3a-44f2-98ed-34e1ed3aa0ce)
