@@ -17,6 +17,11 @@ Nil. Structure spawning only.
 ### Additional taming requirements:
 - Must be a baby
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Speed Stinger Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Venom Gland](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#venom-gland)
+
 ## Variants
 ### Speed Stinger
 **Base IoB variant.**
