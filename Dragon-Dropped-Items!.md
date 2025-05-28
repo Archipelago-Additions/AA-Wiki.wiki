@@ -17,6 +17,14 @@
 Archipelago Additions
 ```
 
+Bought by:
+
+[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Brewing:**
 
 **Long Fire Resistance:** 
@@ -54,14 +62,6 @@ Archipelago Additions
 
 **Long Regeneration:**
 > Snaptrapper Scales
-
-Bought by:
-
-[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
-
-**Found in:**
-
-``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Credits:
 - Base Textures: GACMD Team
