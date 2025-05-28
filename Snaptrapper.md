@@ -22,6 +22,10 @@ The Snaptrapper is on the Zippleback base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Snaptrapper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Snaptrapper
 ![image](https://github.com/user-attachments/assets/dba226f4-6c6c-4b5e-a1d6-aae3ae709e05)
