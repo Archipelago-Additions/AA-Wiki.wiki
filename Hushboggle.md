@@ -19,6 +19,11 @@ Sagefruit
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Bone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-bone)
+* [Hushboggle Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Whispering Death Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#whispering-death-spine)
+
 ## Variants
 ### Hushboggle
 ![hushboggle](https://github.com/user-attachments/assets/fc5a70c2-79f8-45a4-a320-0811eca41469)
