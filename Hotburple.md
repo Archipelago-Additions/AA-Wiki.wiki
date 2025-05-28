@@ -19,6 +19,9 @@ The Hotburple is on the Gronckle base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Hotburple Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Hotburple
 ![image](https://github.com/user-attachments/assets/f8d87472-337d-4987-a2f5-f550c4855e42)
