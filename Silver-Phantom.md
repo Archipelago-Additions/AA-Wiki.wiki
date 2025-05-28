@@ -21,6 +21,10 @@ The Phantom is on the Night Fury base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Silver Phantom Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Rise of Berk Phantom
 ![image](https://github.com/user-attachments/assets/69773ac9-58d2-4823-b23e-8df32e7f2387)
