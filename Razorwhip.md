@@ -20,6 +20,11 @@ The Razorwhip is on the Deadly Nadder base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Razorwhip Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Razorwhip Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#razorwhip-spine)
+
 ## Variants
 ### Razorwhip
 ![image](https://github.com/user-attachments/assets/9817fd72-bf5b-4e81-be0d-be7140d58405)
