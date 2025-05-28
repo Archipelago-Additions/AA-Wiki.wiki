@@ -23,6 +23,10 @@ The Zippleback is a base IoB dragon, listed here for completeness.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Hideous Zippleback Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Barf & Belch
 ![barf_n_belch](https://github.com/user-attachments/assets/e0dce5df-024f-4ebb-8cf4-cb5c99e00323)
