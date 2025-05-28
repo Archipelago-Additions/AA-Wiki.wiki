@@ -18,6 +18,11 @@ The Screaming Death is on the Deadly Nadder base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Bone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-bone)
+* [Screaming Death Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Screaming Death Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#screaming-death-spine)
+
 ## Variants
 ### Screaming Death
 ![image](https://github.com/user-attachments/assets/3575b1f5-4c17-446d-8eea-bd9ae1fc698d)
