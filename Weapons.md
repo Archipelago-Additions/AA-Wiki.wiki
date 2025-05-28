@@ -125,6 +125,10 @@ Isle of Berk
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Sold by:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
@@ -137,6 +141,10 @@ Archipelago Additions
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
@@ -151,6 +159,10 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Sold by:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
@@ -164,6 +176,14 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+**Sold by:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
 ### Inferno
 
 ![Inferno](https://github.com/user-attachments/assets/63728bdf-7774-4ad2-b763-8a612eb990ae)
@@ -173,9 +193,9 @@ Archipelago Additions
 Archipelago Additions
 ```
 
-**Sold by:**
+**Found in:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
@@ -190,6 +210,10 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Sold by:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
@@ -202,6 +226,10 @@ Archipelago Additions
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
@@ -216,6 +244,10 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Sold by:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
@@ -228,6 +260,10 @@ Archipelago Additions
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
@@ -242,6 +278,10 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Sold by:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
@@ -254,6 +294,10 @@ Archipelago Additions
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
@@ -277,6 +321,10 @@ All the weapons below can be used to control your dragon as if you were using a 
 /loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ### Mildew's Staff
 
 ![mildews staff](https://github.com/user-attachments/assets/173e7ddf-f75a-4dc5-ba3b-41f7a189b0be)
@@ -286,6 +334,10 @@ All the weapons below can be used to control your dragon as if you were using a 
 /loot give @p loot archipelagoadditions:dragon_command_items
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ### Valka's Staff
 
 ![valkas staff](https://github.com/user-attachments/assets/3861abd2-e77e-4551-8b33-3832d1d157c0)
@@ -294,6 +346,10 @@ All the weapons below can be used to control your dragon as if you were using a 
 ```
 /loot give @p loot archipelagoadditions:dragon_command_items
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Credits:
 - Textures: Lycan
