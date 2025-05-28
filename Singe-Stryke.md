@@ -20,6 +20,11 @@ The Singe Stryke is on the Triple Stryke base.
 ### Additional taming requirements:
 - Violence
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Singe Stryke Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Venom Gland](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#venom-gland)
+
 ## Variants
 ### Singe Stryke
 ![image](https://github.com/user-attachments/assets/9c5c35bd-15db-47f3-8694-6b38b06d4386)
