@@ -22,6 +22,10 @@ The Stinger is a base IoB dragon, listed here for completeness.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Stinger Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Albino Stinger
 ![image](https://github.com/user-attachments/assets/ae43d8fd-1e59-43ca-8c48-b77305f5d1a5)
