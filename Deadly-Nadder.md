@@ -24,6 +24,11 @@ The Nadder is a base IoB dragon, listed here for completeness.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Deadly Nadder Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Deadly Nadder Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#nadder-spine)
+
 ## Variants
 ### Deadly Nadder
 **Base IoB variant.**
