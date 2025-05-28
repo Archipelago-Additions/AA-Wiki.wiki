@@ -38,6 +38,14 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Dropped By:**
+
+[Hiccup & Toothless](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hiccup-&-Toothless)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Sold By:**
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
