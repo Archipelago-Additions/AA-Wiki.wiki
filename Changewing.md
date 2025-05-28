@@ -21,6 +21,11 @@ The Changewing is on the Light Fury base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Changewing Acid](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#changewing-acid)
+* [Changewing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+
 ## Variants
 ### Changewing
 ![image](https://github.com/user-attachments/assets/9b63cf10-3457-4103-ba40-99b110b302de)
