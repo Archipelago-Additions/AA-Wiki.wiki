@@ -21,6 +21,10 @@ The Skrill is a base IoB dragon, listed here for completeness.
 ### Additional taming requirements:
 - Violence
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Skrill Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Skrill
 **Base IoB variant.**
