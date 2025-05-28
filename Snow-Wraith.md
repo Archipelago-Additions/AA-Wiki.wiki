@@ -22,6 +22,11 @@ The Snow Wraith is on the Night Fury base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Snow Wraith Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Snow Wraith Tooth](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#snow-wraith-tooth)
+
 ## Variants
 ### Snow Wraith
 ![Snow Wraith](https://github.com/user-attachments/assets/5d24c7e5-b63f-4304-a5ff-55222d01620d)
