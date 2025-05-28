@@ -116,148 +116,58 @@ Isle of Berk
 ***
 
 # Viking Artifact Weapons
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+**Sold By:**
+
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
 ### Alvin's Axe
 
 ![Alvins Axe](https://github.com/user-attachments/assets/c2abe4f6-fd52-4b1e-a986-7c7f50a7a4d4)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Astrid's Axe
 
 ![Astrids Axe](https://github.com/user-attachments/assets/0e208479-f7c6-4b4c-93bc-161d7171866d)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ### Dagur's Axe
 
 ![Dagurs Axe](https://github.com/user-attachments/assets/3bb27e70-d039-448c-bdb8-b17a3f11e45f)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Hofferson Axe
 
 ![Hofferson Axe](https://github.com/user-attachments/assets/6433f00d-2288-40e1-9d87-06b9d425f6bd)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ### Inferno
 
 ![Inferno](https://github.com/user-attachments/assets/63728bdf-7774-4ad2-b763-8a612eb990ae)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Jorgenson Ceremonial Axe
 
 ![Jorgenson Ceremonial Axe](https://github.com/user-attachments/assets/5f938f8b-d771-4d0e-8c9e-2c7a2e8649b6)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ### Krogan's Axe
 
 ![krogans axe](https://github.com/user-attachments/assets/fe5d4502-7374-4aef-9aff-28b1d0290b54)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Macey
 
 ![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ### Ryker's Sword
 
 ![Rykers Sword](https://github.com/user-attachments/assets/3bc5c636-3f43-47ae-8be5-37a165800bab)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ### Stoick's Axe
 
 ![Stoicks Axe](https://github.com/user-attachments/assets/3e94789b-51fd-4a08-9295-01ef51ef9df8)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
-
 ### Viggo's Sword
 
 ![Viggos Sword](https://github.com/user-attachments/assets/61bc9c96-0417-4e98-82ec-90455025e0a0)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
-**Sold by:**
-
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 
 ## Credits:
 - Texture bases: Lycan, GACMD Team
