@@ -20,7 +20,7 @@ The Graveknapper is on the Deadly Nadder base.
 
 ## Drops
 * [Graveknapper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
-* [Graveknapper Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-spines)
+* [Graveknapper Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#graveknapper-spines)
 
 ## Variants
 ### Graveknapper
