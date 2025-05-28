@@ -19,7 +19,7 @@ The Graveknapper is on the Deadly Nadder base.
 - No weapons or tools held
 
 ## Drops
-* [Dragon Bone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-bone)
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
 * [Graveknapper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 * [Graveknapper Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#graveknapper-spine)
 
