@@ -80,6 +80,10 @@ Archipelago Additions
 
 [Changewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Changewing)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Deadly Nadder Spine
 
 ![nadder spine](https://github.com/user-attachments/assets/25669166-f0b7-42f2-926f-eeb9d6a604a3)
@@ -95,6 +99,10 @@ Archipelago Additions
 
 [Deathly Galeslash](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathly-Galeslash)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
@@ -108,6 +116,10 @@ Fireworm Queens (Stegos Dragon Addon)
 ```
 Miscellaneous
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Firecomb Gel
 ![firecombgel](https://github.com/user-attachments/assets/32f54f0b-1c3e-4f1f-aa52-fb64903ed50c)
@@ -124,6 +136,10 @@ Brewing
 **Brewing:**
 > Fuel
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Graveknapper Spine
 
 ![graveknapper spine](https://github.com/user-attachments/assets/b1d66744-6d61-4738-8f62-bb3ab26b8bc8)
@@ -136,6 +152,10 @@ Archipelago Additions
 **Dropped By:**
 
 [Graveknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Graveknapper)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Monstrous Nightmare Gel
 
@@ -156,6 +176,10 @@ Archipelago Additions
 
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Razorwhip Spine
 
 ![razorwhip spine](https://github.com/user-attachments/assets/a01c875e-1fef-4db5-863f-80262d66673a)
@@ -169,6 +193,9 @@ Archipelago Additions
 
 [Razorwhip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Razorwhip)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Screaming Death Spine
 
@@ -183,6 +210,10 @@ Archipelago Additions
 
 [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Snow Wraith Tooth
 
 ![snow wraith tooth](https://github.com/user-attachments/assets/7d64f77b-4fa3-4b2b-88f5-3f6f62b7576d)
@@ -195,6 +226,10 @@ Archipelago Additions
 **Dropped By:**
 
 [Snow Wraith](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Snow-Wraith)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Venom Gland
 ![Venom_Gland](https://github.com/user-attachments/assets/61a8a31e-b2b9-4481-a5fe-7ca535694cdf)
@@ -221,6 +256,10 @@ Archipelago Additions
 **Brewing:**
 > Strong Poison
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Whispering Death Spine
 
 ![whispering death spine](https://github.com/user-attachments/assets/46a3e91e-24af-482c-8a5d-5dd57392d42f)
@@ -235,6 +274,10 @@ Archipelago Additions
 [Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
 
 [Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Credits:
 - Texture: Lycan
