@@ -24,6 +24,11 @@ pending
 ### Additional taming requirements:
 - Must be a baby
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Speed Stryke Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Venom Gland](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#venom-gland)
+
 ## Variants
 ### Speed Stryke
 ![image](https://github.com/user-attachments/assets/e596eb6f-152c-48fb-b9ec-76300fc68c5b)
