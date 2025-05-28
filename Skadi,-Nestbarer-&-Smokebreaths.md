@@ -27,3 +27,9 @@ Spawn Command:
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:skadi_and_dragons}
 ```
 _**NOTE: When summoned with the command, Skadi, Nestbarer & Smokebreaths will NOT have their boosted stats.**_
+
+## Drops
+* [Armorwing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* Saddle
+* [Smothering Smokebreath Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/smokebreath)
+* [Smothering Smokebreath Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
