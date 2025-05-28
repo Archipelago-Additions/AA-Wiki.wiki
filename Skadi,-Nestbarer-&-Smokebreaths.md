@@ -31,5 +31,5 @@ _**NOTE: When summoned with the command, Skadi, Nestbarer & Smokebreaths will NO
 ## Drops
 * [Armorwing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 * Saddle
-* [Smothering Smokebreath Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/smokebreath)
+* [Smothering Smokebreath Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/smothering-smokebreath)
 * [Smothering Smokebreath Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
