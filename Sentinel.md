@@ -21,6 +21,10 @@ The Sentinel is on the Monstrous Nightmare base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Bone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-bone)
+* [Sentinel Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Sentinel
 ![image](https://github.com/user-attachments/assets/3c407878-2032-4a87-a2ec-e577398a3aaf)
