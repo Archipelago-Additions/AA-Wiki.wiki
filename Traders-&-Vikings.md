@@ -35,6 +35,7 @@ Trades:
 [Sells Dragon Class Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 
 [Sells Viking Artifact Weapons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#viking-artifact-weapons)
+
 [Sells Viking Artifact Shields](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Shields#viking-artifact-shields)
 
 ## Vikings
