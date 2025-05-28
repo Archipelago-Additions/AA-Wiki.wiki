@@ -103,6 +103,19 @@ Archipelago Additions
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
+## Dragon Blood Bottle
+
+![dragon blood bottle](https://github.com/user-attachments/assets/a424c2d3-cd63-419a-aeb6-9b7ed73c0b95)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Dropped By:**
+
+[Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
+
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
