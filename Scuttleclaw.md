@@ -20,6 +20,10 @@ The Scuttleclaw is on the Deadly Nadder base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Scuttleclaw Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Scuttleclaw
 ![image](https://github.com/user-attachments/assets/53fd33e4-0bf3-472d-94aa-60236a71e9b3)
