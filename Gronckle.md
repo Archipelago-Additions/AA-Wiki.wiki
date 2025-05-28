@@ -23,6 +23,9 @@ The Gronckle is a base IoB dragon, listed here for completeness.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Gronckle Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Gronckle
 **Base IoB variant.**
