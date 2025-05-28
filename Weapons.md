@@ -20,6 +20,7 @@ Archipelago Additions
 ```
 
 **Recipes:**
+
 ![spine spear recipes](https://github.com/user-attachments/assets/1ad2be10-47d7-48ff-afde-a72a409cab27)
 
 ## Credits:
