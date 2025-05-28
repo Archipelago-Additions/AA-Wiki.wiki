@@ -8,9 +8,13 @@
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 Sold by:
 
-[Dragon Hunter Trader]()
+[Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#dragon-hunter-trader)
 
 Recipe:
 
