@@ -220,6 +220,9 @@ Bought & Sold by:
 Archipelago Additions
 ```
 
+Bought & Sold by:
+* Farmer
+
 **Dropped By:**
 
 ```
@@ -242,6 +245,9 @@ Archipelago Additions
 ```
 Fishing
 ```
+
+Bought & Sold by:
+* Fisher
 
 ## Thor's Ore
 
