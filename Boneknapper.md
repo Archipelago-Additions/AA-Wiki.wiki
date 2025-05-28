@@ -22,6 +22,11 @@ The Boneknapper is on the Monstrous Nightmare base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Boneknapper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* Bones
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+
 ## Variants
 ### Boneknapper
 ![image](https://github.com/user-attachments/assets/5c8c4529-1599-46d8-85ed-3fe1dd068712)
