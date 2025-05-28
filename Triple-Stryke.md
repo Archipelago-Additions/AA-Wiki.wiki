@@ -19,6 +19,11 @@ The Triple Stryke is a base IoB dragon, listed here for completeness.
 ### Additional taming requirements:
 - Violence
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Triple Stryke Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Venom Gland](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#venom-gland)
+
 ## Variants
 ### Triple Stryke
 **Base IoB variant.**
