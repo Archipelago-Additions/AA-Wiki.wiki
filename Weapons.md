@@ -7,6 +7,7 @@ Archipelago Additions
 ```
 
 **Recipe:**
+![dragon blade recipe](https://github.com/user-attachments/assets/6e9adf23-4206-454b-ac60-dffd555b2eab)
 
 ## Credits:
 - Texture: Lycan
