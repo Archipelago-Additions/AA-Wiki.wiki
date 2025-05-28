@@ -19,6 +19,10 @@ The Magma Breather is on the Gronckle base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Magma Breather Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Magma Breather
 ![image](https://github.com/user-attachments/assets/204e918f-78fd-4875-a44d-2c7d2709c5df)
