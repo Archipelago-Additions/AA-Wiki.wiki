@@ -20,6 +20,10 @@ The Flightmare is on the Light Fury base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Flightmare Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Flightmare
 ![image](https://github.com/user-attachments/assets/7ef97aad-9f0c-4af4-bd7e-ea4409af5770)
