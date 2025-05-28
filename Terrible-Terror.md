@@ -25,6 +25,10 @@ The Terror is a base IoB dragon, listed here for completeness.
 ### Additional taming requirements:
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Terrible Terror Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Terrible Terror
 **Base IoB variant.**
