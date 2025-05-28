@@ -21,6 +21,7 @@ The Hotburple is on the Gronckle base.
 
 ## Drops
 * [Hotburple Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Dragon Bone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-bone)
 
 ## Variants
 ### Hotburple
