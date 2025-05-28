@@ -34,6 +34,12 @@ Recipe:
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+``archipelagoadditions:flightmare_camp``
+
 **Brewing:**
 > Long Poison
 
@@ -57,6 +63,14 @@ Archipelago Additions
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:bifrost_temple``
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+``archipelagoadditions:flightmare_camp``
 
 **Dropped by:**
 
@@ -90,6 +104,10 @@ minecraft:end_city
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Recipe:**
 ```
@@ -135,6 +153,10 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 **Recipe:**
 
 ![Screenshot 2025-03-24 154158](https://github.com/user-attachments/assets/d34cb76d-60e8-411e-a4c1-3b96888b1bb3)
@@ -157,6 +179,12 @@ Archipelago Additions
 Archipelago Additions
 ```
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+``archipelagoadditions:flightmare_camp``
+
 **Brewing:**
 > Awkward Poison
 
@@ -174,6 +202,14 @@ Bought & Sold by:
 [Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
 
 [Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+
+**Found in:**
+
+``archipelagoadditions:bifrost_temple``
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+``archipelagoadditions:flightmare_camp``
 
 ## Sagefruit
 
@@ -201,10 +237,10 @@ minecraft:spruce_leaves
 Archipelago Additions
 ```
 
-**Dropped By:**
+**Aquired By:**
 
 ```
-
+Fishing
 ```
 
 ## Thor's Ore
@@ -220,6 +256,10 @@ Isle of Berk
 
 [Thor's Ore Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Thor's-Ore-Block)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Yaknog
 ![Yaknog](https://github.com/user-attachments/assets/4c9b9225-69df-44c7-b9e3-dc3153c5dca1)
 
@@ -231,6 +271,10 @@ Isle of Berk
 ```
 Archipelago Additions
 ```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Credits:
 - Texture: Lycan
