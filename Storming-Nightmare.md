@@ -21,6 +21,11 @@ The Storming Nightmare is on the Monstrous Nightmare base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Storming Nightmare Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Monstrous Nightmare Gel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#monstrous-nightmare-gel)
+
 ## Variants
 ### Storming Hookfang
 ![image](https://github.com/user-attachments/assets/253f251c-813c-4931-83f8-ebf3d39aef27)
