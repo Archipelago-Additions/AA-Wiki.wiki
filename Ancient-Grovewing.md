@@ -17,6 +17,10 @@ The Grovewing does not spawn. It can be found, however. Grovewing eggs can be fo
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Grovewing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Albino Grovewing
 ![albino](https://github.com/user-attachments/assets/73a7cbf7-7807-4eb9-9e95-00708b65012b)
