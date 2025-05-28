@@ -21,6 +21,13 @@ The Armourwing is on the Monstrous Nightmare base. Note that this page uses the 
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Armorwing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* Copper Ingot
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* Gold Ingot
+* Iron Ingot
+
 ## Variants
 ### Armourwing
 ![image](https://github.com/user-attachments/assets/41c20dfb-8a31-4f32-9200-98b1dd2ed137)
