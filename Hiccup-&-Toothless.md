@@ -30,7 +30,7 @@ Spawn Command:
 _**NOTE: When summoned with the command, Hiccup & Toothless will NOT have their boosted stats.**_
 
 ## Drops
-* [Hiccup's Shield](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Shields#hiccup's_shield)
+* [Hiccup's Shield](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Shields#Hiccup's_shield)
 * [Inferno](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#inferno)
 * [Night Fury Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon_scales)
 * Saddle
