@@ -21,6 +21,10 @@ The Singetail is on the Monstrous Nightmare base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Singetail Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Singetail
 ![image](https://github.com/user-attachments/assets/7d2be237-fe9b-45ad-a409-b733a75215bf)
