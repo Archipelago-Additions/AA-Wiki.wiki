@@ -20,6 +20,13 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 ### Additional taming requirements:
 - No weapons or tools held
 
+## Drops
+* Copper Ingot
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* Gold Ingot
+* Iron Ingot
+* [Smothering Smokebreath Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Smokebreath
 ![smokebreath](https://github.com/user-attachments/assets/bbd0c556-1a41-4418-abd3-891470963995)
