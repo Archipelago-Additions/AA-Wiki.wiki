@@ -34,27 +34,8 @@ Trades:
 
 [Sells Dragon Class Egg Crates](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
 
-[Sells Alvin's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Alvins-Axe)
-
-[Sells Astrid's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Astrids-Axe)
-
-[Sells Dagur's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Dagurs-Axe)
-
-[Sells Hofferson Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Hofferson-Axe)
-
-[Sells Inferno](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Inferno)
-
-[Sells Jorgenson Ceremonial Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Jorgenson-Ceremonial-Axe)
-
-[Sells Krogans Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Krogans-Axe)
-
-[Sells Macey](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Macey)
-
-[Sells Ryker's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Rykers-Sword)
-
-[Sells Stoick's Axe](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Stoicks-Axe)
-
-[Sells Viggo's Sword](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#Viggos-Sword)
+[Sells Viking Artifact Weapons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Weapons#viking-artifacts)
+[Sells Viking Artifact Shields](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Shields#viking-artifacts)
 
 ## Vikings
 Reskins for the Plains, Snow & Taiga Villagers
