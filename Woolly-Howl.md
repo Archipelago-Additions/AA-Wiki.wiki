@@ -21,6 +21,10 @@ The Woolly Howl is on the Night Fury base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Woolly Howl Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Woolly Howl
 ![image](https://github.com/user-attachments/assets/798ba65c-bdd1-4307-9212-dfa9d7cb1447)
