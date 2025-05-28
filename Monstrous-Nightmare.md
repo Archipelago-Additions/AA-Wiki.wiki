@@ -22,6 +22,11 @@ The Nightmare is a base IoB dragon, listed here for completeness.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Monstrous Nightmare Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Monstrous Nightmare Gel](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#monstrous-nightmare-gel)
+
 ## Variants
 ### Hookfang
 ![hookfang](https://github.com/user-attachments/assets/57c4b8f6-7b4f-46e7-81eb-60f8eab09aeb)
