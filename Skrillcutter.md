@@ -20,6 +20,10 @@ The Skrillcutter is on the Skrill base.
 ### Additional taming requirements:
 - Violence
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Skrillcutter Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Skrillcutter
 ![image](https://github.com/user-attachments/assets/f73efb83-3e60-45d8-9a6a-112ad571a181)
