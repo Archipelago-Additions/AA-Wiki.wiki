@@ -19,6 +19,10 @@ The Rumblehorn is on the Gronckle base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Rumblehorn Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Skullcrusher
 ![skullcrusher](https://github.com/user-attachments/assets/d1bcd7b8-a31f-4da1-a8ea-6a54691ec543)
