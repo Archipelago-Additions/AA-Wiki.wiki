@@ -21,6 +21,11 @@ The Skrillknapper is on the Skrill base.
 ### Additional taming requirements:
 - Violence
 
+## Drops
+* Bones
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Skrillknapper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Skrillknapper
 ![image](https://github.com/user-attachments/assets/f86feeb5-6925-4670-9c5a-4339e6b9bfcd)
