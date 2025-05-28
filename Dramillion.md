@@ -20,6 +20,10 @@ The Dramillion is on the Deadly Nadder base.
 - No armour worn
 - No weapons or tools held
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Dramillion Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Albino Dramillion
 ![albino dramillion](https://github.com/user-attachments/assets/6dcb6d31-6adc-436f-a793-dcd565cc2c13)
