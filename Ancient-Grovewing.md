@@ -50,7 +50,7 @@ Spawn Command:
 ![crimson](https://github.com/user-attachments/assets/7cb54946-4543-4595-845e-dccfaacb7a1b)
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:crimson}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:crim}
 ```
 
 ### Deepslate
