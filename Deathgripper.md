@@ -18,6 +18,11 @@ The Deathgripper is on the Triple Stryke base.
 ### Additional taming requirements:
 - Violence
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Deathgripper Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Venom Gland](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#venom-gland)
+
 ## Variants
 ### Deathgripper
 ![deathgripper](https://github.com/user-attachments/assets/fb4ed82a-cf41-4d31-a025-8dc86efbd7f7)
