@@ -11,6 +11,10 @@ The Wolf-Fang is on the Speed Stinger base.
 ## Taming:
 A Wolf-Fang cannot be tamed.
 
+## Drops
+* [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
+* [Wolf Fang Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+
 ## Variants
 ### Albino Wolf-Fang
 ![image](https://github.com/user-attachments/assets/d5027469-50a7-49da-b7a8-9afa02bbd0fc)
