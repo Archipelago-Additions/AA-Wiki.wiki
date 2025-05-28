@@ -53,7 +53,22 @@ Archipelago Additions
 ```
 
 **Recipe:**
+![changewing pot recipe](https://github.com/user-attachments/assets/630149b5-e15f-45fd-8f89-13653f1eb6a3)
 
+## Dragon Blade Hilt & Unlit
+
+![dragon blade hilt](https://github.com/user-attachments/assets/d6a49b03-87a7-4b76-96c1-bba092448e70)
+![dragon blade unlit](https://github.com/user-attachments/assets/bd03a360-482d-4ec9-aa41-5b47eea9d29e)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+
+**Recipes:**
+
+![dragon blade hilt recipe](https://github.com/user-attachments/assets/22d7e889-a889-488c-98ed-35858ac5528c)
+![dragon blade blade recipe](https://github.com/user-attachments/assets/f0e60244-526d-49e9-a800-4fe8c5ce3e08)
 
 ## Dragon Proof Metal Scrap
 
