@@ -150,11 +150,11 @@ Spawn Command:
 /summon isleofberk:triple_stryke ~ ~ ~ {VariantName:leu}
 ```
 
-### Maelstorm
+### Maelstrom
 ![maelstorm](https://github.com/user-attachments/assets/a6bf6ca7-8b52-4f1e-8f9d-3bcaa84f519a)
 Spawn Command:
 ```
-/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:maelstorm}
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:maelstrom}
 ```
 
 ### Melanistic Deathgripper
