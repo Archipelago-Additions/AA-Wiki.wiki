@@ -1,0 +1,32 @@
+# Havardr & DG
+Havardr & DG is on the Triple Stryke base.
+
+## Stats
+- **Health:** 100 (50 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 12 (6 Hearts)
+
+## Where to Find:
+```
+    "archipelagoadditions:dragon_hunter_flag_ship"
+```
+
+## Befriending:
+### Befriending food:
+- Raw Beef
+### Additional befriending requirements:
+- Violence
+
+
+
+Spawn Command:
+```
+/summon isleofberk:triple_stryke ~ ~ ~ {VariantName:havardr_and_dg}
+```
+
+_**NOTE: When summoned with the command, Havardr & DG will NOT have their boosted stats.**_
+
+## Drops
+* [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood-bottle)
+* [Triple Stryke Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Venom Gland](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#venom-gland)
