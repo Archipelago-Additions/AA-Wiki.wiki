@@ -18,8 +18,8 @@ Sold by:
 
 Recipe:
 
-![Screenshot 2025-03-24 152119](https://github.com/user-attachments/assets/82abd858-3060-43de-b16f-3f552a61db1f)
-![Screenshot 2025-03-24 150005](https://github.com/user-attachments/assets/18066f78-583c-4435-848b-325ce61e105c)
+![dragon proof metal ingot recipe](https://github.com/user-attachments/assets/698326e1-5963-42ff-8656-2685d78c7fcf)
+![dragon proof metal ingot blast recipe](https://github.com/user-attachments/assets/4ae5db70-3461-4ecb-9ed6-edfd84fa8f19)
 
 ## Credits:
 - Base Textures: GACMD Team
@@ -78,7 +78,8 @@ Archipelago Additions
 ```
 Archipelago Additions
 ```
-**Recipes:** 
+**Recipe:**
+![dragon proof metal mixture recipe](https://github.com/user-attachments/assets/8e57d04b-e4ac-409b-b033-306195420e8d)
 
 ## Dragon Proof Metal Scrap
 
