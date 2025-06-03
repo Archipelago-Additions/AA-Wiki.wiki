@@ -20,7 +20,7 @@ Melody & Galestorm is on the Night Fury base.
 - No armour worn
 - No weapons or tools held
 
-![hiccup_and_toothless](https://github.com/user-attachments/assets/16f180e7-c5d8-4a3f-9038-4a62929da73b)
+![melody_and_galestorm](https://github.com/user-attachments/assets/213af108-ce45-4f7f-86c8-f92e1719c83b)
 
 Spawn Command:
 ```
