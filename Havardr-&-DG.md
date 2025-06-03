@@ -17,7 +17,7 @@ Havardr & DG is on the Triple Stryke base.
 ### Additional befriending requirements:
 - Violence
 
-
+![dg_and_havardr wiki](https://github.com/user-attachments/assets/c750800a-514b-4299-83d9-d6abc9d7309a)
 
 Spawn Command:
 ```
