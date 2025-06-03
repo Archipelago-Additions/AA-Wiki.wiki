@@ -4,7 +4,7 @@ Mako & Kingkiller is on the Skrill base.
 ## Stats
 - **Health:** 100 (50 Hearts)
 - **Armor:** 10 (5 icons)
-- **Damage:** 8 (4 Hearts)
+- **Damage:** 12 (6 Hearts)
 
 ## Where to Find:
 ```
