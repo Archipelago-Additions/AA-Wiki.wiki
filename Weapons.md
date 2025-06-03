@@ -333,6 +333,19 @@ All the weapons below can be used to control your dragon as if you were using a 
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
+### Gothi's Staff
+
+![gothis staff wiki](https://github.com/user-attachments/assets/241bc040-68d1-4190-99cb-75381a9d8346)
+
+**Give Command:**
+```
+/loot give @p loot archipelagoadditions:dragon_command_items
+```
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ### Mildew's Staff
 
 ![mildews staff](https://github.com/user-attachments/assets/173e7ddf-f75a-4dc5-ba3b-41f7a189b0be)
