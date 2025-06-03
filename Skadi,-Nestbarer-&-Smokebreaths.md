@@ -31,6 +31,7 @@ _**NOTE: When summoned with the command, Skadi, Nestbarer & Smokebreaths will NO
 ## Drops
 * [Armorwing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 * Copper Ingot
+* [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood-bottle)
 * [Dragon Proof Metal Ingot](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#dragon-proof-metal-ingot)
 * Gold Ingot
 * Iron Ingot
