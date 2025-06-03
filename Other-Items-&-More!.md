@@ -70,6 +70,16 @@ Archipelago Additions
 ![dragon blade hilt recipe](https://github.com/user-attachments/assets/22d7e889-a889-488c-98ed-35858ac5528c)
 ![dragon blade blade recipe](https://github.com/user-attachments/assets/f0e60244-526d-49e9-a800-4fe8c5ce3e08)
 
+## Dragon Proof Metal Mixture
+
+![dragon proof metal mixture](https://github.com/user-attachments/assets/6afa7fc6-72af-4ccf-ba5c-f5bea795798b)
+
+**Creative Tab:**
+```
+Archipelago Additions
+```
+**Recipes:** 
+
 ## Dragon Proof Metal Scrap
 
 ![dragon proof metal scrap](https://github.com/user-attachments/assets/41a16238-c031-49f6-b1f0-4c5286739989)
