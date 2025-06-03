@@ -12,11 +12,11 @@ Archipelago Additions
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
-Sold by:
+**Sold by:**
 
 [Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#dragon-hunter-trader)
 
-Recipe:
+**Recipe:**
 
 ![dragon proof metal ingot recipe](https://github.com/user-attachments/assets/698326e1-5963-42ff-8656-2685d78c7fcf)
 ![dragon proof metal ingot blast recipe](https://github.com/user-attachments/assets/4ae5db70-3461-4ecb-9ed6-edfd84fa8f19)
@@ -79,6 +79,7 @@ Archipelago Additions
 Archipelago Additions
 ```
 **Recipe:**
+
 ![dragon proof metal mixture recipe](https://github.com/user-attachments/assets/8e57d04b-e4ac-409b-b033-306195420e8d)
 
 ## Dragon Proof Metal Scrap
