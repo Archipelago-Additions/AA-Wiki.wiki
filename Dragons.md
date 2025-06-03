@@ -62,5 +62,6 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 
 ### Dragon Rider Companions
 - [Hiccup & Toothless](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hiccup-&-Toothless)
+- [Mako & Kingkiller](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Mako-&-Kingkiller)
 - [Skadi, Nestbarer & Smokebreaths](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skadi,-Nestbarer-&-Smokebreaths)
 
