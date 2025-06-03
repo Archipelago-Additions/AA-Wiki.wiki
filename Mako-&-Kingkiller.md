@@ -28,5 +28,5 @@ Spawn Command:
 _**NOTE: When summoned with the command, Mako & Kingkiller will NOT have their boosted stats.**_
 
 ## Drops
-* [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood_bottle)
+* [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood-bottle)
 * [Skrill Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
