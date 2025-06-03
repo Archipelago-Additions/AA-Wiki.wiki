@@ -61,7 +61,9 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Wolf-Fang](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Wolf%E2%80%90Fang)
 
 ### Dragon Rider Companions
+- [Havardr & DG](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Havardr-&-DG)
 - [Hiccup & Toothless](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hiccup-&-Toothless)
 - [Mako & Kingkiller](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Mako-&-Kingkiller)
+- [Melody & Galestorm](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Melody-&-Galestorm)
 - [Skadi, Nestbarer & Smokebreaths](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skadi,-Nestbarer-&-Smokebreaths)
 
