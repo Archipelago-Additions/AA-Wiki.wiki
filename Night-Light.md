@@ -103,6 +103,7 @@ Spawn Commands:
 ```
 
 ### Orca
+**This variant was made by MilqyWay.**
 ![orca](https://github.com/user-attachments/assets/0328d7d4-815b-47ff-abf8-89306d8d35ca)
 Spawn Commands:
 ```
@@ -137,6 +138,7 @@ Spawn Commands:
 ```
 
 ### Smores
+**This variant was made by MilqyWay.**
 ![smores](https://github.com/user-attachments/assets/a40db394-bed6-4404-8d8f-431f91b589d6)
 Spawn Commands:
 ```
@@ -172,4 +174,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Mqze, Ness, Dragontamer
+- Variants: ApprenticeNecromancer, Mqze, Ness, Dragontamer, MilqyWay
