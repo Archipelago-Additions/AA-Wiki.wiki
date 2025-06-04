@@ -173,6 +173,7 @@ Spawn Commands:
 ```
 
 ### Vampiric Lust
+**This variant was designed by Skeley-Arts.**
 ![vampiric_lust](https://github.com/user-attachments/assets/1555cb88-1bb7-4c43-92ab-524743fb3c98)
 Spawn Commands:
 ```
