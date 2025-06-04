@@ -60,6 +60,7 @@ Spawn Commands:
 ```
 
 ### Bubbly
+**This variant was made by MilqyWay.**
 ![bubbly](https://github.com/user-attachments/assets/410067bd-3c92-449e-8f07-c0cd251f0c66)
 Spawn Commands:
 ```
@@ -67,6 +68,7 @@ Spawn Commands:
 ```
 
 ### Concept
+**This variant was made by MilqyWay.**
 ![concept](https://github.com/user-attachments/assets/13f9dac7-917e-490e-ae52-4bb96f190af8)
 Spawn Commands:
 ```
@@ -127,6 +129,7 @@ Spawn Commands:
 ```
 
 ### Moonlit
+**This variant was made by MilqyWay.**
 ![moonlit](https://github.com/user-attachments/assets/58d9344f-7dc3-49d2-b78b-abf69f3e01fe)
 Spawn Commands:
 ```
@@ -189,4 +192,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Sakura, Mqze, Mako
+- Variants: ApprenticeNecromancer, Sakura, Mqze, Mako, MilqyWay
