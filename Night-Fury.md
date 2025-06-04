@@ -78,6 +78,7 @@ Spawn Commands:
 ```
 
 ### Lumora
+**This variant was made by MilqyWay.**
 ![lumora](https://github.com/user-attachments/assets/f3ab38d9-6d1f-4eb6-b31a-ecea37e1fead)
 Spawn Commands:
 ```
@@ -166,4 +167,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Mqze, Mako, Dragontamer
+- Variants: ApprenticeNecromancer, Mqze, Mako, Dragontamer, MilqyWay
