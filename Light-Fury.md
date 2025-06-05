@@ -193,4 +193,4 @@ Spawn Commands:
 - Model: ApprenticeNecromancer
 - Texture: ApprenticeNecromancer
 - Animations: Mqze
-- Variants: ApprenticeNecromancer, Sakura, Mqze, Mako, MilqyWay
+- Variants: ApprenticeNecromancer, Sakura, Mqze, Mako, MilqyWay, DragonTamer
