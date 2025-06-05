@@ -121,6 +121,13 @@ Spawn Commands:
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:melanistic_alpha_light_fury}
 ```
 
+### Mollis
+***Missing Render***
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:mollis}
+```
+
 ### Moondust
 ![moondust](https://github.com/user-attachments/assets/258685c8-c0bd-4481-b6e4-ea4f46e806b2)
 Spawn Commands:
