@@ -66,6 +66,7 @@ Spawn Command:
 ```
 
 ### Candydrop
+**This variant is obtainable only through the Bifrost Temple.**
 ![candydrop](https://github.com/user-attachments/assets/5fbe427a-98af-49dd-a599-2dac2f2d50d3)
 Spawn Command:
 ```
