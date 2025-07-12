@@ -74,6 +74,7 @@ Spawn Command:
 ```
 
 ### Tannkrem
+**This variant is obtainable only through the Bifrost Temple.**
 ![image](https://github.com/user-attachments/assets/40b2ab08-58dd-4efe-9b4a-fce64e0a234b)
 Spawn Command:
 ```
