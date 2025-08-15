@@ -4,12 +4,12 @@ The Nadder is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
 ```
+    "minecraft:bamboo_jungle",
     "minecraft:birch_forest",
+    "minecraft:jungle",
     "minecraft:old_growth_birch_forest",
-    "minecraft:grove",
-    "minecraft:snowy_plains",
     "minecraft:river",
-    "minecraft:snowy_beach"
+    "minecraft:sparse_jungle"
 ```
 
 ## Breeding food:
