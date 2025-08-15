@@ -3,9 +3,10 @@ The Scuttleclaw is on the Deadly Nadder base.
 
 ## Spawn biomes:
 ```
-    "minecraft:jungle",
-    "minecraft:sparse_jungle",
-    "minecraft:bamboo_jungle"
+    "minecraft:grove",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_slopes",
+    "minecraft:snowy_beach"
 ```
 
 ## Breeding food:
