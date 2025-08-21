@@ -5,6 +5,8 @@ Mako & Kingkiller is on the Skrill base.
 - **Health:** 100 (50 Hearts)
 - **Armor:** 10 (5 icons)
 - **Damage:** 12 (6 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.2
 
 ## Where to Find:
 ```
@@ -12,9 +14,8 @@ Mako & Kingkiller is on the Skrill base.
 ```
 
 ## Befriending:
-### Befriending food:
-- Raw Cod
-- Raw Salmon
+### Gift item:
+- [Rune](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Rune)
 ### Additional befriending requirements:
 - Violence
 
@@ -24,8 +25,6 @@ Spawn Command:
 ```
 /summon isleofberk:skrill ~ ~ ~ {VariantName:mako_and_skrill}
 ```
-
-_**NOTE: When summoned with the command, Mako & Kingkiller will NOT have their boosted stats.**_
 
 ## Drops
 * [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood-bottle)
