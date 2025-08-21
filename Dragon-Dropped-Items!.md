@@ -118,6 +118,20 @@ Fireworm Queens (Stegos Dragon Addon)
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
+## Glowing Algae
+
+<img width="456" height="301" alt="glowing algae" src="https://github.com/user-attachments/assets/efb3136b-804f-4783-bba0-0d55d8ed8838" />
+
+**Dropped By:**
+
+[Flightmares](https://github.com/Archipelago-Additions/AA-Wiki/wiki/flightmare)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+``archipelagoadditions:flightmare_camp``
+
 ## Graveknapper Spine
 
 ![graveknapper spine](https://github.com/user-attachments/assets/b1d66744-6d61-4738-8f62-bb3ab26b8bc8)
