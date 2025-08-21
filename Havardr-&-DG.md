@@ -6,7 +6,7 @@ Havardr & DG is on the Triple Stryke base.
 - **Armor:** 10 (5 icons)
 - **Damage:** 12 (6 Hearts)
 - **Walking Speed:** 0.4
-- **Flying Speed:** 0.14
+- **Flying Speed:** 0.1
 
 ## Where to Find:
 ```
