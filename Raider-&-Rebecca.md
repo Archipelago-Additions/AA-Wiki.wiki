@@ -23,7 +23,7 @@ Raider & Rebecca is on the Deadly Nadder base.
 
 Spawn Command:
 ```
-/summon isleofberk:deadly_nadder~ ~ ~ {VariantName:raider_and_rebecca}
+/summon isleofberk:deadly_nadder ~ ~ ~ {VariantName:raider_and_rebecca}
 ```
 
 ## Drops
