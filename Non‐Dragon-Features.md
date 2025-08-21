@@ -11,4 +11,4 @@
 
 ## Entities
 - [Dragon Hunters!](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
-- [Traders & Vikings!](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings)
+- [Traders!](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders)
