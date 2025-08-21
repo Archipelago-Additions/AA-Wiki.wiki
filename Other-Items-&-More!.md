@@ -77,23 +77,6 @@
 
 [Breaking a Dragon Proof Metal Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
 
-## Dragonfly MK1
-![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
-
-**Creative Tab:**
-```
-Transportation
-```
-
-**Looted from:**
-
-```
-minecraft:end_city
-```
-**Recipe:**
-
-![dragonfly mk1 recipe](https://github.com/user-attachments/assets/7c3b1bfc-1897-4f36-b087-10868e17ffc5)
-
 ## Fireproof Adhesive
 
 ![fireproof adhesive](https://github.com/user-attachments/assets/eff68ef5-0cc3-45a0-9177-63be22fe9295)
