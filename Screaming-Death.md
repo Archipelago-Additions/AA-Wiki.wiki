@@ -1,17 +1,22 @@
 # Screaming Death
 The Screaming Death is on the Deadly Nadder base.
 
-## Egg only acquisition:
+## Dragon Stats
+- **Health:** 500 (250 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 23 (11.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
+## Egg acquisition:
 - [Rare chance to be aquired by breaking a Whispering Death Nest](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Whispering-Death-Nest)
-- [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+- [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 - [Rare chance to be dropped by Dragon Hunter Berserkers & Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
-- Sea Slugs
+- [Large Feed Bundle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#large_feed_bundle)
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
