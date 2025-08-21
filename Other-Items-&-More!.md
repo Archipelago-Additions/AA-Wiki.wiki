@@ -128,7 +128,7 @@ Place Monstrous Nightmare Gel in a Campfire
 
 ![Screenshot 2025-03-24 154859](https://github.com/user-attachments/assets/788484ca-0a09-40c8-9787-acdc7b92893a)
 
-## Ice Tail Pike
+## Ice Tail Pike & Cooked Ice Tail Pike
 
 <img width="595" height="339" alt="ice tail pike" src="https://github.com/user-attachments/assets/13f27b44-ccab-4d1e-b1d8-d222ec92d167" />
 
