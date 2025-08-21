@@ -1,6 +1,14 @@
 # Hotburple
 The Hotburple is on the Gronckle base.
 
+## Dragon Stats
+- **Health:** 80 (40 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.3
+- **Flying Speed:** 0.12
+
+
 ## Spawn biomes:
 ```
     "minecraft:forest",
@@ -14,9 +22,9 @@ The Hotburple is on the Gronckle base.
 
 ## Taming:
 ### Taming food:
-- Raw Beef
+- Raw cod
+- Raw iron
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
