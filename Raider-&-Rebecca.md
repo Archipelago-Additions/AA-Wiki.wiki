@@ -15,7 +15,7 @@ Raider & Rebecca is on the Deadly Nadder base.
 
 ## Befriending:
 ### Gift item:
-- Rune
+- [Rune](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!!#rune)
 ### Additional befriending requirements:
 - No weapons or tools held
 
