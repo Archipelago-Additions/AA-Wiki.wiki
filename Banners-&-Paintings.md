@@ -1,3 +1,75 @@
+# Paintings
+
+## Dragon Class Banner-style Paintings
+<img width="606" height="597" alt="class banner paintings" src="https://github.com/user-attachments/assets/865f2014-163d-491a-9320-882c54b6e1a4" />
+
+**Give Commands:**
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:boulder_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:fear_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:mystery_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:sharp_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:stoker_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:strike_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:tidal_class"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:tracker_class"}} 1
+```
+
+## Viking Tribe Banner-style Paintings
+<img width="807" height="403" alt="crest banner paintings" src="https://github.com/user-attachments/assets/1c2f4811-df82-4ffb-9ecc-347e3ed25148" />
+
+**Give Commands:**
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:berserker_crest"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:hooligan_crest"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:grimborn_crest"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:dragon_hunter_crest"}} 1
+```
+
+## Miscellaneous Paintings
+<img width="845" height="752" alt="paintings" src="https://github.com/user-attachments/assets/46f1a5ba-92aa-4a06-9d29-e1be33cc5e69" />
+
+<img width="395" height="296" alt="donkey_kong" src="https://github.com/user-attachments/assets/31d5dbad-f5d4-4b27-a3e4-b65b1a677e19" />
+
+**Give Commands:**
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:flightmare"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:mona_death"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:storms_respite"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:the_screaming"}} 1
+```
+```
+/give @p painting{EntityTag:{Motive:"archipelagoadditions:terrible_poker"}} 1
+```
+
+# Banners
+All Banners replace existing Vanilla banners only if the optional Resource Pack is enabled.
 
 ![banners](https://github.com/user-attachments/assets/b3c2abd5-3fa9-480a-91bf-0018d7f014fe)
 
