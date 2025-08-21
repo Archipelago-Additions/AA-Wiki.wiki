@@ -8,9 +8,8 @@ The Hushboggle is on the Deadly Nadder base.
 ```
 
 ## Breeding food:
-[Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
-
-Suspicious Stew
+* [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
+* Suspicious Stew
 
 ## Taming:
 ### Taming food:
