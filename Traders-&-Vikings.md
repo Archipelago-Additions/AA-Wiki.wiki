@@ -1,5 +1,5 @@
 # Traders
-Traders of the Archipelago!
+## Traders of the Archipelago!
 
 ### Dragon Hunter Trader
 ![villager](https://github.com/user-attachments/assets/484f091e-840c-4ff7-8456-40bb15bbaefe)
