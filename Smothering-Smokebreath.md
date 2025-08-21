@@ -10,7 +10,7 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 
 ## Breeding food:
 - Pufferfish
-- Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 
 ## Taming:
 ### Taming food:
