@@ -12,11 +12,6 @@
 
 [Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#Dragon-Trapper)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 Bought by:
 
 [Dragon Hunter Trader](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Dragon-Hunter-Trader)
@@ -71,11 +66,6 @@ Bought by:
 
 ![changewing acid](https://github.com/user-attachments/assets/0ebc0f5a-88d3-4bc5-a925-7814bfc433cb)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Dropped By:**
 
 [Changewing](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Changewing)
@@ -87,11 +77,6 @@ Archipelago Additions
 ## Deadly Nadder Spine
 
 ![nadder spine](https://github.com/user-attachments/assets/25669166-f0b7-42f2-926f-eeb9d6a604a3)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Dropped By:**
 
@@ -107,11 +92,6 @@ Archipelago Additions
 
 ![dragon blood bottle](https://github.com/user-attachments/assets/a424c2d3-cd63-419a-aeb6-9b7ed73c0b95)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Dropped By:**
 
 [Dragons](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragons)
@@ -119,35 +99,11 @@ Archipelago Additions
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
 
-**Dropped by:**
+<img width="298" height="254" alt="firecomb block" src="https://github.com/user-attachments/assets/dd442b60-dc8e-4459-bb7a-fc9d83f82570" />
 
-Blaze
+**Dropped by:**
 
 Fireworm Queens (Stegos Dragon Addon)
-
-**Creative Tab:**
-```
-Miscellaneous
-```
-
-**Found in:**
-
-``archipelagoadditions:dragon_hunter_flag_ship``
-
-## Firecomb Gel
-![firecombgel](https://github.com/user-attachments/assets/32f54f0b-1c3e-4f1f-aa52-fb64903ed50c)
-
-**Dropped by:**
-
-Fireworms (Stegos Dragon Addon)
-
-**Creative Tab:**
-```
-Brewing
-```
-
-**Brewing:**
-> Fuel
 
 **Found in:**
 
@@ -156,11 +112,6 @@ Brewing
 ## Graveknapper Spine
 
 ![graveknapper spine](https://github.com/user-attachments/assets/b1d66744-6d61-4738-8f62-bb3ab26b8bc8)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Dropped By:**
 
@@ -173,11 +124,6 @@ Archipelago Additions
 ## Monstrous Nightmare Gel
 
 ![nightmare gel](https://github.com/user-attachments/assets/fb34e953-59c9-4ce1-8bf8-739b21374d19)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Dropped By:**
 
@@ -197,11 +143,6 @@ Archipelago Additions
 
 ![razorwhip spine](https://github.com/user-attachments/assets/a01c875e-1fef-4db5-863f-80262d66673a)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Dropped By:**
 
 [Razorwhip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Razorwhip)
@@ -214,11 +155,6 @@ Archipelago Additions
 
 ![screaming death spine](https://github.com/user-attachments/assets/b92605c0-1f0d-4d47-b653-37bbf0c41afd)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Dropped By:**
 
 [Screaming Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Screaming-Death)
@@ -230,11 +166,6 @@ Archipelago Additions
 ## Snow Wraith Tooth
 
 ![snow wraith tooth](https://github.com/user-attachments/assets/7d64f77b-4fa3-4b2b-88f5-3f6f62b7576d)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Dropped By:**
 
@@ -261,11 +192,6 @@ Archipelago Additions
 
 [Triple Strykes](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Triple-Stryke)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Brewing:**
 > Strong Poison
 
@@ -276,11 +202,6 @@ Archipelago Additions
 ## Whispering Death Spine
 
 ![whispering death spine](https://github.com/user-attachments/assets/46a3e91e-24af-482c-8a5d-5dd57392d42f)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Dropped By:**
 
