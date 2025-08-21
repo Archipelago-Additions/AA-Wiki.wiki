@@ -5,6 +5,8 @@ Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
 - **Health:** 140 (70 Hearts)
 - **Armor:** 14 (7 icons)
 - **Damage:** 14 (7 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
 
 ## Where to Find:
 ```
@@ -12,9 +14,8 @@ Skadi, Nestbarer & Smokebreaths is on the Monstrous Nightmare base.
 ```
 
 ## Befriending:
-### Befriending food:
-- Raw Pork
-- Raw Mutton
+### Gift item:
+- [Rune](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Rune)
 ### Additional befriending requirements:
 - Fire Resistance effect
 - No armour worn
@@ -26,7 +27,6 @@ Spawn Command:
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:skadi_and_dragons}
 ```
-_**NOTE: When summoned with the command, Skadi, Nestbarer & Smokebreaths will NOT have their boosted stats.**_
 
 ## Drops
 * [Armorwing Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
