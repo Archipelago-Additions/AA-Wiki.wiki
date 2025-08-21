@@ -98,7 +98,6 @@ Bought by:
 
 ## Firecomb
 ![firecomb](https://github.com/user-attachments/assets/d533b1bf-8512-4ce2-b251-6b119f160231)
-
 <img width="298" height="254" alt="firecomb block" src="https://github.com/user-attachments/assets/dd442b60-dc8e-4459-bb7a-fc9d83f82570" />
 
 **Dropped by:**
