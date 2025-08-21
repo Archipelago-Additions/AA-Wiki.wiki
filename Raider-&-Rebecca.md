@@ -14,7 +14,7 @@ Raider & Rebecca is on the Deadly Nadder base.
 ```
 
 ## Befriending:
-### Befriending item:
+### Gift item:
 - Rune
 ### Additional befriending requirements:
 - No weapons or tools held
@@ -28,4 +28,4 @@ Spawn Command:
 
 ## Drops
 * [Deadly Nadder Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
-* [Deadly Nadder Spines](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#deadly-nadder-spine)
+* [Deadly Nadder Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#deadly-nadder-spine)
