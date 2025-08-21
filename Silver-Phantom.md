@@ -10,7 +10,7 @@ The Phantom is on the Night Fury base.
 
 ## Breeding food:
 - Honeycomb
-- Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 
 ## Taming:
 ### Taming food:
