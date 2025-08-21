@@ -77,7 +77,6 @@
 
 [Breaking a Dragon Proof Metal Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
 
-
 ## Dragonfly MK1
 ![dragonfly mk1](https://github.com/user-attachments/assets/fdf81092-a894-4496-9a3a-ff1904643f16)
 
@@ -111,7 +110,6 @@ Place Monstrous Nightmare Gel in a Campfire
 **Brewing:**
 > Long Fire Resistance
 
-
 ## Flight Suit Fin
 
 ![flight suit fin](https://github.com/user-attachments/assets/7f3513c6-6b59-4701-bb1d-41963a124742)
@@ -128,23 +126,6 @@ Place Monstrous Nightmare Gel in a Campfire
 
 ![Screenshot 2025-03-24 154859](https://github.com/user-attachments/assets/788484ca-0a09-40c8-9787-acdc7b92893a)
 
-## Ice Tail Pike & Cooked Ice Tail Pike
-
-<img width="595" height="339" alt="ice tail pike" src="https://github.com/user-attachments/assets/13f27b44-ccab-4d1e-b1d8-d222ec92d167" />
-
-**Aquired By:**
-
-```
-Fishing
-```
-
-Bought & Sold by:
-* Fisher
-
-**Found in:**
-
-``archipelagoadditions:dragon_hunter_flag_ship``
-
 ## Monstrous Nightmare Gel Pot
 
 ![nightmare gel pot](https://github.com/user-attachments/assets/6f6963ba-c4f5-4406-aa2b-8e40f9af5708)
@@ -156,10 +137,6 @@ Bought & Sold by:
 **Recipe:**
 
 ![Screenshot 2025-03-24 154158](https://github.com/user-attachments/assets/d34cb76d-60e8-411e-a4c1-3b96888b1bb3)
-
-## Mouldy Bread
-
-![mouldy bread](https://github.com/user-attachments/assets/3d2a778f-c37d-4018-9fd1-8e8c9016d763)
 
 ## Red Oleander Flower
 
@@ -192,6 +169,46 @@ Bought & Sold by:
 
 ``archipelagoadditions:flightmare_camp``
 
+## Thor's Ore
+
+![Thor's Ore](https://github.com/user-attachments/assets/7c358a0c-0342-40c7-9af5-c69e468daaf5)
+
+**Creative Tab:**
+```
+Isle of Berk
+```
+
+**Dropped By:**
+
+[Thor's Ore Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Thor's-Ore-Block)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+# Food & Feed
+
+## Ice Tail Pike & Cooked Ice Tail Pike
+
+<img width="595" height="339" alt="ice tail pike" src="https://github.com/user-attachments/assets/13f27b44-ccab-4d1e-b1d8-d222ec92d167" />
+
+**Aquired By:**
+
+```
+Fishing
+```
+
+Bought & Sold by:
+* Fisher
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+## Mouldy Bread
+
+![mouldy bread](https://github.com/user-attachments/assets/3d2a778f-c37d-4018-9fd1-8e8c9016d763)
+
 ## Sagefruit
 
 ![Sage_Fruit](https://github.com/user-attachments/assets/33aa6a1a-6d9d-4c0a-bc51-3f8161f3796b)
@@ -219,23 +236,6 @@ Fishing
 
 Bought & Sold by:
 * Fisher
-
-## Thor's Ore
-
-![Thor's Ore](https://github.com/user-attachments/assets/7c358a0c-0342-40c7-9af5-c69e468daaf5)
-
-**Creative Tab:**
-```
-Isle of Berk
-```
-
-**Dropped By:**
-
-[Thor's Ore Block](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Thor's-Ore-Block)
-
-**Found in:**
-
-``archipelagoadditions:dragon_hunter_flag_ship``
 
 ## Yaknog
 ![Yaknog](https://github.com/user-attachments/assets/4c9b9225-69df-44c7-b9e3-dc3153c5dca1)
