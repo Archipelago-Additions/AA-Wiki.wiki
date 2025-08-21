@@ -5,6 +5,8 @@ Hiccup & Toothless is on the Night Fury base.
 - **Health:** 100 (50 Hearts)
 - **Armor:** 10 (5 icons)
 - **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.2
 
 ## Where to Find:
 ```
@@ -12,9 +14,8 @@ Hiccup & Toothless is on the Night Fury base.
 ```
 
 ## Befriending:
-### Befriending food:
-- Raw Cod
-- Raw Salmon
+### Gift item:
+- [Rune](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Rune)
 ### Additional befriending requirements:
 - Night Vision effect
 - No armour worn
@@ -26,8 +27,6 @@ Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:hiccup_and_toothless}
 ```
-
-_**NOTE: When summoned with the command, Hiccup & Toothless will NOT have their boosted stats.**_
 
 ## Drops
 * [Hiccup's Shield](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Shields#Viking-Artifact-Shields)
