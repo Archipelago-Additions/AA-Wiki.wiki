@@ -1,6 +1,13 @@
 # Hushboggle
 The Hushboggle is on the Deadly Nadder base.
 
+## Dragon Stats
+- **Health:** 70 (35 Hearts)
+- **Armor:** 3 (1.5 icons)
+- **Damage:** 5 (2.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.18
+
 ## Spawn biomes:
 ```
     "minecraft:windswept_gravelly_hills",
@@ -13,10 +20,9 @@ The Hushboggle is on the Deadly Nadder base.
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
-- Sea Slugs
+- Raw Cod
+- Raw Mutton
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
