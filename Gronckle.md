@@ -2,6 +2,13 @@
 
 The Gronckle is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 60 (30 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.37
+- **Flying Speed:** 0.08
+
 ## Spawn biomes:
 ```
     "minecraft:meadow",
