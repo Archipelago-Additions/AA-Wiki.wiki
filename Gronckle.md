@@ -27,7 +27,6 @@ The Gronckle is a base IoB dragon, listed here for completeness.
 ### Taming food:
 - Raw Beef
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
