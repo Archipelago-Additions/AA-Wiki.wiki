@@ -58,7 +58,7 @@ Bought by:
 > Armorwing, or Grovewing Scales
 
 **Strong Strength:**
-> Boneknapper, or Stormcutter Scales
+> Boneknapper, Pygmy Death, or Stormcutter Scales
 
 **Long Regeneration:**
 > Snaptrapper Scales
