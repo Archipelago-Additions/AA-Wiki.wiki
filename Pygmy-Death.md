@@ -2,9 +2,9 @@
 The Pygmy Death is on the Monstrous Nightmare base.
 
 ## Dragon Stats
-- **Health:** 300 (50 Hearts)
+- **Health:** 300 (150 Hearts)
 - **Armor:** 10 (5 icons)
-- **Damage:** 14 (4 Hearts)
+- **Damage:** 14 (7 Hearts)
 - **Walking Speed:** 0.4
 - **Flying Speed:** 0.14
 
