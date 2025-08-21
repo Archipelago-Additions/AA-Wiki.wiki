@@ -65,5 +65,5 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 - [Hiccup & Toothless](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hiccup-&-Toothless)
 - [Mako & Kingkiller](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Mako-&-Kingkiller)
 - [Melody & Galestorm](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Melody-&-Galestorm)
+- [Raider & Rebecca](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Raider-&-Rebecca)
 - [Skadi, Nestbarer & Smokebreaths](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Skadi,-Nestbarer-&-Smokebreaths)
-
