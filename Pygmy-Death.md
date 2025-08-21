@@ -1,6 +1,13 @@
 # Pygmy Death
 The Pygmy Death is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 300 (50 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 14 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 ## Pygmy Death Lair Spawn biomes:
 ```
     "minecraft:stony_peaks",
@@ -33,81 +40,116 @@ The Pygmy Death is on the Monstrous Nightmare base.
 * [Pygmy Death Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 
 ## Variants
-### Storming Hookfang
-![image](https://github.com/user-attachments/assets/253f251c-813c-4931-83f8-ebf3d39aef27)
+### Pygmy Death
+<img width="1028" height="708" alt="pygmy" src="https://github.com/user-attachments/assets/34376ec8-1d76-4620-b0b4-352c1a3ab18c" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:storming_hookfang}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:pygmy_death}
 ```
 
-### Albino Storming Nightmare
-![image](https://github.com/user-attachments/assets/b7d5bfca-93de-4d61-bae6-d105cf5cc4ac)
+### Albino Pygmy Death
+<img width="1028" height="708" alt="albino" src="https://github.com/user-attachments/assets/fb66363c-028a-40e2-afc4-1bc077c19433" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_stormingnightmare}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:albino_pygmy_death}
 ```
 
-### Atlantic
-![image](https://github.com/user-attachments/assets/582f2025-0d87-481e-98f1-3a21cb549540)
+### Blood Belly
+<img width="1028" height="708" alt="violet" src="https://github.com/user-attachments/assets/04502775-8c3f-4f78-bc93-5632931ff62a" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:atlantic}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:blood_belly}
 ```
 
-### Bad Weather
-![bad_weather](https://github.com/user-attachments/assets/fb558e25-387e-4bf6-a530-02d6f893b14f)
+### Boogie Bomb
+<img width="1028" height="708" alt="boogie" src="https://github.com/user-attachments/assets/774d0277-f6ba-4c52-8a2a-ea6ca1b00e50" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:bad_weather}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:boogie_bomb}
 ```
 
-### Greenwind Storm
-![image](https://github.com/user-attachments/assets/893e7d51-6c81-480c-a1dc-fac61509d509)
+### Compass
+<img width="1028" height="708" alt="compass" src="https://github.com/user-attachments/assets/4d0f2c64-798a-4156-9f78-e1befefbe955" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:greenwind_storm}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:compass}
 ```
 
-### Host
-![image](https://github.com/user-attachments/assets/40c52e56-3f65-4976-a031-b087ebb591a9)
+### Green Death
+<img width="871" height="618" alt="green" src="https://github.com/user-attachments/assets/9925054b-f564-4184-9b68-2062c1870642" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:host}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:green_death}
 ```
 
-### Melanistic Storming Nightmare
-![image](https://github.com/user-attachments/assets/836bcc4c-35c7-442d-b3bf-4bf9507fc1cd)
+### Live Action
+<img width="871" height="618" alt="live" src="https://github.com/user-attachments/assets/ab4a516f-bf1a-4cd2-a6e4-e9de540991b7" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_stormingnightmare}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:live_action}
 ```
 
-### Pixel
-![image](https://github.com/user-attachments/assets/a89d1a6b-2465-4568-bf07-cb908af94b63)
+### Melanistic Pygmy Death
+<img width="1028" height="708" alt="melanistic" src="https://github.com/user-attachments/assets/fc7ec1b1-28e1-42c7-9251-fef3ed3ffd2d" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:pixel}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:melanistic_pygmy_death}
 ```
 
-### Tempest
-![image](https://github.com/user-attachments/assets/48548469-8a40-44fa-9951-68e15b3c40b6)
+### Mistreated Pygmy Death
+<img width="1028" height="708" alt="mistreated" src="https://github.com/user-attachments/assets/18198147-e266-4197-b3c2-67a4b756cef3" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:tempest}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:mistreated_pygmy_death}
 ```
 
-### Thunder
-![image](https://github.com/user-attachments/assets/b38488e4-4c7e-4876-a084-9ee6ed4169bc)
+### Orca Death
+<img width="1028" height="708" alt="Orca" src="https://github.com/user-attachments/assets/fd13dd17-de90-4354-bda2-e3388bb1814d" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:thunder}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:orca}
 ```
 
-### Violet Storm
-![image](https://github.com/user-attachments/assets/1d363b11-f344-4c73-9e01-ee1dcdcf5a45)
+### Purple Death
+<img width="1028" height="708" alt="purple" src="https://github.com/user-attachments/assets/842c3928-80e8-499b-96c7-61f6d81bc801" />
 Spawn Command:
 ```
-/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:violet_storm}
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:purple_death}
+```
+
+### Red Death
+<img width="1028" height="708" alt="red" src="https://github.com/user-attachments/assets/ad8639f5-7aab-4e5e-9c23-4ef24a1478b9" />
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:red_death}
+```
+
+### Stalker
+<img width="1028" height="708" alt="stalker" src="https://github.com/user-attachments/assets/e20d3b1f-ba75-4e67-9eb4-df2289ccb7dd" />
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:stalker}
+```
+
+### Violent Death
+<img width="1028" height="708" alt="violent" src="https://github.com/user-attachments/assets/2d0eca97-30c0-4ec7-be1b-b40d6e4014c6" />
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:violent_death}
+```
+
+### Violet Death
+<img width="1028" height="708" alt="violet" src="https://github.com/user-attachments/assets/67851059-09dc-475a-9f0f-8e42dd18ac48" />
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:violet_death}
+```
+
+### Volcan
+<img width="1028" height="708" alt="volcan" src="https://github.com/user-attachments/assets/8c045580-12d3-438e-9f53-b468d51b9ab7" />
+Spawn Command:
+```
+/summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:volcan}
 ```
 
 ## Credits:
