@@ -82,6 +82,16 @@ Bought by:
 
 [Deadly Nadder](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deadly-Nadder)
 
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+## Deathly Galeslash Spine
+
+<img width="426" height="456" alt="galelslash spine" src="https://github.com/user-attachments/assets/8454e864-4ae1-4b59-8c07-427e352af5ef" />
+
+**Dropped By:**
+
 [Deathly Galeslash](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Deathly-Galeslash)
 
 **Found in:**
@@ -115,6 +125,18 @@ Fireworm Queens (Stegos Dragon Addon)
 **Dropped By:**
 
 [Graveknapper](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Graveknapper)
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
+## Hushboggle Death Spine
+
+<img width="426" height="456" alt="hushboggle spine" src="https://github.com/user-attachments/assets/bdc92bc7-4382-4977-b511-a154293a9cc1" />
+
+**Dropped By:**
+
+[Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle)
 
 **Found in:**
 
@@ -205,8 +227,6 @@ Fireworm Queens (Stegos Dragon Addon)
 **Dropped By:**
 
 [Whispering Death](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Whispering-Death)
-
-[Hushboggle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Hushboggle)
 
 **Found in:**
 
