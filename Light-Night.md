@@ -7,7 +7,7 @@ The Light Night is on the Night Light base.
 
 ## Breeding food:
 - Honeycomb
-- Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 
 ## Taming:
 ### Taming food:
