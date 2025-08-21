@@ -3,11 +3,6 @@
 
 ![dragon_proof_ingot](https://github.com/user-attachments/assets/091fb662-12b4-4cc2-8bbf-ab2dde169e10)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
@@ -29,11 +24,6 @@ Archipelago Additions
 
 ![blue oleander flower](https://github.com/user-attachments/assets/3dc2086b-a8e5-4888-ab87-50e55cf937dd)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
@@ -47,11 +37,6 @@ Archipelago Additions
 
 ![changewing acid pot](https://github.com/user-attachments/assets/f0021d34-f0aa-4a0c-973a-2727038e42d6)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Recipe:**
 
 ![changewing pot recipe](https://github.com/user-attachments/assets/630149b5-e15f-45fd-8f89-13653f1eb6a3)
@@ -60,11 +45,6 @@ Archipelago Additions
 
 ![dragon blade hilt](https://github.com/user-attachments/assets/d6a49b03-87a7-4b76-96c1-bba092448e70)
 ![dragon blade unlit](https://github.com/user-attachments/assets/bd03a360-482d-4ec9-aa41-5b47eea9d29e)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Recipes:**
 
@@ -75,10 +55,6 @@ Archipelago Additions
 
 ![dragon proof metal mixture](https://github.com/user-attachments/assets/6afa7fc6-72af-4ccf-ba5c-f5bea795798b)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
 **Recipe:**
 
 ![dragon proof metal mixture recipe](https://github.com/user-attachments/assets/8e57d04b-e4ac-409b-b033-306195420e8d)
@@ -86,11 +62,6 @@ Archipelago Additions
 ## Dragon Proof Metal Scrap
 
 ![dragon proof metal scrap](https://github.com/user-attachments/assets/41a16238-c031-49f6-b1f0-4c5286739989)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Found in:**
 
@@ -128,11 +99,6 @@ minecraft:end_city
 
 ![fireproof adhesive](https://github.com/user-attachments/assets/eff68ef5-0cc3-45a0-9177-63be22fe9295)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
@@ -150,11 +116,6 @@ Place Monstrous Nightmare Gel in a Campfire
 
 ![flight suit fin](https://github.com/user-attachments/assets/7f3513c6-6b59-4701-bb1d-41963a124742)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Recipe:**
 
 ![Screenshot 2025-03-24 154833](https://github.com/user-attachments/assets/3a07f5e5-fb3e-4c4a-adc2-65d1566a84c5)
@@ -163,23 +124,30 @@ Archipelago Additions
 
 ![flight suit membrane](https://github.com/user-attachments/assets/6fe8005e-bdf8-42fc-932c-1710a09acec6)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Recipe:**
 
 ![Screenshot 2025-03-24 154859](https://github.com/user-attachments/assets/788484ca-0a09-40c8-9787-acdc7b92893a)
 
+## Ice Tail Pike
+
+<img width="595" height="339" alt="ice tail pike" src="https://github.com/user-attachments/assets/13f27b44-ccab-4d1e-b1d8-d222ec92d167" />
+
+**Aquired By:**
+
+```
+Fishing
+```
+
+Bought & Sold by:
+* Fisher
+
+**Found in:**
+
+``archipelagoadditions:dragon_hunter_flag_ship``
+
 ## Monstrous Nightmare Gel Pot
 
 ![nightmare gel pot](https://github.com/user-attachments/assets/6f6963ba-c4f5-4406-aa2b-8e40f9af5708)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Found in:**
 
@@ -193,19 +161,9 @@ Archipelago Additions
 
 ![mouldy bread](https://github.com/user-attachments/assets/3d2a778f-c37d-4018-9fd1-8e8c9016d763)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ## Red Oleander Flower
 
 ![Red Oleander](https://github.com/user-attachments/assets/e83e9bc1-5e29-4d8c-a9a3-94bbc20f9a3c)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Found in:**
 
@@ -219,11 +177,6 @@ Archipelago Additions
 ## Rune
 
 ![rune](https://github.com/user-attachments/assets/fcf9e2dc-1522-465b-b972-fe7d12582e17)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 Bought & Sold by:
 
@@ -243,11 +196,6 @@ Bought & Sold by:
 
 ![Sage_Fruit](https://github.com/user-attachments/assets/33aa6a1a-6d9d-4c0a-bc51-3f8161f3796b)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 Bought & Sold by:
 * Farmer
 
@@ -262,11 +210,6 @@ minecraft:spruce_leaves
 ## Sea Slug
 
 ![sea slug](https://github.com/user-attachments/assets/be583a62-e578-45d6-b4ca-814d04bdbbbd)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Aquired By:**
 
@@ -300,11 +243,6 @@ Isle of Berk
 **Dropped by:**
 
 [War Yaks](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters#War-Yak)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Found in:**
 
