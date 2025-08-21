@@ -2,9 +2,11 @@
 Melody & Galestorm is on the Night Fury base.
 
 ## Stats
-- **Health:** 100 (50 Hearts)
-- **Armor:** 10 (5 icons)
+- **Health:** 120 (50 Hearts)
+- **Armor:** 8 (5 icons)
 - **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.17
 
 ## Where to Find:
 ```
@@ -12,9 +14,8 @@ Melody & Galestorm is on the Night Fury base.
 ```
 
 ## Befriending:
-### Befriending food:
-- Raw Cod
-- Raw Salmon
+### Gift item:
+- [Rune](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Rune)
 ### Additional befriending requirements:
 - Night Vision effect
 - No armour worn
@@ -26,8 +27,6 @@ Spawn Command:
 ```
 /summon isleofberk:night_fury ~ ~ ~ {VariantName:melody_and_galestorm}
 ```
-
-_**NOTE: When summoned with the command, Melody & Galestorm will NOT have their boosted stats.**_
 
 ## Drops
 * [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood-bottle)
