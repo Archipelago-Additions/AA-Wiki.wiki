@@ -8,6 +8,12 @@ The Screaming Death is on the Deadly Nadder base.
 - **Walking Speed:** 0.4
 - **Flying Speed:** 0.14
 
+## Whispering Death Nest Spawn biomes:
+```
+    "minecraft:dripstone_caves",
+    "minecraft:lush_caves"
+```
+
 ## Egg acquisition:
 - [Rare chance to be aquired by breaking a Whispering Death Nest](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Whispering-Death-Nest)
 - [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
