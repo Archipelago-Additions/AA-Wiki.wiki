@@ -7,7 +7,7 @@ pending
 ```
 
 ## Breeding food:
-- Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 - Suspicious Stew
 
 ## Taming (Alpha):
