@@ -29,3 +29,4 @@ Spawn Command:
 ## Drops
 * [Deadly Nadder Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 * [Deadly Nadder Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#deadly-nadder-spine)
+* [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood-bottle)
