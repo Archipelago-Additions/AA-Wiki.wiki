@@ -6,10 +6,6 @@ The Graveknapper is on the Deadly Nadder base.
 - [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
 - [Rare chance to be dropped by Dragon Hunter Berserkers & Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
 
-## Breeding food:
-- Sagefruit
-- Suspicious Stew
-
 ## Taming:
 ### Taming food:
 - Raw Chicken
