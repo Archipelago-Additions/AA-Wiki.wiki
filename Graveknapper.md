@@ -1,15 +1,27 @@
 # Graveknapper
 The Graveknapper is on the Deadly Nadder base.
 
-## Egg only acquisition:
+## Dragon Stats
+- **Health:** 300 (150 Hearts)
+- **Armor:** 20 (10 icons)
+- **Damage:** 18 (9 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
+## Whispering Death Nest Spawn biomes:
+```
+    "minecraft:dripstone_caves",
+    "minecraft:lush_caves"
+```
+
+## Egg acquisition:
 - [Rare chance to be aquired by breaking a Whispering Death Nest](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Whispering-Death-Nest)
-- [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+- [Rare chance to be aquired in a Whispering Death Egg Crate sold by Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 - [Rare chance to be dropped by Dragon Hunter Berserkers & Dragon Trappers](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Hunters)
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
-- Sea Slugs
+- [Bone Feed Bundle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#bone-feed-bundle)
 ### Additional taming requirements:
 - No armour worn
 - No weapons or tools held
