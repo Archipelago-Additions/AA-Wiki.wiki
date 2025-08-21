@@ -1,7 +1,4 @@
-# Traders
-## Traders of the Archipelago!
-
-### Dragon Hunter Trader
+## Dragon Hunter Trader
 ![villager](https://github.com/user-attachments/assets/484f091e-840c-4ff7-8456-40bb15bbaefe)
 
 Spawn Command:
@@ -20,7 +17,7 @@ Trades:
 
 [Sells Dragon Hunter Plate Armour](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Armour#Dragon-Hunter-Plate)
 
-### Trader Johann
+## Trader Johann
 ![wandering_trader](https://github.com/user-attachments/assets/3b0f1267-6310-436c-a915-8d02283d3ab5)
 ![wandering_trader 2](https://github.com/user-attachments/assets/9a49cb5f-a1b4-471a-b199-59e2cc5c6b73)
 
