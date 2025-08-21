@@ -1,11 +1,6 @@
 ## Dragon Blade
 ![dragon blade](https://github.com/user-attachments/assets/1c25008d-5b19-4601-8440-9f80afe04610)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Recipe:**
 
 ![dragon blade recipe](https://github.com/user-attachments/assets/6e9adf23-4206-454b-ac60-dffd555b2eab)
@@ -14,12 +9,8 @@ Archipelago Additions
 - Texture: Lycan
 
 ## Dragon Spine Spears
-![spine spears](https://github.com/user-attachments/assets/ebe3a792-dd33-49d5-b591-890a6b9bac3d)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
+<img width="603" height="777" alt="dragon spears" src="https://github.com/user-attachments/assets/e75a540e-f368-4f56-9fd9-bc277532f83e" />
 
 **Recipes:**
 
@@ -37,11 +28,6 @@ Archipelago Additions
 ![Screenshot 2025-03-24 150749](https://github.com/user-attachments/assets/0fbb6178-02e7-42ce-9810-9d4731f4683b)
 ![Screenshot 2025-03-24 150812](https://github.com/user-attachments/assets/7f487663-2b89-4de2-905b-095be0037362)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ## Credits:
 - Texture: Lycan
 
@@ -57,11 +43,6 @@ Archipelago Additions
 ![Screenshot 2025-03-27 220640](https://github.com/user-attachments/assets/6bbd62b1-4e70-412d-9d12-f62a53a8090e)
 ![Screenshot 2025-03-24 150217](https://github.com/user-attachments/assets/29975d35-b8b4-4735-8261-def0b14ac786)
 ![Screenshot 2025-03-24 150058](https://github.com/user-attachments/assets/7ac0fa29-65d1-4b6d-9f02-6e1325f28baa)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 ## Credits:
 - Base Texture: GACMD Team
@@ -82,11 +63,6 @@ Archipelago Additions
 ![Screenshot 2025-03-27 220537](https://github.com/user-attachments/assets/4b6f7568-d000-4656-97ef-70e898881f32)
 ![rdhp](https://github.com/user-attachments/assets/1cb6c2b0-0968-4355-b6a6-5ee6b7aadf60)
 ![rdhs](https://github.com/user-attachments/assets/76d79ab6-8606-44f4-a7c3-20fd7c11d9a8)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 ## Credits:
 - Base Texture: GACMD Team
@@ -124,78 +100,53 @@ Isle of Berk
 
 ![Alvins Axe](https://github.com/user-attachments/assets/c2abe4f6-fd52-4b1e-a986-7c7f50a7a4d4)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Astrid's Axe
 
 ![Astrids Axe](https://github.com/user-attachments/assets/0e208479-f7c6-4b4c-93bc-161d7171866d)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Dagur's Axe
 
 ![Dagurs Axe](https://github.com/user-attachments/assets/3bb27e70-d039-448c-bdb8-b17a3f11e45f)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Hofferson Axe
 
 ![Hofferson Axe](https://github.com/user-attachments/assets/6433f00d-2288-40e1-9d87-06b9d425f6bd)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Inferno
 
 ![Inferno](https://github.com/user-attachments/assets/63728bdf-7774-4ad2-b763-8a612eb990ae)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Dropped By:**
 
@@ -207,109 +158,79 @@ Archipelago Additions
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Jorgenson Ceremonial Axe
 
 ![Jorgenson Ceremonial Axe](https://github.com/user-attachments/assets/5f938f8b-d771-4d0e-8c9e-2c7a2e8649b6)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Krogan's Axe
 
 ![krogans axe](https://github.com/user-attachments/assets/fe5d4502-7374-4aef-9aff-28b1d0290b54)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Macey
 
 ![macey](https://github.com/user-attachments/assets/d6331d47-1a72-454c-94cc-75d34abc4ae4)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Ryker's Sword
 
 ![Rykers Sword](https://github.com/user-attachments/assets/3bc5c636-3f43-47ae-8be5-37a165800bab)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Stoick's Axe
 
 ![Stoicks Axe](https://github.com/user-attachments/assets/3e94789b-51fd-4a08-9295-01ef51ef9df8)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ### Viggo's Sword
 
 ![Viggos Sword](https://github.com/user-attachments/assets/61bc9c96-0417-4e98-82ec-90455025e0a0)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 **Found in:**
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
 **Sold by:**
 
-[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders-&-Vikings#Trader-Johann)
+[Trader Johann](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Traders#Trader-Johann)
 
 ## Credits:
 - Texture bases: Lycan, GACMD Team
