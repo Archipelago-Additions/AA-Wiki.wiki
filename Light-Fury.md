@@ -10,7 +10,7 @@ The Light Fury is a base IoB dragon, listed here for completeness.
 
 ## Breeding food:
 - Honeycomb
-- Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 
 ## Taming:
 ### Taming food:
