@@ -23,7 +23,6 @@ The Graveknapper is on the Deadly Nadder base.
 ### Taming food:
 - [Bone Feed Bundle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#bone-feed-bundle)
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
