@@ -5,7 +5,7 @@ The Grovewing is on the Monstrous Nightmare base.
 The Grovewing does not spawn. It can be found, however. Grovewing eggs can be found in Grovewing Temples, which generate at y=0 in lush cave biomes.
 
 ## Breeding food:
-- Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 - Suspicious Stew
 
 ## Taming:
