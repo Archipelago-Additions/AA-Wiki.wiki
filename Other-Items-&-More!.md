@@ -186,6 +186,9 @@ Isle of Berk
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
+## Credits:
+- Texture: Lycan
+
 # Food & Feed
 
 ## Ice Tail Pike & Cooked Ice Tail Pike
