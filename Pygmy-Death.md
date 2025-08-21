@@ -43,6 +43,7 @@ The Pygmy Death is on the Monstrous Nightmare base.
 ### Pygmy Death
 <img width="1028" height="708" alt="pygmy" src="https://github.com/user-attachments/assets/34376ec8-1d76-4620-b0b4-352c1a3ab18c" />
 Spawn Command:
+
 ```
 /summon isleofberk:monstrous_nightmare ~ ~ ~ {VariantName:pygmy_death}
 ```
