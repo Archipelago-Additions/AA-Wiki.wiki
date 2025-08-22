@@ -1,6 +1,13 @@
 # Smothering Smokebreath
 The Smokebreath is on the Terrible Terror base. Note that this is the old model, as not all textures are yet updated for the new one.
 
+## Dragon Stats
+- **Health:** 20 (10 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 3 (1.5 Hearts)
+- **Walking Speed:** 0.3
+- **Flying Speed:** 0.03
+
 ## Spawn biomes:
 ```
     "minecraft:dark_forest",
