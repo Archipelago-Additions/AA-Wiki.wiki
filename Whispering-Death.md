@@ -1,6 +1,8 @@
 # Whispering Death
 The Whispering Death is on the Deadly Nadder base.
 
+![image](https://github.com/user-attachments/assets/33625dd1-28fb-4319-bf61-dfddc80a3800)
+
 ## Dragon Stats
 - **Health:** 60 (30 Hearts)
 - **Armor:** 5 (2.5 icons)
