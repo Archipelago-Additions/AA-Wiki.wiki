@@ -1,6 +1,8 @@
 # Sandwraith
 The Sandwraith is on the Light Fury base.
 
+![image](https://github.com/user-attachments/assets/4f579f62-9008-493d-9542-1ba6f1ddbdf3)
+
 ## Dragon Stats
 - **Health:** 60 (30 Hearts)
 - **Armor:** 0
