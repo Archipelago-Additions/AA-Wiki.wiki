@@ -1,6 +1,8 @@
 # Hushboggle
 The Hushboggle is on the Deadly Nadder base.
 
+![hushboggle](https://github.com/user-attachments/assets/fc5a70c2-79f8-45a4-a320-0811eca41469)
+
 ## Dragon Stats
 - **Health:** 70 (35 Hearts)
 - **Armor:** 3 (1.5 icons)
