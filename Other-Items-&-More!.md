@@ -180,17 +180,23 @@ Isle of Berk
 
 **Recipe:**
 
+<img width="470" height="225" alt="bone feed bundle recipe" src="https://github.com/user-attachments/assets/bab1a9b1-3d94-4947-b4c1-04163d49e1be" />
+
 ## Dragon Blood Marinated Feed
 
 <img width="459" height="487" alt="dragon blood marinated feed" src="https://github.com/user-attachments/assets/e80e0173-e24a-4f0b-bf4c-3b5966dd95d1" />
 
 **Recipe:**
 
+<img width="469" height="225" alt="dragon blood marinated feed recipe" src="https://github.com/user-attachments/assets/1ef85973-5ded-4f68-b494-8f34433bab0c" />
+
 ## Feed Bundle
 
 <img width="459" height="487" alt="large feed bundle" src="https://github.com/user-attachments/assets/ff2ff6cb-d199-4472-8f59-37f7cbe18e04" />
 
 **Recipe:**
+
+<img width="469" height="222" alt="large feed bundle recipe" src="https://github.com/user-attachments/assets/f6ff5b56-e16c-4b7f-915d-6bd6aaf6fa5b" />
 
 ## Ice Tail Pike & Cooked Ice Tail Pike
 
