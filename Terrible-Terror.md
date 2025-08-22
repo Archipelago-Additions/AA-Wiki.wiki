@@ -2,6 +2,8 @@
 
 The Terror is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/7c0ddbdb-80d9-4eb1-8727-16bb6e9426dd)
+
 ## Dragon Stats
 - **Health:** 20 (10 Hearts)
 - **Armor:** 0 
