@@ -1,6 +1,13 @@
 # Deathly Galeslash
 The Galeslash is on the Deadly Nadder base.
 
+## Dragon Stats
+- **Health:** 80 (40 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 ## Spawn biomes:
 ```
     "minecraft:ice_spikes",
@@ -15,15 +22,14 @@ The Galeslash is on the Deadly Nadder base.
 ## Taming:
 ### Taming food:
 - Raw Chicken
-- Sea Slugs
+- Raw Cod
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
 * [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
 * [Deathly Galeslash Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
-* [Deadly Nadder Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#deadly-nadder-spine)
+* [Deathly Galeslash Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#deathly-galeslash-spine)
 
 ## Variants
 ### Deathly Galeslash
