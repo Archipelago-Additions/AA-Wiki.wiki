@@ -1,6 +1,8 @@
 # Magma Breather
 The Magma Breather is on the Gronckle base.
 
+![image](https://github.com/user-attachments/assets/204e918f-78fd-4875-a44d-2c7d2709c5df)
+
 ## Dragon Stats
 - **Health:** 90 (45 Hearts)
 - **Armor:** 6 (3 icons)
