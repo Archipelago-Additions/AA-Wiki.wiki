@@ -1,6 +1,13 @@
 # Boneknapper
 The Boneknapper is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 110 (40 Hearts)
+- **Armor:** 14 (7 icons)
+- **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.12
+
 ## Spawn biomes:
 ```
     "minecraft:dripstone_caves",
@@ -15,8 +22,7 @@ The Boneknapper is on the Monstrous Nightmare base.
 
 ## Taming:
 ### Taming food:
-- Raw Pork
-- Raw Mutton
+- Bone
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
