@@ -14,9 +14,16 @@ The Smokebreath is on the Terrible Terror base. Note that this is the old model,
 
 ## Taming:
 ### Taming food:
-- Raw Salmon
-- Raw Cod
-- Tropical Fish
+- [Dragon Proof Metal Ingot](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Dragon-Proof-Metal-Ingot)
+- [Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Dragon-Proof-Metal-Scrap)
+- Gronckle Iron
+- Raw Gronckle Iron
+- Copper Ingot
+- Gold Ingot
+- Iron Ingot
+- Raw Copper
+- Raw Gold
+- Raw Iron
 ### Additional taming requirements:
 - No weapons or tools held
 
