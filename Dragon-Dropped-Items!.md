@@ -144,7 +144,7 @@ Fireworm Queens (Stegos Dragon Addon)
 
 ``archipelagoadditions:dragon_hunter_flag_ship``
 
-## Hushboggle Death Spine
+## Hushboggle Spine
 
 <img width="426" height="456" alt="hushboggle spine" src="https://github.com/user-attachments/assets/bdc92bc7-4382-4977-b511-a154293a9cc1" />
 
