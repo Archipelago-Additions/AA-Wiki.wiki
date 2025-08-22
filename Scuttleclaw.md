@@ -1,6 +1,13 @@
 # Scuttleclaw
 The Scuttleclaw is on the Deadly Nadder base.
 
+## Dragon Stats
+- **Health:** 50 (25 Hearts)
+- **Armor:** 0
+- **Damage:** 3 (1.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 ## Spawn biomes:
 ```
     "minecraft:grove",
@@ -15,10 +22,9 @@ The Scuttleclaw is on the Deadly Nadder base.
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
-- Sea Slugs
+- Raw Cod
+- Raw Salmon
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
