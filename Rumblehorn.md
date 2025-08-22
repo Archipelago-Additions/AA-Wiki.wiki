@@ -1,6 +1,13 @@
 # Rumblehorn
 The Rumblehorn is on the Gronckle base.
 
+## Dragon Stats
+- **Health:** 100 (50 Hearts)
+- **Armor:** 10 (5 Icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.5
+- **Flying Speed:** 0.12
+
 ## Spawn biomes:
 ```
     "minecraft:beach",
@@ -14,9 +21,9 @@ The Rumblehorn is on the Gronckle base.
 
 ## Taming:
 ### Taming food:
-- Raw Beef
+- Raw Cod
+- Raw Salmon
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
