@@ -2,6 +2,8 @@
 
 The Zippleback is a base IoB dragon, listed here for completeness.
 
+![barf_n_belch](https://github.com/user-attachments/assets/e0dce5df-024f-4ebb-8cf4-cb5c99e00323)
+
 ## Dragon Stats
 - **Health:** 100 (40 Hearts)
 - **Armor:** 0
