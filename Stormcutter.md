@@ -1,7 +1,7 @@
 # Stormcutter
 The Stormcutter is on the Monstrous Nightmare base.
 
-![image](https://github.com/user-attachments/assets/21e1ddc6-4985-4094-aa25-83521b446ad4)
+![image](https://github.com/user-attachments/assets/8398883b-722a-4bcb-9712-36c4e31a5b31)
 
 ## Dragon Stats
 - **Health:** 150 (75 Hearts)
