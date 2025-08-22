@@ -3,6 +3,13 @@
 
 The Singe Stryke is on the Triple Stryke base. 
 
+## Dragon Stats
+- **Health:** 100 (50 Hearts)
+- **Armor:** 3 (1.5 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.11
+
 ## Spawn biomes:
 ```
     "minecraft:badlands",
@@ -16,7 +23,7 @@ The Singe Stryke is on the Triple Stryke base.
 
 ## Taming:
 ### Taming food:
-- Raw Beef
+- [Ice Tail Pike](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Ice-Tail-Pike-&-Cooked-Ice-Tail-Pike)
 ### Additional taming requirements:
 - Violence
 
