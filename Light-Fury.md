@@ -2,6 +2,13 @@
 
 The Light Fury is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 60 (30 Hearts)
+- **Armor:** 0
+- **Damage:** 2 (1 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.2
+
 ## Spawn biomes:
 ```
     "minecraft:birch_forest",
