@@ -1,6 +1,8 @@
 # Screaming Death
 The Screaming Death is on the Deadly Nadder base.
 
+![image](https://github.com/user-attachments/assets/3575b1f5-4c17-446d-8eea-bd9ae1fc698d)
+
 ## Dragon Stats
 - **Health:** 500 (250 Hearts)
 - **Armor:** 10 (5 icons)
