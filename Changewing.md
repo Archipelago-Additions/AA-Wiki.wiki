@@ -1,6 +1,13 @@
 # Changewing
 The Changewing is on the Light Fury base.
 
+## Dragon Stats
+- **Health:** 60 (30 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.15
+
 ## Spawn biomes:
 ```
     "minecraft:taiga",
@@ -14,7 +21,9 @@ The Changewing is on the Light Fury base.
 
 ## Taming:
 ### Taming food:
-- Raw Cod
+- Dragon Blood Bottle
+- Honey Comb
+- Pork
 - Raw Salmon
 ### Additional taming requirements:
 - Night Vision/Invisibility effect
