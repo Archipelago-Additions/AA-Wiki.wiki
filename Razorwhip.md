@@ -1,6 +1,13 @@
 # Razorwhip
 The Razorwhip is on the Deadly Nadder base.
 
+## Dragon Stats
+- **Health:** 50 (25 Hearts)
+- **Armor:** 8 (4 icons)
+- **Damage:** 9 (4.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.17
+
 ## Spawn biomes:
 ```
     "minecraft:old_growth_pine_taiga",
@@ -14,10 +21,8 @@ The Razorwhip is on the Deadly Nadder base.
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
-- Sea Slugs
+- [Sea Slugs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sea-slug)
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
