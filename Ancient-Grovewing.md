@@ -1,6 +1,13 @@
 # Ancient Grovewing
 The Grovewing is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 120 (60 Hearts)
+- **Armor:** 4 (2 icons)
+- **Damage:** 7 (3.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 ## Spawn biomes:
 The Grovewing does not spawn. It can be found, however. Grovewing eggs can be found in Grovewing Temples, which generate at y=0 in lush cave biomes.
 
