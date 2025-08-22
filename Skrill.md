@@ -2,6 +2,14 @@
 
 The Skrill is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 90 (45 Hearts)
+- **Armor:** 2 (1 Icon)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.2
+- **Flying Speed:** 0.2
+
+
 ## Spawn biomes:
 ```
     "minecraft:frozen_peaks",
