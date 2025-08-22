@@ -1,6 +1,8 @@
 # Snow Wraith
 The Snow Wraith is on the Night Fury base.
 
+![Snow Wraith](https://github.com/user-attachments/assets/5d24c7e5-b63f-4304-a5ff-55222d01620d)
+
 ## Dragon Stats
 - **Health:** 80 (40 Hearts)
 - **Armor:** 5 (2.5 icons)
