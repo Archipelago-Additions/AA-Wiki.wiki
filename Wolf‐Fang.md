@@ -1,6 +1,12 @@
 # Wolf-Fang
 The Wolf-Fang is on the Speed Stinger base.
 
+## Dragon Stats
+- **Health:** 55 (27.5 Hearts)
+- **Armor:** 2 (1 Icons)
+- **Damage:** 3 (1.5 Hearts)
+- **Walking Speed:** 0.3
+
 ## Spawn biomes:
 ```
     "minecraft:dark_forest",
