@@ -1,6 +1,13 @@
 # Flightmare
 The Flightmare is on the Skrill base.
 
+## Dragon Stats
+- **Health:** 80 (40 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.2
+- **Flying Speed:** 0.17
+
 ## Spawn biomes:
 ```
     "minecraft:river",
@@ -15,9 +22,7 @@ The Flightmare is on the Skrill base.
 ### Taming food:
 - [Glowing Algea](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#glowing-algae)
 ### Additional taming requirements:
-- Night Vision/Invisibility effect
-- No armour worn
-- No weapons or tools held
+- Violence
 
 ## Drops
 * [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
