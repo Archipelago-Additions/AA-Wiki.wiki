@@ -1,6 +1,8 @@
 # Graveknapper
 The Graveknapper is on the Deadly Nadder base.
 
+![image](https://github.com/user-attachments/assets/3f949249-ca3a-44f2-98ed-34e1ed3aa0ce)
+
 ## Dragon Stats
 - **Health:** 300 (150 Hearts)
 - **Armor:** 20 (10 icons)
