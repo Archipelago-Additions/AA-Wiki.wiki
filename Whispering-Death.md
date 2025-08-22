@@ -1,6 +1,13 @@
 # Whispering Death
 The Whispering Death is on the Deadly Nadder base.
 
+## Dragon Stats
+- **Health:** 60 (30 Hearts)
+- **Armor:** 5 (2.5 icons)
+- **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.15
+
 ## Spawn biomes:
 ```
     "minecraft:dripstone_caves",
@@ -16,10 +23,8 @@ The Whispering Death is on the Deadly Nadder base.
 
 ## Taming:
 ### Taming food:
-- Raw Chicken
-- Sea Slugs
+- Raw Cod
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
