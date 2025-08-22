@@ -1,6 +1,13 @@
 # Snow Wraith
 The Snow Wraith is on the Night Fury base.
 
+## Dragon Stats
+- **Health:** 80 (40 Hearts)
+- **Armor:** 5 (2.5 icons)
+- **Damage:** 5 (2.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.19
+
 ## Spawn biomes:
 ```
     "minecraft:frozen_peaks",
@@ -14,9 +21,7 @@ The Snow Wraith is on the Night Fury base.
 
 ## Taming:
 ### Taming food:
-- Raw Salmon
-- Raw Cod
-- Tropical Fish
+- Raw Mutton
 ### Additional taming requirements:
 - Night Vision effect
 - No armour worn
