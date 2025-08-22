@@ -21,7 +21,7 @@ The Singetail is on the Monstrous Nightmare base.
 
 ## Taming:
 ### Taming food:
-- [Ice Tail Pike](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#ice-tail-pike)
+- [Ice Tail Pike](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#ice-tail-pike-&-ice-tail-pike)
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
