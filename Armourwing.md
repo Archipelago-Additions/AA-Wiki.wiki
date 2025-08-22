@@ -1,6 +1,8 @@
 # Armourwing
 The Armourwing is on the Monstrous Nightmare base. Note that this page uses the old base texture, as it is out of date and not yet updated.
 
+![image](https://github.com/user-attachments/assets/41c20dfb-8a31-4f32-9200-98b1dd2ed137)
+
 ## Dragon Stats
 - **Health:** 100 (40 Hearts)
 - **Armor:** 15 (7.5 icons)
