@@ -1,5 +1,7 @@
 # Smothering Smokebreath
-The Smokebreath is on the Terrible Terror base. Note that this is the old model, as not all textures are yet updated for the new one.
+The Smokebreath is on the Terrible Terror base.
+
+![smokebreath](https://github.com/user-attachments/assets/bbd0c556-1a41-4418-abd3-891470963995)
 
 ## Dragon Stats
 - **Health:** 20 (10 Hearts)
