@@ -3,6 +3,8 @@
 
 The Singe Stryke is on the Triple Stryke base. 
 
+![image](https://github.com/user-attachments/assets/9c5c35bd-15db-47f3-8694-6b38b06d4386)
+
 ## Dragon Stats
 - **Health:** 100 (50 Hearts)
 - **Armor:** 3 (1.5 icons)
