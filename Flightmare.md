@@ -27,6 +27,7 @@ The Flightmare is on the Skrill base.
 ## Drops
 * [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
 * [Flightmare Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
+* [Glowing Algea](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#glowing-algae)
 
 ## Variants
 ### Flightmare
