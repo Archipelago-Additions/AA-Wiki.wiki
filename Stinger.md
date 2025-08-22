@@ -2,6 +2,8 @@
 
 The Stinger is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/8b9a043f-f96f-454f-84f2-a14bef2dcbd6)
+
 ## Dragon Stats
 - **Health:** 80 (40 Hearts)
 - **Armor:** 2 (1 icons)
