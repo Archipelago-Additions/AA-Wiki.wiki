@@ -2,6 +2,8 @@
 
 The Night Light is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/a943f704-1777-4cd6-8648-dcacf1bb883a)
+
 ## Dragon Stats
 - **Health:** 70 (35 Hearts)
 - **Armor:** 0
