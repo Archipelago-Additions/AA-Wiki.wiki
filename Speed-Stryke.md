@@ -1,7 +1,6 @@
 # Speed Stryke
 The Speed Stryke is on the Speed Stinger base, and the Alpha Speed Stryke is on the Triple Stryke base. 
 
-![image](https://github.com/user-attachments/assets/e596eb6f-152c-48fb-b9ec-76300fc68c5b)
 ![image](https://github.com/user-attachments/assets/43777ee8-8d15-4500-bbfb-63f7b7f0eefc)
 
 ## Dragon Stats (Alpha)
