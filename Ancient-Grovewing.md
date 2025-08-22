@@ -1,6 +1,8 @@
 # Ancient Grovewing
 The Grovewing is on the Monstrous Nightmare base.
 
+![image](https://github.com/user-attachments/assets/413bc90e-1ca6-4f31-a24c-5c249be3169b)
+
 ## Dragon Stats
 - **Health:** 120 (60 Hearts)
 - **Armor:** 4 (2 icons)
