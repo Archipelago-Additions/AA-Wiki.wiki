@@ -1,6 +1,13 @@
 # Skrillcutter
 The Skrillcutter is on the Skrill base.
 
+## Dragon Stats
+- **Health:** 100 (50 Hearts)
+- **Armor:** 0
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.2
+- **Flying Speed:** 0.17
+
 ## Spawn biomes:
 ```
     "minecraft:frozen_ocean",
@@ -16,7 +23,6 @@ The Skrillcutter is on the Skrill base.
 ### Taming food:
 - Raw Salmon
 - Raw Cod
-- Tropical Fish
 ### Additional taming requirements:
 - Violence
 
