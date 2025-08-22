@@ -1,6 +1,8 @@
 # Skrillknapper
 The Skrillknapper is on the Skrill base.
 
+![image](https://github.com/user-attachments/assets/f86feeb5-6925-4670-9c5a-4339e6b9bfcd)
+
 ## Dragon Stats
 - **Health:** 95 (47.5 Hearts)
 - **Armor:** 10 (5 icons)
