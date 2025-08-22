@@ -7,6 +7,8 @@
 
 The Night Fury is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/761c6844-6e02-4b2e-b8d0-e4ad9ec89214)
+
 ## Dragon Stats
 - **Health:** 80 (40 Hearts)
 - **Armor:** 2 (1 icons)
