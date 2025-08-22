@@ -33,6 +33,7 @@ AA adds a wide range of dragons. For convenience these are each given their own 
 ### Stoker Class
 - [Magma Breather](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Magma-Breather)
 - [Monstrous Nightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Monstrous-Nightmare)
+- [Pygmy Death] (https://github.com/Archipelago-Additions/AA-Wiki/wiki/Pygmy-Death)
 - [Silver Phantom](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Silver-Phantom)
 - [Singetail](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Singetail)
 - [Storming Nightmare](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Storming-Nightmare)
