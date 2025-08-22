@@ -2,6 +2,8 @@
 
 The Light Night is on the Night Light base.
 
+![image](https://github.com/user-attachments/assets/4f4f1fd5-643f-42c0-b234-e64c75da0c68)
+
 ## Dragon Stats
 - **Health:** 70 (35 Hearts)
 - **Armor:** 0
