@@ -1,6 +1,8 @@
 # Rumblehorn
 The Rumblehorn is on the Gronckle base.
 
+![skullcrusher](https://github.com/user-attachments/assets/d1bcd7b8-a31f-4da1-a8ea-6a54691ec543)
+
 ## Dragon Stats
 - **Health:** 100 (50 Hearts)
 - **Armor:** 10 (5 Icons)
