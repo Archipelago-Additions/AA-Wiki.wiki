@@ -1,6 +1,8 @@
 # Flightmare
 The Flightmare is on the Skrill base.
 
+![image](https://github.com/user-attachments/assets/7ef97aad-9f0c-4af4-bd7e-ea4409af5770)
+
 ## Dragon Stats
 - **Health:** 80 (40 Hearts)
 - **Armor:** 2 (1 icons)
