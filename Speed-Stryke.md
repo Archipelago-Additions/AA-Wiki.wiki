@@ -1,6 +1,19 @@
 # Speed Stryke
 The Speed Stryke is on the Speed Stinger base, and the Alpha Speed Stryke is on the Triple Stryke base. 
 
+## Dragon Stats (Alpha)
+- **Health:** 55 (27.5 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 5 (2.5 Hearts)
+- **Walking Speed:** 0.6
+- **Flying Speed:** 0.17
+
+## Dragon Stats (Regular)
+- **Health:** 50 (25 Hearts)
+- **Armor:** 1 (0.5 icons)
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+
 ## Spawn biomes:
 ```
 pending
@@ -13,16 +26,10 @@ pending
 ## Taming (Alpha):
 ### Taming food:
 - Raw Beef
-### Additional taming requirements:
-- Violence
-
-## Taming (Regular):
-### Taming food:
 - Raw Rabbit
-- Raw Salmon
-- Raw Chicken
 ### Additional taming requirements:
-- Must be a baby
+- Violence (Alpha)
+- Must be a baby (Regular)
 
 ## Drops
 * [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
