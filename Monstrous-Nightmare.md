@@ -2,6 +2,13 @@
 
 The Nightmare is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 120 (40 Hearts)
+- **Armor:** 4 (2 icons)
+- **Damage:** 7 (3.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 ## Spawn biomes:
 ```
     "minecraft:stony_peaks",
