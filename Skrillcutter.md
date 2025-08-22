@@ -1,6 +1,8 @@
 # Skrillcutter
 The Skrillcutter is on the Skrill base.
 
+![image](https://github.com/user-attachments/assets/f73efb83-3e60-45d8-9a6a-112ad571a181)
+
 ## Dragon Stats
 - **Health:** 100 (50 Hearts)
 - **Armor:** 0
