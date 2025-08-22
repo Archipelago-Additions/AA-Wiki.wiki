@@ -1,6 +1,13 @@
 # Woolly Howl
 The Woolly Howl is on the Night Fury base.
 
+## Dragon Stats
+- **Health:** 90 (45 Hearts)
+- **Armor:** 5 (2.5 icons)
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.18
+
 ## Spawn biomes:
 ```
     "minecraft:grove",
@@ -14,8 +21,7 @@ The Woolly Howl is on the Night Fury base.
 
 ## Taming:
 ### Taming food:
-- Raw Cod
-- Raw Salmon
+- Raw mutton
 ### Additional taming requirements:
 - Night Vision effect
 - No armour worn
