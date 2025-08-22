@@ -2,6 +2,8 @@
 
 The Light Fury is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/4f7afa01-5f7c-4994-9b2f-53f5c25531e6)
+
 ## Dragon Stats
 - **Health:** 60 (30 Hearts)
 - **Armor:** 0
