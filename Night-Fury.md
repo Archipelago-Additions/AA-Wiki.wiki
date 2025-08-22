@@ -7,6 +7,13 @@
 
 The Night Fury is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 80 (40 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.20
+
 ## Spawn biomes:
 ```
     "minecraft:stony_peaks",
