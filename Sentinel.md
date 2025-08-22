@@ -1,6 +1,8 @@
 # Sentinel
 The Sentinel is on the Monstrous Nightmare base.
 
+![image](https://github.com/user-attachments/assets/3c407878-2032-4a87-a2ec-e577398a3aaf)
+
 ## Dragon Stats
 - **Health:** 120 (60 Hearts)
 - **Armor:** 13 (6.5 icons)
