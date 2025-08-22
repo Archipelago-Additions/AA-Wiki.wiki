@@ -1,6 +1,8 @@
 # Singetail
 The Singetail is on the Monstrous Nightmare base.
 
+![image](https://github.com/user-attachments/assets/7d2be237-fe9b-45ad-a409-b733a75215bf)
+
 ## Dragon Stats
 - **Health:** 140 (70 Hearts)
 - **Armor:** 2 (1 icons)
