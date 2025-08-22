@@ -1,6 +1,13 @@
 # Armourwing
 The Armourwing is on the Monstrous Nightmare base. Note that this page uses the old base texture, as it is out of date and not yet updated.
 
+## Dragon Stats
+- **Health:** 100 (40 Hearts)
+- **Armor:** 15 (7.5 icons)
+- **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.13
+
 ## Spawn biomes:
 ```
     "minecraft:savanna_plateau",
@@ -14,8 +21,16 @@ The Armourwing is on the Monstrous Nightmare base. Note that this page uses the 
 
 ## Taming:
 ### Taming food:
-- Raw Pork
-- Raw Mutton
+- [Dragon Proof Metal Ingot](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Dragon-Proof-Metal-Ingot)
+- [Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#Dragon-Proof-Metal-Scrap)
+- Gronckle Iron
+- Raw Gronckle Iron
+- Copper Ingot
+- Gold Ingot
+- Iron Ingot
+- Raw Copper
+- Raw Gold
+- Raw Iron
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
