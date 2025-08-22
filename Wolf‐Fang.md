@@ -1,6 +1,8 @@
 # Wolf-Fang
 The Wolf-Fang is on the Speed Stinger base.
 
+![image](https://github.com/user-attachments/assets/20aaa6bc-5459-45bc-b6c0-392aad857f05)
+
 ## Dragon Stats
 - **Health:** 55 (27.5 Hearts)
 - **Armor:** 2 (1 Icons)
