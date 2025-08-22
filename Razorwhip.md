@@ -1,6 +1,8 @@
 # Razorwhip
 The Razorwhip is on the Deadly Nadder base.
 
+![image](https://github.com/user-attachments/assets/9817fd72-bf5b-4e81-be0d-be7140d58405)
+
 ## Dragon Stats
 - **Health:** 50 (25 Hearts)
 - **Armor:** 8 (4 icons)
