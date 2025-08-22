@@ -1,6 +1,13 @@
 # Stormcutter
 The Stormcutter is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 150 (75 Hearts)
+- **Armor:** 0
+- **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.16
+
 ## Spawn biomes:
 ```
     "minecraft:frozen_ocean",
@@ -15,8 +22,7 @@ The Stormcutter is on the Monstrous Nightmare base.
 
 ## Taming:
 ### Taming food:
-- Raw Pork
-- Raw Mutton
+- Raw Cod
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
