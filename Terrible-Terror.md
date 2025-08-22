@@ -2,6 +2,13 @@
 
 The Terror is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 20 (10 Hearts)
+- **Armor:** 0 
+- **Damage:** 2 (1 Hearts)
+- **Walking Speed:** 0.3
+- **Flying Speed:** 0.04
+
 ## Spawn biomes:
 ```
     "minecraft:beach",
