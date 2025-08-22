@@ -2,6 +2,8 @@
 
 The Gronckle is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/025a8f76-a218-4778-859a-d18a871d5412)
+
 ## Dragon Stats
 - **Health:** 60 (30 Hearts)
 - **Armor:** 10 (5 icons)
