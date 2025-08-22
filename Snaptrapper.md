@@ -1,6 +1,13 @@
 # Snaptrapper
 The Snaptrapper is on the Zippleback base.
 
+## Dragon Stats
+- **Health:** 120 (60 Hearts)
+- **Armor:** 0
+- **Damage:** 7 (3.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.10
+
 ## Spawn biomes:
 ```
     "minecraft:swamp",
@@ -14,9 +21,7 @@ The Snaptrapper is on the Zippleback base.
 
 ## Taming:
 ### Taming food:
-- Raw Cod
-- Raw Salmon
-- Tropical Fish
+- Spider Eye
 ### Additional taming requirements:
 - Strength effect
 - No armour worn
