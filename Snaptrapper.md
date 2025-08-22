@@ -1,6 +1,8 @@
 # Snaptrapper
 The Snaptrapper is on the Zippleback base.
 
+![image](https://github.com/user-attachments/assets/dba226f4-6c6c-4b5e-a1d6-aae3ae709e05)
+
 ## Dragon Stats
 - **Health:** 120 (60 Hearts)
 - **Armor:** 0
