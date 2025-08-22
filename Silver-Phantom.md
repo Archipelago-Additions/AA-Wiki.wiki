@@ -1,6 +1,8 @@
 # Silver Phantom
 The Phantom is on the Night Fury base.
 
+![image](https://github.com/user-attachments/assets/69773ac9-58d2-4823-b23e-8df32e7f2387)
+
 ## Dragon Stats
 - **Health:** 100 (50 Hearts)
 - **Armor:** 0
@@ -33,7 +35,7 @@ The Phantom is on the Night Fury base.
 * [Silver Phantom Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 
 ## Variants
-### Rise of Berk Phantom
+### Silver Phantom
 ![image](https://github.com/user-attachments/assets/69773ac9-58d2-4823-b23e-8df32e7f2387)
 
 Spawn Command:
