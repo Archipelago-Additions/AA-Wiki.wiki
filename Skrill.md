@@ -2,6 +2,8 @@
 
 The Skrill is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/5fc1ad01-684e-4aba-a9c0-9ba6aa90859b)
+
 ## Dragon Stats
 - **Health:** 90 (45 Hearts)
 - **Armor:** 2 (1 Icon)
