@@ -1,6 +1,8 @@
 # Boneknapper
 The Boneknapper is on the Monstrous Nightmare base.
 
+![image](https://github.com/user-attachments/assets/5c8c4529-1599-46d8-85ed-3fe1dd068712)
+
 ## Dragon Stats
 - **Health:** 110 (55 Hearts)
 - **Armor:** 14 (7 icons)
