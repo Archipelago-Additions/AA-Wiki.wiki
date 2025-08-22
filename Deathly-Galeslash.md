@@ -1,6 +1,8 @@
 # Deathly Galeslash
 The Galeslash is on the Deadly Nadder base.
 
+![image](https://github.com/user-attachments/assets/6b2109fb-54e8-42b8-8036-8c28e1f3165e)
+
 ## Dragon Stats
 - **Health:** 80 (40 Hearts)
 - **Armor:** 2 (1 icons)
