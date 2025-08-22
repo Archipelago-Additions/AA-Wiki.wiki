@@ -14,18 +14,19 @@ Jungles
 ```
 
 ## Dragon Hunter Stall
+<img width="429" height="430" alt="dragonhunterworkbench" src="https://github.com/user-attachments/assets/9e6be2d7-bb2b-4032-a917-aff1705a39b5" />
+
+**Recipe:**
 
 <img width="473" height="225" alt="dragon hunter stall recipe" src="https://github.com/user-attachments/assets/a65570a9-73ae-47e0-b9fe-776152720a57" />
 
 **Drops:**
 
-[Dragon Nip Grass (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Nip-Grass)
-
-[Dragon Nip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Nip)
+[Dragon Hunter Stall](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Hunter-Stall)
 
 **Found in:**
 ```
-Plains
+archipelagoadditions:dragon_hunter_flag_ship
 ```
 
 ## Dragon Nip Grass
