@@ -1,6 +1,8 @@
 # Storming Nightmare
 The Storming Nightmare is on the Monstrous Nightmare base.
 
+![image](https://github.com/user-attachments/assets/253f251c-813c-4931-83f8-ebf3d39aef27)
+
 ## Dragon Stats
 - **Health:** 135 (67.5 Hearts)
 - **Armor:** 2 (1 icons)
