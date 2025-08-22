@@ -2,6 +2,12 @@
 
 The Speed Stinger is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 40 (20 Hearts)
+- **Armor:** 0
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+
 ## Spawn biomes:
 Nil. Structure spawning only.
 
