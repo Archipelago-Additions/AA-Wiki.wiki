@@ -8,7 +8,6 @@ The Hotburple is on the Gronckle base.
 - **Walking Speed:** 0.3
 - **Flying Speed:** 0.12
 
-
 ## Spawn biomes:
 ```
     "minecraft:forest",
