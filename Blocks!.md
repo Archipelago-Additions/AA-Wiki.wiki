@@ -8,13 +8,24 @@
 
 [Blue Oleander Petals](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Blue-Oleander-flower)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
 **Found in:**
 ```
 Jungles
+```
+
+## Dragon Hunter Stall
+
+<img width="473" height="225" alt="dragon hunter stall recipe" src="https://github.com/user-attachments/assets/a65570a9-73ae-47e0-b9fe-776152720a57" />
+
+**Drops:**
+
+[Dragon Nip Grass (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Nip-Grass)
+
+[Dragon Nip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Nip)
+
+**Found in:**
+```
+Plains
 ```
 
 ## Dragon Nip Grass
@@ -26,11 +37,6 @@ Jungles
 [Dragon Nip Grass (With Shears)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Nip-Grass)
 
 [Dragon Nip](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Nip)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Found in:**
 ```
@@ -47,11 +53,6 @@ Plains
 
 [Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Proof-Metal-Scrap)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
-
 ## Dragon Proof Metal Block
 
 ![dragon proof metal block](https://github.com/user-attachments/assets/a7d089d0-6db5-4644-b57e-c5ed9e309758)
@@ -61,11 +62,6 @@ Archipelago Additions
 [Dragon Proof Metal Block (With Silk Touch)](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Dragon-Proof-Metal-Block)
 
 [Dragon Proof Metal Scrap](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Dragon-Proof-Metal-Scrap)
-
-**Creative Tab:**
-```
-Archipelago Additions
-```
 
 **Recipe:**
 
@@ -79,18 +75,10 @@ Archipelago Additions
 
 [Limestone](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Blocks!#Limestone)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
 **Found above:**
 ```
 y-level 0
 ```
-
-## Credits:
-- Textures: Lycan
-
 
 ## Red Oleander
 
@@ -102,10 +90,6 @@ y-level 0
 
 [Red Oleander Flower](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Items-&-More!#Red-Oleander-Flower)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
 **Found in:**
 ```
 Forests
@@ -144,10 +128,6 @@ y-level 0
 
 [Graveknapper Death Eggs](https://github.com/Archipelago-Additions/AA-Wiki/wiki/graveknapper)
 
-**Creative Tab:**
-```
-Archipelago Additions
-```
 **Found below:**
 ```
 y-level 0
