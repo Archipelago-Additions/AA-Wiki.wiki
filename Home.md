@@ -1,4 +1,5 @@
-![archipelago additions](https://github.com/user-attachments/assets/61c43fa7-8704-4315-8fc9-7828fdc2f7ff)
+
+<img width="1533" height="1417" alt="aaposter" src="https://github.com/user-attachments/assets/5ad11c79-b545-41cf-abbf-63c8d031848b" />
 
 Welcome to the AA wiki!
 
