@@ -1,6 +1,8 @@
 # Woolly Howl
 The Woolly Howl is on the Night Fury base.
 
+![image](https://github.com/user-attachments/assets/798ba65c-bdd1-4307-9212-dfa9d7cb1447)
+
 ## Dragon Stats
 - **Health:** 90 (45 Hearts)
 - **Armor:** 5 (2.5 icons)
