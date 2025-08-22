@@ -2,6 +2,13 @@
 
 The Night Light is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 70 (35 Hearts)
+- **Armor:** 0
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.2
+
 ## Breeding food:
 - Honeycomb
 - [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)Sagefruit
