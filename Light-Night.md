@@ -2,6 +2,13 @@
 
 The Light Night is on the Night Light base.
 
+## Dragon Stats
+- **Health:** 70 (35 Hearts)
+- **Armor:** 0
+- **Damage:** 4 (2 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.2
+
 ## Spawn biomes:
 **Nil.**
 
