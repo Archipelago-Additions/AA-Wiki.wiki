@@ -1,6 +1,13 @@
 # Skrillknapper
 The Skrillknapper is on the Skrill base.
 
+## Dragon Stats
+- **Health:** 95 (47.5 Hearts)
+- **Armor:** 10 (5 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.2
+- **Flying Speed:** 0.16
+
 ## Spawn biomes:
 ```
     "minecraft:jagged_peaks",
@@ -15,9 +22,7 @@ The Skrillknapper is on the Skrill base.
 
 ## Taming:
 ### Taming food:
-- Raw Salmon
-- Raw Cod
-- Tropical Fish
+- Bone
 ### Additional taming requirements:
 - Violence
 
