@@ -1,6 +1,8 @@
 # Hotburple
 The Hotburple is on the Gronckle base.
 
+![image](https://github.com/user-attachments/assets/f8d87472-337d-4987-a2f5-f550c4855e42)
+
 ## Dragon Stats
 - **Health:** 80 (40 Hearts)
 - **Armor:** 10 (5 icons)
