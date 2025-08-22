@@ -1,5 +1,12 @@
 # Deadly Nadder
 
+## Dragon Stats
+- **Health:** 50 (35 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 The Nadder is a base IoB dragon, listed here for completeness.
 
 ## Spawn biomes:
