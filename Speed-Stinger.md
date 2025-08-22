@@ -2,6 +2,8 @@
 
 The Speed Stinger is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/12997621-9734-43bb-8a87-e10acc3f1559)
+
 ## Dragon Stats
 - **Health:** 40 (20 Hearts)
 - **Armor:** 0
