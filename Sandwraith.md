@@ -1,6 +1,13 @@
 # Sandwraith
 The Sandwraith is on the Light Fury base.
 
+## Dragon Stats
+- **Health:** 60 (30 Hearts)
+- **Armor:** 0
+- **Damage:** 2 (1 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.16
+
 ## Spawn biomes:
 ```
     "minecraft:beach",
@@ -14,8 +21,7 @@ The Sandwraith is on the Light Fury base.
 
 ## Taming:
 ### Taming food:
-- Raw Cod
-- Raw Salmon
+- Raw Tropical Fish
 ### Additional taming requirements:
 - Night Vision/Invisibility effect
 - No armour worn
