@@ -1,6 +1,13 @@
 # Magma Breather
 The Magma Breather is on the Gronckle base.
 
+## Dragon Stats
+- **Health:** 90 (45 Hearts)
+- **Armor:** 6 (3 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.3
+- **Flying Speed:** 0.07
+
 ## Spawn biomes:
 ```
     "minecraft:badlands",
@@ -14,9 +21,9 @@ The Magma Breather is on the Gronckle base.
 
 ## Taming:
 ### Taming food:
-- Raw Beef
+- Cobblestone
+- Stone
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
