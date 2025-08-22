@@ -2,6 +2,12 @@
 
 The Stinger is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 80 (40 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 8 (4 Hearts)
+- **Walking Speed:** 0.55
+
 ## Spawn biomes:
 ```
     "minecraft:meadow",
@@ -19,7 +25,6 @@ The Stinger is a base IoB dragon, listed here for completeness.
 ### Taming food:
 - Raw Mutton
 ### Additional taming requirements:
-- No armour worn
 - No weapons or tools held
 
 ## Drops
