@@ -28,7 +28,7 @@ The Hushboggle is on the Deadly Nadder base.
 ## Drops
 * [Dragon Blood](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-blood)
 * [Hushboggle Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
-* [Whispering Death Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#whispering-death-spine)
+* [Hushboggle  Spine](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#hushboggle-spine)
 
 ## Variants
 ### Hushboggle
