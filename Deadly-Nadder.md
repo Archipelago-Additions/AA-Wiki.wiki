@@ -2,6 +2,8 @@
 
 The Nadder is a base IoB dragon, listed here for completeness.
 
+![image](https://github.com/user-attachments/assets/caed3b87-cb24-45b4-b46c-18253e2c39ab)
+
 ## Dragon Stats
 - **Health:** 50 (35 Hearts)
 - **Armor:** 2 (1 icons)
