@@ -11,7 +11,7 @@ The Night Light is a base IoB dragon, listed here for completeness.
 
 ## Breeding food:
 - Honeycomb
-- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)Sagefruit
+- [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
 
 ## Taming:
 ### Taming food:
