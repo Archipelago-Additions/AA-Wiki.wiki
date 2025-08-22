@@ -16,8 +16,8 @@ The Dramillion is on the Light Fury base.
 ```
 
 ## Breeding food:
+- Honey Comb
 - [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
-- Suspicious Stew
 
 ## Taming:
 ### Taming food:
