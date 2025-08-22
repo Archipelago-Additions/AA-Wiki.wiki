@@ -2,6 +2,13 @@
 
 The Zippleback is a base IoB dragon, listed here for completeness.
 
+## Dragon Stats
+- **Health:** 100 (40 Hearts)
+- **Armor:** 0
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.14
+
 ## Spawn biomes:
 ```
     "minecraft:flower_forest",
