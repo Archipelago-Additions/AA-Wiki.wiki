@@ -1,5 +1,12 @@
 # Deathgripper
-The Deathgripper is on the Triple Stryke base. 
+The Deathgripper is on the Triple Stryke base.
+
+## Dragon Stats
+- **Health:** 70 (35 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 5 (2.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.17
 
 ## Spawn biomes:
 ```
@@ -14,7 +21,8 @@ The Deathgripper is on the Triple Stryke base.
 
 ## Taming:
 ### Taming food:
-- Raw Beef
+- [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#dragon-blood-bottle)
+- [Dragon Blood Marinated Feed](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#dragon-blood-marinated-feed)
 ### Additional taming requirements:
 - Violence
 
