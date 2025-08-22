@@ -23,6 +23,7 @@ The Dramillion is on the Light Fury base.
 ### Taming food:
 - Sweet Berries
 ### Additional taming requirements:
+- Night Vision/Invisibility effect
 - No armour worn
 - No weapons or tools held
 
