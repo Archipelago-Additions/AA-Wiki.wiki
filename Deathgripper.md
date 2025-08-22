@@ -21,7 +21,7 @@ The Deathgripper is on the Triple Stryke base.
 
 ## Taming:
 ### Taming food:
-- [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#dragon-blood-bottle)
+- [Dragon Blood Bottle](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Drops!#dragon-blood-bottle)
 - [Dragon Blood Marinated Feed](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#dragon-blood-marinated-feed)
 ### Additional taming requirements:
 - Violence
