@@ -1,6 +1,8 @@
 # Deathgripper
 The Deathgripper is on the Triple Stryke base.
 
+![deathgripper](https://github.com/user-attachments/assets/fb4ed82a-cf41-4d31-a025-8dc86efbd7f7)
+
 ## Dragon Stats
 - **Health:** 70 (35 Hearts)
 - **Armor:** 2 (1 icons)
