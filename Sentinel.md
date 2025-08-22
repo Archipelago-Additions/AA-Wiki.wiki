@@ -1,6 +1,13 @@
 # Sentinel
 The Sentinel is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 120 (60 Hearts)
+- **Armor:** 13 (6.5 icons)
+- **Damage:** 6 (3 Hearts)
+- **Walking Speed:** 0.35
+- **Flying Speed:** 0.1
+
 ## Spawn biomes:
 ```
     "minecraft:lush_caves",
@@ -14,8 +21,7 @@ The Sentinel is on the Monstrous Nightmare base.
 
 ## Taming:
 ### Taming food:
-- Raw Pork
-- Raw Mutton
+- Sweet Berries
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
