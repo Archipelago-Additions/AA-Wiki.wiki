@@ -1,6 +1,13 @@
 # Singetail
 The Singetail is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 140 (70 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 7 (3.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.15
+
 ## Spawn biomes:
 ```
     "minecraft:desert",
@@ -14,8 +21,7 @@ The Singetail is on the Monstrous Nightmare base.
 
 ## Taming:
 ### Taming food:
-- Raw Pork
-- Raw Mutton
+- [Ice Tail Pike](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#ice-tail-pike)
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
