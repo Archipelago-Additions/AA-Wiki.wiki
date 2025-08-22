@@ -1,6 +1,13 @@
 # Storming Nightmare
 The Storming Nightmare is on the Monstrous Nightmare base.
 
+## Dragon Stats
+- **Health:** 135 (67.5 Hearts)
+- **Armor:** 2 (1 icons)
+- **Damage:** 7 (3.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.15
+
 ## Spawn biomes:
 ```
     "minecraft:grove",
@@ -14,8 +21,8 @@ The Storming Nightmare is on the Monstrous Nightmare base.
 
 ## Taming:
 ### Taming food:
+- Raw Cod
 - Raw Pork
-- Raw Mutton
 ### Additional taming requirements:
 - Fire Resistance effect
 - No armour worn
