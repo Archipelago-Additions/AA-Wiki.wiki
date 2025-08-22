@@ -1,6 +1,13 @@
 # Silver Phantom
 The Phantom is on the Night Fury base.
 
+## Dragon Stats
+- **Health:** 100 (50 Hearts)
+- **Armor:** 0
+- **Damage:** 5 (2.5 Hearts)
+- **Walking Speed:** 0.4
+- **Flying Speed:** 0.17
+
 ## Spawn biomes:
 ```
     "minecraft:frozen_peaks",
