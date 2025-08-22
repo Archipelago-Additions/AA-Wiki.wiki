@@ -1,6 +1,8 @@
 # Pygmy Death
 The Pygmy Death is on the Monstrous Nightmare base.
 
+<img width="1028" height="708" alt="red" src="https://github.com/user-attachments/assets/ad8639f5-7aab-4e5e-9c23-4ef24a1478b9" />
+
 ## Dragon Stats
 - **Health:** 300 (150 Hearts)
 - **Armor:** 10 (5 icons)
