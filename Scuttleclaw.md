@@ -1,6 +1,8 @@
 # Scuttleclaw
 The Scuttleclaw is on the Gronckle base.
 
+![image](https://github.com/user-attachments/assets/53fd33e4-0bf3-472d-94aa-60236a71e9b3)
+
 ## Dragon Stats
 - **Health:** 50 (25 Hearts)
 - **Armor:** 0
