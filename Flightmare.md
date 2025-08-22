@@ -1,5 +1,5 @@
 # Flightmare
-The Flightmare is on the Light Fury base.
+The Flightmare is on the Skrill base.
 
 ## Spawn biomes:
 ```
@@ -8,13 +8,12 @@ The Flightmare is on the Light Fury base.
 ```
 
 ## Breeding food:
-- Honeycomb
 - [Sagefruit](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Other-Items-&-More!#sagefruit)
+- Suspicious Stew
 
 ## Taming:
 ### Taming food:
-- Raw Cod
-- Raw Salmon
+- [Glowing Algea](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#glowing-algae)
 ### Additional taming requirements:
 - Night Vision/Invisibility effect
 - No armour worn
