@@ -1,6 +1,8 @@
 # Dramillion
 The Dramillion is on the Light Fury base.
 
+![dramillion](https://github.com/user-attachments/assets/199c9a35-1780-474f-b588-27e196e37f7c)
+
 ## Dragon Stats
 - **Health:** 50 (25 Hearts)
 - **Armor:** 1 (0.5 icons)
@@ -32,6 +34,13 @@ The Dramillion is on the Light Fury base.
 * [Dramillion Scales](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Dragon-Dropped-Items!#dragon-scales)
 
 ## Variants
+### Dramillion
+![dramillion](https://github.com/user-attachments/assets/199c9a35-1780-474f-b588-27e196e37f7c)
+Spawn Command:
+```
+/summon isleofberk:light_fury ~ ~ ~ {VariantName:dramillion}
+```
+
 ### Albino Dramillion
 ![albino dramillion](https://github.com/user-attachments/assets/6dcb6d31-6adc-436f-a793-dcd565cc2c13)
 Spawn Command:
@@ -51,13 +60,6 @@ Spawn Command:
 Spawn Command:
 ```
 /summon isleofberk:light_fury ~ ~ ~ {VariantName:bonnefire}
-```
-
-### Dramillion
-![dramillion](https://github.com/user-attachments/assets/199c9a35-1780-474f-b588-27e196e37f7c)
-Spawn Command:
-```
-/summon isleofberk:light_fury ~ ~ ~ {VariantName:dramillion}
 ```
 
 ### Elder Dramillion
