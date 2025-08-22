@@ -2,6 +2,8 @@
 
 The Nightmare is a base IoB dragon, listed here for completeness.
 
+![hookfang](https://github.com/user-attachments/assets/57c4b8f6-7b4f-46e7-81eb-60f8eab09aeb)
+
 ## Dragon Stats
 - **Health:** 120 (40 Hearts)
 - **Armor:** 4 (2 icons)
