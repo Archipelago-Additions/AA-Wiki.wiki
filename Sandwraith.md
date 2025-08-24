@@ -8,7 +8,8 @@ The Sandwraith is on the Light Fury base.
 - **Armor:** 0
 - **Damage:** 2 (1 Hearts)
 - **Walking Speed:** 0.4
-- **Flying Speed:** 0.16
+- **Flying Speed:** 0.14
+- **Swimming Speed:** 7
 
 ## Spawn biomes:
 ```
