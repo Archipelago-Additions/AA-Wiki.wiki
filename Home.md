@@ -13,4 +13,4 @@ For now:
 - [Non-Dragon Features](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Non%E2%80%90Dragon-Features)
 - [Who is who](https://github.com/Archipelago-Additions/AA-Wiki/wiki/Who-is-who)
 
-# Note that the information on this wiki is correct to the latest dev build, not the latest release.
+# Note that the information on this wiki is correct to update 2.2, not the latest release.
